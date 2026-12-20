@@ -92,7 +92,7 @@
       <li><strong>Temporary copies</strong>: audio you choose with “Make a score from audio” is copied to the app’s temporary storage so that it can be sent to your PC. This copy is deleted the next time you choose audio or the next time you open the app. Copies of recordings passed on with “Make a TAB in TABrec” are kept in temporary storage, and those older than one hour are deleted the next time you pass one on.</li>
     </ul>
     <p><strong>Files saved to Music/TABband</strong><br>
-    Songs you save with “Save to device (WAV)” or import with “Import to device”, and audio you overdub and save with “Mix and save”, are saved as WAV files in the shared music folder on your device (Music/TABband). Other apps can also open files in this folder, and they remain even if you uninstall the app.</p>
+    Songs you save with “Save to device” are saved in the format you choose (WAV or MP3), and audio you overdub and save with “Mix and save” is saved as WAV files, in the shared music folder on your device (Music/TABband). Other apps can also open files in this folder, and they remain even if you uninstall the app.</p>
     <p>The description, lyrics and score you are entering on the song-making screen are kept temporarily inside the app until you close the screen. They are not saved as records on your device.</p>
 
     <h2>Information stored on your PC</h2>
@@ -127,7 +127,7 @@
       <li><strong>Receiving</strong>: the app receives scores (ABC text or MIDI files) shared from other apps (such as TABrec) and uses them for making songs.</li>
       <li><strong>Passing on</strong>: only when you choose “Make a TAB in TABrec”, the app passes your overdub recording (WAV) through Android sharing to the app you choose. After it is passed on, it is handled under the terms of the receiving app.</li>
       <li><strong>Sharing, copying and saving scores</strong>: only when you tap “Share”, “Copy” or “Save as file” on the “Song score” screen, the app passes the song’s score (ABC text) through Android sharing to the app you choose, copies it to the clipboard, or saves it as a file in the location you choose.</li>
-      <li><strong>Opening a saved song</strong>: only when you tap “Open”, which appears after you save a song with “Save to device (WAV)”, the app passes that WAV file to another app on your device (such as a music player) to open it.</li>
+      <li><strong>Opening a saved song</strong>: only when you tap “Open”, which appears after you save a song with “Save to device”, the app passes that file (WAV or MP3) to another app on your device (such as a music player) to open it.</li>
       <li><strong>Clipboard</strong>: the app reads text from the clipboard only when you tap “Paste” (to paste an ABC score or the text string for connecting to your PC). It copies the command to run on your PC (<code>studio-relay serve --pair</code>) to the clipboard only when you tap “Copy the command” on the “PC” screen. When a link cannot be opened in a browser, it copies that link’s URL to the clipboard only when you tap “Copy URL”.</li>
       <li><strong>Visible apps</strong>: to check whether an app that can receive recordings (such as TABrec) is installed, the app looks for apps that can receive shared WAV files. The result is not sent off your device.</li>
       <li><strong>External links</strong>: links such as the ACE Music site, licenses and this policy are simply opened in your device’s browser.</li>
@@ -152,7 +152,7 @@
 
     <h2>How to delete data</h2>
     <ul>
-      <li><strong>Phone</strong>: when you uninstall the app, the information in the app’s private storage (information about the connected PC, the device token, settings, overdub recordings and temporary copies) is removed from your device. WAV files saved to Music/TABband remain, so delete them as needed with a file manager app or similar.</li>
+      <li><strong>Phone</strong>: when you uninstall the app, the information in the app’s private storage (information about the connected PC, the device token, settings, overdub recordings and temporary copies) is removed from your device. Files saved to Music/TABband (WAV and MP3) remain, so delete them as needed with a file manager app or similar.</li>
       <li><strong>Removing your phone from the PC</strong>: run <code>studio-relay devices</code> on your PC to see the list of connected phones. Run <code>studio-relay revoke &lt;ID&gt;</code> to remove that phone; connections from it will no longer be accepted. <code>studio-relay reset</code> recreates the certificate and removes all phones.</li>
       <li><strong>Deleting all relay settings</strong>: stop the relay, then delete the settings folder described in “Information stored on your PC” above (<code>%AppData%\studio-relay</code> on Windows).</li>
       <li><strong>Songs and audio</strong>: delete the songs you made and the audio you sent from the ACE Music library on your PC. Follow ACE Music’s documentation for how to delete them.</li>
