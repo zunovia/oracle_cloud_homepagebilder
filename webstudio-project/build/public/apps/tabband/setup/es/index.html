@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preparar el PC para TABband — Instala ACE Music y el relé, y conecta tu móvil | Sur Communication Inc.</title>
+<meta name="description" content="Guía paso a paso para preparar el PC y usar la app de Android TABband. Instala en tu PC el software de composición con IA ACE Music (gratis) y el relé studio-relay, y conecta tu móvil por QR en la misma Wi-Fi. Las canciones se crean en tu PC y no se envían a la nube.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://surc.online/apps/tabband/setup/es/">
+<link rel="alternate" hreflang="ja" href="https://surc.online/apps/tabband/setup/">
+<link rel="alternate" hreflang="en" href="https://surc.online/apps/tabband/setup/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://surc.online/apps/tabband/setup/zh-hans/">
+<link rel="alternate" hreflang="ko" href="https://surc.online/apps/tabband/setup/ko/">
+<link rel="alternate" hreflang="de" href="https://surc.online/apps/tabband/setup/de/">
+<link rel="alternate" hreflang="es" href="https://surc.online/apps/tabband/setup/es/">
+<link rel="alternate" hreflang="fr" href="https://surc.online/apps/tabband/setup/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://surc.online/apps/tabband/setup/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://surc.online/apps/tabband/setup/en/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Preparar el PC para TABband — Instala ACE Music y el relé, y conecta tu móvil">
+<meta property="og:description" content="Guía paso a paso para instalar ACE Music y el relé studio-relay en tu PC y conectar tu móvil por QR en la misma Wi-Fi.">
+<meta property="og:url" content="https://surc.online/apps/tabband/setup/es/">
+<meta property="og:image" content="https://surc.online/images/apps/tabband-icon.png">
+<link rel="icon" href="/images/apps/tabband-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/apps.css">
+</head>
+<body class="theme-tabband guide">
+
+<nav class="topbar" aria-label="Ruta de navegación">
+  <div class="wrap">
+    <a href="/" class="topbar-brand">Sur Communication</a>
+    <ol class="crumbs">
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/apps/">Apps</a></li>
+      <li><span aria-current="page">Preparar el PC para TABband</span></li>
+    </ol>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="app-hero">
+      <img src="/images/apps/tabband-icon.png" alt="Icono de la app TABband" class="app-icon app-icon-lg" width="92" height="92">
+      <div class="app-hero-body">
+        <span class="eyebrow">TABband · PC Setup</span>
+        <h1>Preparar el PC<br>para usar TABband</h1>
+        <p class="lede">
+          TABband es una <strong>app de Android para manejar desde el móvil «ACE Music», un software de composición con IA que funciona en tu propio PC</strong>.
+          En esta página te explicamos, paso a paso, cómo instalar dos programas en el PC y conectarlo con el móvil. Solo hay que hacerlo una vez.
+        </p>
+        <div class="badges" style="margin-top:1.4rem">
+          <span class="badge">Android 13 o posterior</span>
+          <span class="badge">Móvil y PC en la misma Wi-Fi</span>
+          <span class="badge">Las canciones no se envían a la nube</span>
+          <span class="badge badge-soon">Próximamente en Google Play</span>
+        </div>
+        <nav class="lang-switch" aria-label="Elegir idioma">
+          <ul>
+            <li><a href="/apps/tabband/setup/" hreflang="ja" lang="ja">日本語</a></li>
+            <li><a href="/apps/tabband/setup/en/" hreflang="en" lang="en">English</a></li>
+            <li><a href="/apps/tabband/setup/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+            <li><a href="/apps/tabband/setup/ko/" hreflang="ko" lang="ko">한국어</a></li>
+            <li><a href="/apps/tabband/setup/de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><span aria-current="true" lang="es">Español</span></li>
+            <li><a href="/apps/tabband/setup/fr/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/apps/tabband/setup/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" aria-label="Índice">
+    <div class="wrap">
+      <nav class="toc" aria-labelledby="toc-title">
+        <p class="toc-title" id="toc-title">Contenido de esta página</p>
+        <ol>
+          <li><a href="#overview">Introducción (el proceso completo)</a></li>
+          <li><a href="#check-pc">¿Sirve tu PC?</a></li>
+          <li><a href="#install-ace">Instalar ACE Music</a></li>
+          <li><a href="#install-relay">Instalar el relé</a></li>
+          <li><a href="#connect">Conectar el móvil</a></li>
+          <li><a href="#daily">Uso diario</a></li>
+          <li><a href="#trouble">Si algo no funciona</a></li>
+          <li><a href="#sheetsage2">(Opcional) Para quien quiera crear partituras desde audio</a></li>
+          <li><a href="#privacy">Seguridad y privacidad</a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section class="section" id="overview" aria-labelledby="h-overview">
+    <div class="wrap">
+      <h2 id="h-overview">Introducción (el proceso completo)</h2>
+      <p>
+        Las canciones no se crean en el móvil, sino en <strong>tu PC</strong>. A través de la misma Wi-Fi, el móvil le dice al PC «crea una canción así», y luego escuchas o guardas la canción terminada.
+        Para ello, hay que instalar estos dos programas en el PC.
+      </p>
+
+      <figure class="net-fig" aria-labelledby="fig-net-cap">
+        <div class="net-row">
+          <div class="net-box">
+            <div class="net-box-title">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18.5" x2="13" y2="18.5"/></svg>
+              Móvil
+            </div>
+            <p>La app <strong>TABband</strong>. Envía al PC la descripción de la canción, la letra o la partitura, y reproduce la canción terminada.</p>
+          </div>
+          <div class="net-link">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>
+            <span>Misma Wi-Fi<br>(conexión cifrada)</span>
+            <span class="net-arrow net-arrow-h" aria-hidden="true">⇄</span>
+            <span class="net-arrow net-arrow-v" aria-hidden="true">⇅</span>
+          </div>
+          <div class="net-box">
+            <div class="net-box-title">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="13" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Tu PC
+            </div>
+            <div class="net-pc-inner">
+              <div class="net-part">
+                <b>Relé studio-relay</b>
+                <span>Un pequeño programa nuestro (gratis) que conecta de forma segura el móvil con ACE Music</span>
+              </div>
+              <div class="net-part">
+                <b>ACE Music</b>
+                <span>El software de IA que crea las canciones. Lo publica gratis otro desarrollador</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption id="fig-net-cap">Figura: TABband, en el móvil, se conecta al relé del PC dentro de la misma Wi-Fi, y el relé pasa las peticiones a ACE Music. No pasa por ningún servidor de Internet.</figcaption>
+      </figure>
+
+      <h3 id="flow">Pasos de la preparación</h3>
+      <ol class="flow-cards">
+        <li><b>Comprobar si tu PC sirve</b><span>La dificultad de la instalación depende del tipo de GPU (la pieza que procesa los gráficos).</span><a href="#check-pc">Cómo comprobarlo</a></li>
+        <li><b>Instalar ACE Music</b><span>Se instala con el instalador oficial y, la primera vez, descarga el modelo de IA (unos 13 GB).</span><a href="#install-ace">Cómo instalarlo</a></li>
+        <li><b>Instalar el relé</b><span>Descárgalo, descomprímelo y abre <code>start.bat</code>: aparecerá un código QR.</span><a href="#install-relay">Cómo instalarlo</a></li>
+        <li><b>Conectar el móvil</b><span>Escanea el QR en la pestaña «PC» de TABband y ya está listo.</span><a href="#connect">Cómo conectarlo</a></li>
+      </ol>
+
+      <h3 id="need">Qué necesitas</h3>
+      <ul class="feature-list">
+        <li><strong>Un móvil Android</strong> — Android 13 o posterior. No hay versión para iPhone.</li>
+        <li><strong>Un PC</strong> — Windows (64 bits), Mac (Apple silicon) o Linux. Lo comprobamos en detalle en <a href="#check-pc">la siguiente sección</a>.</li>
+        <li><strong>La misma Wi-Fi</strong> — Conecta el móvil y el PC a la misma red de casa o de la oficina. Desde fuera de casa no se puede conectar al PC de casa.</li>
+        <li><strong>Unos 13 GB o más libres en disco</strong> — Para el modelo de IA. También hace falta espacio para los componentes que ejecutan la IA.</li>
+        <li><strong>Internet</strong> — Para descargar el software y el modelo (solo la primera vez).</li>
+      </ul>
+
+      <h3 id="time">Tiempos aproximados</h3>
+      <div class="table-scroll">
+        <table class="table-plain">
+          <thead>
+            <tr><th scope="col">Tarea</th><th scope="col">Tiempo aproximado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Descarga del modelo (solo la primera vez)</td><td>Unos 13 GB. El tiempo depende mucho de la velocidad de tu conexión. Puedes pausarla y continuarla después.</td></tr>
+            <tr><td>Preparación cada vez que se abre ACE Music</td><td>Unos minutos, según el PC.<br>Ejemplo: unos 5 minutos en nuestro PC de desarrollo.</td></tr>
+            <tr><td>Tiempo para crear una canción</td><td>Varía mucho según la GPU.<br>Ejemplo: en nuestro PC de desarrollo, una canción de 20 s con partitura tarda unos 110 s, y una de 30 s sin partitura, unos 170 s.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead-in" style="font-size:0.84rem;margin-top:0.7rem">
+        Los «ejemplos» se midieron en nuestro PC de desarrollo (Windows, AMD Radeon 860M [GPU integrada en la CPU], con la vía C++ «para usuarios avanzados» que se explica más abajo). Con una GPU rápida tarda menos.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="check-pc" aria-labelledby="h-check-pc">
+    <div class="wrap">
+      <h2 id="h-check-pc">¿Sirve tu PC?</h2>
+      <p>
+        La forma de instalar ACE Music depende del tipo de <strong>GPU</strong> de tu PC (la pieza que procesa los gráficos; con ella la IA también funciona más rápido).
+        A partir de la documentación oficial de ACE Music, lo dividimos en estos 3 grupos.
+      </p>
+
+      <div class="tier-grid">
+        <div class="tier tier-easy">
+          <h3><span class="tier-label">Fácil</span><span class="tier-head">Se instala siguiendo las indicaciones de la pantalla</span></h3>
+          <ul>
+            <li>Mac (Apple silicon: M1 o posterior)</li>
+            <li>Windows + GPU de NVIDIA</li>
+            <li>Linux + GPU de NVIDIA</li>
+            <li>Linux + GPU de AMD</li>
+          </ul>
+          <p>Instala y abre el instalador oficial: la pantalla te guía hasta la configuración adecuada para tu GPU y la descarga del modelo.</p>
+        </div>
+        <div class="tier tier-adv">
+          <h3><span class="tier-label">Para usuarios avanzados</span><span class="tier-head">Preparas el entorno tú mismo</span></h3>
+          <ul>
+            <li>Windows + GPU de AMD</li>
+            <li>Otras GPU</li>
+            <li>Sin GPU (solo CPU)</li>
+          </ul>
+          <p>No los cubre la configuración automática oficial. Hay que preparar a mano, con comandos, el entorno que ejecuta la IA.</p>
+        </div>
+        <div class="tier tier-no">
+          <h3><span class="tier-label">No compatible</span><span class="tier-head">ACE Music no funciona</span></h3>
+          <ul>
+            <li>Mac con Intel</li>
+          </ul>
+          <p>En Mac, la versión oficial de ACE Music es solo para Apple silicon.</p>
+        </div>
+      </div>
+
+      <h3 id="find-gpu">Cómo saber qué GPU tiene tu PC</h3>
+      <p><strong>Windows</strong></p>
+      <ol class="step-list">
+        <li>Pulsa a la vez <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">Mayús</kbd> + <kbd class="ui-label">Esc</kbd> para abrir el <span class="ui-label">Administrador de tareas</span>.</li>
+        <li>Pulsa <span class="ui-label">Rendimiento</span> a la izquierda.</li>
+        <li>Pulsa <span class="ui-label">GPU</span>. El nombre de la GPU aparece arriba a la derecha.
+          <span class="step-sub">Si el nombre incluye «NVIDIA», «GeForce» o «RTX», es NVIDIA; si incluye «AMD» o «Radeon», es AMD. Si hay dos GPU, mira las dos. «Memoria de GPU dedicada» es la cantidad de memoria de la GPU.</span>
+        </li>
+      </ol>
+      <p><strong>Mac</strong></p>
+      <ol class="step-list">
+        <li>Pulsa el menú Apple (el icono de la manzana), arriba a la izquierda de la pantalla.</li>
+        <li>Pulsa <span class="ui-label">Acerca de este Mac</span>.</li>
+        <li>Si en «Chip» aparece «Apple M1», «Apple M2», etc., es Apple silicon (compatible). Si en «Procesador» aparece «Intel», es un Mac con Intel (no compatible).</li>
+      </ol>
+
+      <div class="tip">
+        <b class="box-title">Orientación (según la documentación oficial de ACE Music)</b>
+        <ul>
+          <li><strong>8 GB o más de memoria de GPU</strong>. También funciona con menos memoria o solo con la CPU, pero tarda más.</li>
+          <li><strong>Unos 13 GB o más libres en disco</strong> (para el modelo). También hace falta espacio para los componentes que ejecutan la IA.</li>
+        </ul>
+      </div>
+
+      <h3 id="advanced">Si tu PC es «para usuarios avanzados»</h3>
+      <p>
+        Con Windows + GPU de AMD, la configuración automática de ACE Music se detiene sin descargar nada (es el comportamiento descrito en la documentación oficial).
+        Primero hay que preparar tú mismo el entorno que ejecuta la IA, siguiendo los pasos oficiales de abajo.
+        Todo se hace con comandos e incluye preparar un entorno de Python (y, en la vía C++, convertir el modelo). <strong>Lleva tiempo incluso a quien tiene experiencia.</strong>
+      </p>
+      <ul class="feature-list ext-links">
+        <li><strong>Windows + GPU de AMD</strong> — «<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md#amd-gpu-on-windows" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">AMD GPU on Windows</a>» en la documentación oficial (en inglés). Usa PyTorch para ROCm y Python 3.14.</li>
+        <li><strong>Otras GPU o solo CPU</strong> — «<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/backend/README.md#run-the-c-backend" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">Run the C++ backend</a>» en la documentación oficial (en inglés). Funciona con Vulkan (un sistema que sirve para muchas GPU) o con la CPU. Hay que convertir el modelo al formato GGUF.</li>
+        <li><strong>Requisitos de cada equipo</strong> — «<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">Install and models</a>» en la documentación oficial (en inglés).</li>
+      </ul>
+      <p class="lead-in" style="font-size:0.86rem">
+        Como referencia: nuestro PC de desarrollo (Windows + AMD Radeon 860M) se instaló con la vía C++ (Vulkan). La documentación oficial de ACE Music no está traducida al español; los enlaces llevan al original en inglés.
+      </p>
+      <p class="lead-in" style="font-size:0.86rem">
+        Linux + GPU de AMD sí lo cubre la configuración automática, pero necesita un compilador de C (según la documentación oficial, en Ubuntu y Debian: <code>sudo apt install gcc</code>). Si no lo tienes, la configuración se detiene antes de descargar.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="install-ace" aria-labelledby="h-install-ace">
+    <div class="wrap">
+      <h2 id="h-install-ace">Instalar ACE Music</h2>
+
+      <div class="tip">
+        <b class="box-title">ACE Music es software de otro desarrollador</b>
+        <p>
+          ACE Music es un software que su desarrollador publica de forma gratuita. No es software nuestro (el desarrollador de TABband).
+          Antes de instalarlo, revisa las condiciones de uso de ACE Music.
+        </p>
+        <ul class="ext-links">
+          <li>Modelo de IA (pesos): <a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" lang="en">ACE Music v1 Flash Community License Agreement</a> (en inglés)</li>
+          <li>Código fuente del software: <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" lang="en">Apache License 2.0</a> (en inglés)</li>
+          <li>Sitio oficial: <a href="https://acemusic.ai" target="_blank" rel="noopener noreferrer">acemusic.ai</a>　Descarga oficial: <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">ACE-Music-V1-Flash en GitHub</a></li>
+        </ul>
+      </div>
+
+      <h3 id="ace-download">1. Descargar</h3>
+      <p>Si tu PC es del grupo «Fácil», usa el instalador oficial. Pulsa el que corresponda a tu PC (se descarga la versión más reciente desde el GitHub oficial).</p>
+      <div class="btn-row ext-links" style="margin:0.4rem 0 1rem">
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-Windows-x64-setup.exe" class="btn btn-primary" rel="noopener noreferrer">Para Windows</a>
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-macOS-arm64.dmg" class="btn btn-primary" rel="noopener noreferrer">Para Mac (Apple silicon)</a>
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-Linux-x86_64.AppImage" class="btn btn-primary" rel="noopener noreferrer">Para Linux (AppImage)</a>
+      </div>
+      <p class="lead-in" style="font-size:0.86rem">
+        Nombres de archivo: en Windows, <code>ACE-Music-Windows-x64-setup.exe</code>; en Mac, <code>ACE-Music-macOS-arm64.dmg</code>; en Linux, <code>ACE-Music-Linux-x86_64.AppImage</code>.
+        El <code>.msi</code> de Windows y los <code>.deb</code> y <code>.rpm</code> de Linux están en la <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest" target="_blank" rel="noopener noreferrer">página oficial de versiones</a>.
+        Una vez instalado, ACE Music se actualiza solo a las versiones nuevas.
+      </p>
+
+      <h3 id="ace-install">2. Instalar en el PC</h3>
+      <p><strong>Windows</strong></p>
+      <ol class="step-list">
+        <li>Abre el archivo descargado <code>ACE-Music-Windows-x64-setup.exe</code>.</li>
+        <li>Sigue las indicaciones de la pantalla hasta terminar la instalación.</li>
+      </ol>
+      <p><strong>Mac</strong></p>
+      <ol class="step-list">
+        <li>Abre el <code>.dmg</code> descargado.</li>
+        <li>Arrastra <span class="ui-label">ACE Music</span> a la carpeta <span class="ui-label">Aplicaciones</span>.</li>
+        <li>Abre ACE Music desde la carpeta <span class="ui-label">Aplicaciones</span>.</li>
+      </ol>
+      <div class="warn">
+        <b class="box-title">Si en el Mac aparece «no se puede verificar el desarrollador» o algo parecido y no se abre</b>
+        <p>Hazlo solo si lo descargaste de la página oficial y confías en él:</p>
+        <ul>
+          <li>Abre <span class="ui-label">Ajustes del Sistema</span> → <span class="ui-label">Privacidad y seguridad</span> y, más abajo, pulsa <span class="ui-label">Abrir igualmente</span>.</li>
+          <li>En macOS 14 también puedes hacer clic derecho en ACE Music en el Finder y elegir <span class="ui-label">Abrir</span>.</li>
+          <li>Si dice que está «dañado», borra el archivo y vuelve a descargarlo de la página oficial. Más información: <a href="https://support.apple.com/es-es/102445" target="_blank" rel="noopener noreferrer">artículo de soporte de Apple</a></li>
+        </ul>
+      </div>
+      <p><strong>Linux</strong></p>
+      <ol class="step-list">
+        <li>Instala el <code>.AppImage</code> (o el <code>.deb</code> o <code>.rpm</code>) como lo haces normalmente en tu distribución, y ábrelo.</li>
+      </ol>
+
+      <h3 id="ace-first">3. Configuración del primer inicio (4 pasos)</h3>
+      <p>Solo la primera vez, ACE Music muestra varias pantallas de configuración seguidas. El idioma de la pantalla se adapta al del PC, así que los nombres de los botones pueden variar un poco respecto a los de abajo (añadimos el nombre en inglés).</p>
+      <ol class="step-list">
+        <li><strong>Este equipo</strong> (This computer)<span class="step-sub">Muestra la GPU, su memoria y la memoria del PC. Compruébalo y continúa.</span></li>
+        <li><strong>Cómo se ejecutarán los modelos</strong> (How the models will run)<span class="step-sub">Ya está elegida la configuración adecuada para tu GPU. <strong>Si dudas, deja la recomendada</strong> y continúa.</span></li>
+        <li><strong>Archivos del modelo</strong> (Model files)<span class="step-sub">Pulsa <span class="ui-label">Download the models</span> (descargar los modelos) para obtener el modelo de IA. Se muestra el tamaño, y puedes pausar la descarga y continuarla después. Para el modelo que crea las canciones, deja «Flash», que viene elegido de inicio.</span></li>
+        <li><strong>Inicio</strong> (Start)<span class="step-sub">Al pulsarlo, empieza la preparación de los componentes que ejecutan la IA y el arranque de la IA. La primera vez tarda más porque también descarga esos componentes. Se muestran el tiempo empleado y un registro.</span></li>
+      </ol>
+      <p>
+        Cuando termina la preparación, se abre la pantalla de música de ACE Music. Ahí también se ve cómo se carga el modelo y el «calentamiento» (la preparación para que la IA esté lista).
+        A partir de la segunda vez, al abrirlo pasa directamente a esta preparación.
+      </p>
+      <div class="warn">
+        <b class="box-title">Si cierras la ventana de ACE Music, la IA también se detiene</b>
+        <p>
+          Mientras se crean canciones, deja ACE Music abierto.
+          Si en los ajustes de ACE Music elegiste «Minimize to the tray when closed» (minimizar a la bandeja al cerrar), la IA sigue funcionando aunque cierres la ventana.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install-relay" aria-labelledby="h-install-relay">
+    <div class="wrap">
+      <h2 id="h-install-relay">Instalar el relé</h2>
+      <p>
+        El <strong>relé (studio-relay)</strong> es un pequeño programa nuestro que conecta de forma segura el móvil con ACE Music en el PC (gratis, Apache License 2.0).
+        ACE Music solo acepta órdenes desde el propio PC. El relé abre en la Wi-Fi una entrada protegida con cifrado y emparejamiento (un intercambio de clave que se hace una sola vez, con el QR), y solo pasa a ACE Music las acciones para crear y escuchar canciones.
+      </p>
+      <p>
+        El relé no se queda instalado en segundo plano. Se detiene al cerrar su ventana y no se abre solo al encender el PC.
+      </p>
+
+      <h3 id="relay-download">1. Descargar</h3>
+      <div class="btn-row" style="margin:0.4rem 0 1rem">
+        <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Descargar el relé (GitHub)</a>
+      </div>
+      <p class="lead-in" style="font-size:0.86rem">En la página que se abre, elige en «Assets» el archivo que corresponda a tu PC.</p>
+
+      <h3 id="relay-start">2. Descomprimir y abrir (Windows)</h3>
+      <ol class="step-list">
+        <li>Haz clic derecho en el zip descargado, elige <span class="ui-label">Extraer todo</span> y descomprímelo en la carpeta que quieras.</li>
+        <li>En la carpeta descomprimida, haz doble clic en <code>start.bat</code>. Se abre una ventana negra.
+          <span class="step-sub">Si aparece «Windows protegió su PC», pulsa <span class="ui-label">Más información</span> y luego <span class="ui-label">Ejecutar de todas formas</span> (Run anyway).</span>
+        </li>
+        <li>La primera vez aparece un aviso del Firewall de Windows. Marca <span class="ui-label">Redes privadas</span> y pulsa <span class="ui-label">Permitir acceso</span>.
+          <span class="step-sub">Si no lo permites, el móvil no podrá conectarse. No hace falta permitir «Redes públicas».</span>
+        </li>
+        <li>En la ventana aparece un <strong>código QR</strong>. Pasa a <a href="#connect">«Conectar el móvil»</a>.</li>
+      </ol>
+      <div class="tip">
+        <b class="box-title">El código QR sirve «10 minutos y para 1 móvil»</b>
+        <p>
+          Pasados 10 minutos, cierra la ventana del relé y vuelve a abrir <code>start.bat</code>: aparecerá un código QR nuevo.
+          El texto de la ventana está en inglés (por ejemplo, «Pairing is open until … (10 minutes, one phone, one time)» significa «se puede conectar hasta …: 10 minutos, 1 móvil, 1 sola vez»).
+        </p>
+      </div>
+
+      <h3 id="relay-mac-linux">En Mac y Linux</h3>
+      <p>
+        En la carpeta descomprimida, abre <code>start.sh</code> desde el Terminal (la pantalla donde se escriben comandos). Cuando aparezca el código QR, todo es igual que en Windows.
+      </p>
+
+      <div class="warn">
+        <b class="box-title">Deja abierta la ventana del relé mientras lo uses</b>
+        <p>Si cierras la ventana (o pulsas <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>), el relé se detiene y el móvil ya no puede conectarse.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="connect" aria-labelledby="h-connect">
+    <div class="wrap">
+      <h2 id="h-connect">Conectar el móvil</h2>
+      <div class="btn-row" style="margin:0.2rem 0 1rem">
+        <span class="btn btn-disabled" aria-disabled="true">Próximamente en Google Play</span>
+      </div>
+      <ol class="step-list">
+        <li>Instala <strong>TABband</strong> desde Google Play (Android 13 o posterior).</li>
+        <li>Abre TABband y lee los términos de uso. Marca <span class="ui-label">He leído lo anterior y acepto cumplirlo</span> y pulsa <span class="ui-label">Aceptar y empezar</span>.</li>
+        <li>Pulsa la pestaña <span class="ui-label">PC</span> en la parte inferior de la pantalla.</li>
+        <li>Pulsa <span class="ui-label">Escanear QR</span>. La primera vez te pedirá permiso para usar la cámara: concédelo.</li>
+        <li>Encuadra en el marco de la pantalla del móvil el código QR de la ventana del relé en el PC.</li>
+        <li>Cuando la pestaña «PC» muestre <span class="ui-label">Listo</span>, la preparación ha terminado.</li>
+      </ol>
+      <p class="lead-in" style="font-size:0.88rem">
+        Si no puedes usar la cámara, en la pestaña «PC» pulsa <span class="ui-label">Pegar el texto</span>, pega el texto de la línea «Pairing text» de la ventana del relé (el que empieza por <code>studiorelay://</code>) y pulsa <span class="ui-label">Conectar</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="daily" aria-labelledby="h-daily">
+    <div class="wrap">
+      <h2 id="h-daily">Uso diario</h2>
+      <p>A partir de la segunda vez, empieza en este orden. <strong>No hace falta escanear el QR</strong> (la ventana del relé muestra un QR, pero no tienes que escanearlo).</p>
+      <ol class="step-list">
+        <li><strong>Abre ACE Music en el PC</strong> y espera a que esté listo.<span class="step-sub">Tarda unos minutos, según el PC (ejemplo: unos 5 minutos en nuestro PC de desarrollo).</span></li>
+        <li><strong>Abre el relé en el PC</strong> (en Windows, <code>start.bat</code>).</li>
+        <li><strong>Abre TABband en el móvil</strong>; en la pestaña <span class="ui-label">Crear</span>, escribe la descripción de la canción (cómo es) y, si quieres, la letra, y pulsa <span class="ui-label">Crear</span>.</li>
+      </ol>
+      <ul class="feature-list">
+        <li><strong>Crear desde una partitura</strong> — Puedes añadir una partitura con <span class="ui-label">Pegar ABC</span> o <span class="ui-label">Abrir un archivo</span> (también abre los MIDI de TABrec). Después de añadirla, elige «<span class="ui-label">Cuánto arregla la IA</span>».</li>
+        <li><strong>Mientras esperas</strong> — Una canción puede tardar desde unos minutos hasta más de diez. Aunque cierres la app, el PC sigue trabajando y te avisa con una notificación cuando termine.</li>
+        <li><strong>Canciones terminadas</strong> — En la pestaña <span class="ui-label">Canciones</span> puedes escucharlas, guardarlas en el móvil y ver la partitura.</li>
+        <li><strong>No dejes que el PC entre en suspensión</strong> — Mientras se crean canciones, evita que el PC entre en suspensión.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="trouble" aria-labelledby="h-trouble">
+    <div class="wrap">
+      <h2 id="h-trouble">Si algo no funciona</h2>
+      <div class="table-scroll">
+        <table class="table-plain">
+          <thead>
+            <tr><th scope="col">Qué pasa</th><th scope="col">Qué comprobar y cómo solucionarlo</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>El móvil no se conecta al PC (aparece «No se puede llegar al PC»)</td>
+              <td>Que el móvil y el PC estén en la misma Wi-Fi. Que la ventana del relé esté abierta en el PC. Que en el aviso del firewall de la primera vez permitieras «Redes privadas».</td>
+            </tr>
+            <tr>
+              <td>No permití el acceso en el aviso del firewall</td>
+              <td>En Windows, ve a <span class="ui-label">Seguridad de Windows</span> → <span class="ui-label">Firewall y protección de red</span> → <span class="ui-label">Permitir una aplicación a través del firewall</span> (Allow an app through firewall) y marca «Privada» para studio-relay. El relé usa los puertos 23800–23809.</td>
+            </tr>
+            <tr>
+              <td>Al escanear el QR aparece «El código de emparejamiento no sirve»</td>
+              <td>El QR caduca a los 10 minutos y solo se puede usar una vez. Cierra la ventana del relé, abre <code>start.bat</code> de nuevo y escanea el QR nuevo.</td>
+            </tr>
+            <tr>
+              <td>Aparece «ACE Music aún está cargando el modelo» o «Cargando el modelo…»</td>
+              <td>ACE Music tarda unos minutos en prepararse después de abrirlo. Si esperas, empezará a crear la canción en cuanto esté listo.</td>
+            </tr>
+            <tr>
+              <td>Aparece «ACE Music no está en ejecución»</td>
+              <td>Abre ACE Music en el PC. Si cierras su ventana, la IA también se detiene.</td>
+            </tr>
+            <tr>
+              <td>Aparece «ACE Music en el PC se ha detenido» o «Falló la carga del modelo»</td>
+              <td>Cierra ACE Music en el PC y vuelve a abrirlo.</td>
+            </tr>
+            <tr>
+              <td>Un día dejó de conectar (cambió la dirección del PC)</td>
+              <td>Al reiniciar el router, por ejemplo, la dirección IP del PC (su dirección dentro de la red) puede cambiar. Reinicia el relé para que muestre un QR nuevo y escanéalo con <span class="ui-label">Escanear un QR nuevo</span> en la pestaña «PC» de la app. Si es el mismo PC, no se añade otro dispositivo registrado.<br>Si en el router asignas siempre la misma dirección a este PC (por ejemplo, con una «reserva DHCP»), te ahorras este paso.</td>
+            </tr>
+            <tr>
+              <td>El PC estaba en suspensión</td>
+              <td>Al salir de la suspensión, comprueba que ACE Music y el relé siguen funcionando.</td>
+            </tr>
+            <tr>
+              <td>Las canciones tardan mucho</td>
+              <td>El tiempo varía mucho según la GPU. En un PC solo con CPU tarda especialmente.</td>
+            </tr>
+            <tr>
+              <td>Tengo problemas para instalar ACE Music</td>
+              <td>ACE Music es software de otro desarrollador. Consulta las <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">instrucciones oficiales de instalación</a> (en inglés).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead-in" style="font-size:0.88rem;margin-top:0.9rem">
+        Si aun así no se soluciona, escríbenos desde el <a href="/contact/">formulario de contacto</a> o a <a href="mailto:info@surc.online">info@surc.online</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="sheetsage2" aria-labelledby="h-sheetsage2">
+    <div class="wrap">
+      <h2 id="h-sheetsage2">(Opcional) Para quien quiera crear partituras desde audio</h2>
+      <p>
+        <span class="ui-label">Crear una partitura desde audio</span> es una función de TABband que envía tu propia grabación al PC y la convierte en partitura.
+        Para usarla, tienes que preparar tú mismo <strong>SheetSage2</strong> (una IA que transcribe la melodía y los acordes de un audio) en ACE Music, en tu PC.
+        Si no vas a usar esta función, puedes saltarte esta sección.
+      </p>
+      <div class="warn">
+        <b class="box-title">SheetSage2 no se puede usar con fines comerciales</b>
+        <ul>
+          <li>El modelo de SheetSage2 tiene una <strong>licencia no comercial (CC BY-NC 4.0)</strong>. Cada usuario lo instala y lo usa por su cuenta; no está incluido ni en TABband ni en ACE Music. <strong>No se puede usar con fines comerciales.</strong></li>
+          <li>Solo puedes usarlo con <strong>canciones sobre las que tengas derechos (canciones propias o con permiso)</strong>.</li>
+        </ul>
+      </div>
+      <h3 id="ss2-need">Qué necesitas (según la documentación oficial de ACE Music)</h3>
+      <ul class="feature-list ext-links">
+        <li><strong>Unos 2,7 GB</strong> — En total, <a href="https://huggingface.co/m-a-p/SheetSage2" target="_blank" rel="noopener noreferrer">SheetSage2</a> y su componente <a href="https://huggingface.co/m-a-p/MERT-v2-FullSong" target="_blank" rel="noopener noreferrer">MERT-v2-FullSong</a>. Los dos requieren permiso de acceso en Hugging Face.</li>
+        <li><strong>Python 3.10 o 3.11</strong> y <strong>FFmpeg</strong> (una herramienta para manejar archivos de audio).</li>
+        <li>Si lo ejecutas en la GPU, usa más memoria de GPU, aparte de la que usa la IA que crea las canciones.</li>
+      </ul>
+      <h3 id="ss2-steps">Cómo prepararlo</h3>
+      <ol class="step-list">
+        <li>Abre la pantalla de ACE Music en el PC.</li>
+        <li>Abre una canción de la biblioteca y pulsa <span class="ui-label">Cover</span>.</li>
+        <li>La primera vez, la pantalla muestra cómo instalar SheetSage2. Instálalo siguiendo esas indicaciones e indica la carpeta de SheetSage2.</li>
+        <li>Pulsa <span class="ui-label">Check</span> para comprobar que funciona.</li>
+      </ol>
+      <p class="lead-in ext-links" style="font-size:0.86rem">
+        Para más detalles, consulta «<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/COVER.md" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">Make a cover</a>» en la documentación oficial de ACE Music (en inglés). Hay que escribir algunos comandos.
+        La transcripción (pasar el audio a partitura) puede tener errores, y esos errores aparecen tal cual en la canción. Revísala con «<span class="ui-label">Ver en pentagrama</span>» en la app.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="privacy" aria-labelledby="h-privacy">
+    <div class="wrap">
+      <h2 id="h-privacy">Seguridad y privacidad</h2>
+      <ul class="feature-list">
+        <li><strong>Las canciones no se envían a servidores de Internet</strong> — La descripción, la letra, la partitura y la canción terminada se quedan solo en tu PC y en tu móvil. TABband no tiene servidor.</li>
+        <li><strong>La conexión está cifrada</strong> — La comunicación entre el móvil y el PC va cifrada, y el móvil solo se comunica con el PC cuyo QR escaneó al principio.</li>
+        <li><strong>Solo pasan las acciones para crear y escuchar canciones</strong> — El relé no deja pasar acciones como cambiar los ajustes de ACE Music o detenerlo. No acepta conexiones que no vengan de la red de tu casa u oficina (direcciones privadas).</li>
+        <li><strong>El micrófono, solo para «<span class="ui-label">Grabar encima</span>»</strong> — Lo que grabas se queda solo en el móvil y no se envía a ningún sitio. Los WAV guardados van a la carpeta Music/TABband del móvil y otras apps también pueden abrirlos.</li>
+        <li><strong>Las conexiones de ACE Music</strong> — ACE Music usa Internet para descargar el modelo (desde Hugging Face o ModelScope) y para buscar versiones nuevas. Para más detalles, consulta la información de su desarrollador.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="dev-name">Sur Communication Inc.</p>
+    <p>5F, 39-18 Daikancho, Higashi-ku, Nagoya, Aichi, Japan</p>
+    <ul class="foot-links">
+      <li><a href="/">Sitio de la empresa</a></li>
+      <li><a href="/apps/">Lista de apps</a></li>
+      <li><a href="/apps/terms/en/" hreflang="en">Términos de uso de las apps (en inglés)</a></li>
+      <li><a href="/contact/">Contacto</a></li>
+      <li><a href="/privacy/">Política de privacidad</a></li>
+      <li><a href="/terms/">Términos de uso</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Sur Communication Inc. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="/apps/apps.js" defer></script>
+
+</body>
+</html>

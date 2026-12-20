@@ -237,6 +237,15 @@
     --header-bg: #23213C;
 }
 
+/* TABband: ロゴの黒 × ロゴの青（#2F7BFF を文字が読めるよう濃くする） */
+.theme-tabband {
+    --brand: #1A5FE0;
+    --brand-dark: #144AB4;
+    --brand-tint: #EAF2FF;
+    --brand-ink: #FFFFFF;
+    --header-bg: #07080C;
+}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -1407,3 +1416,272 @@ th { background: var(--brand-tint); color: var(--brand-dark); font-weight: 700; 
     * { animation: none !important; transition: none !important; }
     .app-card:hover, .btn-primary:hover { transform: none; }
 }
+
+/* ===========================================
+   手順の案内ページ（/apps/tabband/setup/ など）で使う部品。
+   ここから下は足しただけ。上の既存の指定は変えていない。
+   ページ全体に効く指定は、body の .guide の中だけに限る（ほかのページの見た目を変えないため）。
+   =========================================== */
+
+/* --- 言語の切り替え（訳を足したら li を増やす） --- */
+.guide .lang-switch { margin-top: 1.4rem; font-size: 0.82rem; }
+.guide .lang-switch ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.guide .lang-switch a, .guide .lang-switch [aria-current] {
+    display: inline-block;
+    padding: 0.15rem 0.7rem;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    text-decoration: none;
+    color: var(--muted);
+}
+.guide .lang-switch a:hover { border-color: var(--brand); color: var(--brand); }
+.guide .lang-switch [aria-current] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); font-weight: 700; }
+
+/* --- 目次 --- */
+.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.3rem 1.5rem;
+    box-shadow: var(--shadow);
+}
+.toc-title { font-size: 0.86rem; font-weight: 700; margin-bottom: 0.4rem; }
+.toc ol { padding-left: 1.5em; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 0.1rem 1.6rem; font-size: 0.9rem; }
+.toc a { text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+/* 見出しへ飛んだとき、上に少し余白を残す */
+.guide .section[id], .guide .section h3[id] { scroll-margin-top: 1rem; }
+
+.guide .section > .wrap > h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: 2rem 0 0.8rem;
+    line-height: 1.6;
+}
+.guide .section > .wrap > p { font-size: 0.94rem; margin-bottom: 0.9rem; }
+.guide .section > .wrap > p.lead-in { color: var(--muted); }
+
+/* --- スマホ・Wi-Fi・PC の位置関係の図（HTML と CSS で描く。狭い画面では縦に積む） --- */
+.net-fig { margin: 1.4rem 0 0.4rem; }
+.net-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 2.2fr);
+    align-items: stretch;
+    gap: 0.8rem;
+}
+.net-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.1rem 1.1rem 1rem;
+}
+.net-box-title { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; font-size: 1rem; line-height: 1.4; }
+.net-box-title svg { color: var(--brand); flex-shrink: 0; }
+.net-box p { font-size: 0.84rem; color: var(--muted); line-height: 1.7; margin: 0.4rem 0 0; }
+.net-pc-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: 0.7rem; }
+.net-part {
+    border: 1px dashed var(--brand);
+    border-radius: var(--radius-sm);
+    padding: 0.6rem 0.75rem;
+    background: var(--brand-tint);
+}
+.net-part b { display: block; font-size: 0.9rem; color: var(--brand-dark); line-height: 1.5; }
+.net-part span { display: block; font-size: 0.78rem; color: var(--muted); line-height: 1.6; }
+.net-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.2rem;
+    min-width: 6.5rem;
+    color: var(--brand);
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+.net-link .net-arrow { font-size: 1.3rem; line-height: 1; }
+.net-link .net-arrow-v { display: none; }
+.net-fig figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.7rem; }
+@media (max-width: 700px) {
+    .net-row { grid-template-columns: 1fr; }
+    .net-link { flex-direction: row; min-width: 0; padding: 0.1rem 0; }
+    .net-link .net-arrow-h { display: none; }
+    .net-link .net-arrow-v { display: inline; }
+}
+@media (max-width: 420px) {
+    .net-pc-inner { grid-template-columns: 1fr; }
+}
+
+/* --- 番号つきの大きな流れ（4 枚のカード） --- */
+.flow-cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+    gap: 0.9rem;
+    margin: 1.4rem 0 0;
+    counter-reset: flowcard;
+}
+.flow-cards li {
+    counter-increment: flowcard;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.1rem 1.1rem 1rem;
+}
+.flow-cards li::before {
+    content: counter(flowcard);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.9rem;
+    height: 1.9rem;
+    border-radius: 50%;
+    background: var(--brand);
+    color: var(--brand-ink);
+    font-weight: 800;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+.flow-cards b { display: block; font-size: 0.98rem; line-height: 1.5; }
+.flow-cards span { display: block; font-size: 0.83rem; color: var(--muted); line-height: 1.7; margin-top: 0.3rem; }
+.flow-cards a { font-size: 0.83rem; }
+
+/* --- 手順（1 つの段に 1 つの操作） --- */
+.step-list { list-style: none; counter-reset: step; display: grid; gap: 0.7rem; margin: 0.8rem 0 1.2rem; }
+.step-list > li {
+    counter-increment: step;
+    position: relative;
+    padding: 0.85rem 1rem 0.85rem 3.2rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 0.93rem;
+    line-height: 1.8;
+}
+.step-list > li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0.9rem;
+    top: 0.85rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    background: var(--brand);
+    color: var(--brand-ink);
+    font-weight: 800;
+    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.step-list .step-sub { display: block; margin-top: 0.3rem; font-size: 0.85rem; color: var(--muted); }
+.step-list ul { margin: 0.4rem 0 0 1.2em; font-size: 0.87rem; color: var(--muted); }
+
+/* --- PC が使えるかの 3 つの区分 --- */
+.tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 1rem; margin: 1rem 0 1.2rem; }
+.tier {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 6px solid var(--tier, var(--brand));
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.2rem 1.2rem 1.1rem;
+}
+.tier-easy { --tier: #11703E; }
+.tier-adv  { --tier: #A15C00; }
+.tier-no   { --tier: #5A6069; }
+.tier-label {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.12rem 0.7rem;
+    border-radius: 50px;
+    color: #FFFFFF;
+    background: var(--tier);
+}
+.tier h3 { margin: 0 0 0.4rem; font-size: 1.02rem; line-height: 1.6; }
+.tier h3 .tier-head { display: block; margin-top: 0.55rem; }
+.tier ul { margin: 0.2rem 0 0.6rem 1.15em; font-size: 0.9rem; }
+.tier p { font-size: 0.84rem; color: var(--muted); line-height: 1.75; margin: 0; }
+
+/* --- 補足・注意の箱 --- */
+.tip, .warn {
+    border-radius: var(--radius-sm);
+    padding: 0.95rem 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    margin: 1rem 0;
+}
+.tip { background: var(--brand-tint); border: 1px solid #BFD5FA; }
+.warn { background: #FFF6E5; border: 1px solid #EFC97A; color: #4A3300; }
+.tip b.box-title, .warn b.box-title { display: block; margin-bottom: 0.2rem; }
+.warn b.box-title { color: #7A4A00; }
+.tip p, .warn p { font-size: 0.9rem; margin: 0.3rem 0 0; }
+.tip ul, .warn ul { margin: 0.3rem 0 0 1.2em; }
+
+/* 押せないボタン（まだ公開していない配布先など） */
+.btn-disabled {
+    background: transparent;
+    color: var(--faint);
+    border-color: var(--border);
+    border-style: dashed;
+    cursor: not-allowed;
+}
+
+/* 押す場所・画面の文字（アプリやソフトのボタンの名前） */
+.ui-label {
+    letter-spacing: normal;
+    font-family: inherit;
+    display: inline;
+    padding: 0 0.45em;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+.guide .section code {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 0.86em;
+    background: #EEF1F6;
+    padding: 0.05em 0.35em;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+}
+
+/* 狭い表：1 列目を見出しとして太字に */
+.guide .table-plain td:first-child { font-weight: 700; color: var(--ink); min-width: 9em; }
+.guide .table-plain td { line-height: 1.75; }
+/* 狭い画面では、横に流さず 1 行ずつ縦に積む（見出しは各行の 1 列目が兼ねる） */
+@media (max-width: 600px) {
+    .guide .table-plain { min-width: 0; }
+    .guide .table-plain thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .guide .table-plain tr, .guide .table-plain td { display: block; width: 100%; }
+    .guide .table-plain tr { border: 1px solid var(--border); border-bottom: none; }
+    .guide .table-plain tr:last-child { border-bottom: 1px solid var(--border); }
+    .guide .table-plain td { border: none; }
+    .guide .table-plain td:first-child { background: var(--brand-tint); color: var(--brand-dark); padding-bottom: 0.5rem; }
+}
+
+/* --- 印刷：目次・言語の切り替え・ボタンは要らない。リンク先の URL を残す --- */
+@media print {
+    .guide .topbar, .guide .lang-switch, .guide .site-foot .foot-links { display: none; }
+    .guide { background: #FFFFFF; }
+    .net-box, .tier, .flow-cards li, .step-list > li, .toc, .guide .card { box-shadow: none; }
+    .guide .section { padding: 1.4rem 0; }
+    .guide .section, .tier, .step-list > li, .net-fig, .warn, .tip { break-inside: avoid; }
+    .ext-links a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.75em; color: #555; overflow-wrap: anywhere; }
+}
+
+/* TABband の案内ページ：中国語（簡体）と韓国語は、その文字のフォントで描く（apps.css の body は Noto Sans JP 決め打ちのため）。
+   TABband の案内ページ（body.theme-tabband）にだけ効かせ、ほかのページの見た目は変えない。 */
+html:lang(ko) body.theme-tabband { font-family: 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+html:lang(zh-Hans) body.theme-tabband { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif; }

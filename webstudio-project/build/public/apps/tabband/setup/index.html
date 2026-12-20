@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TABband の PC の準備 — ACE Music と中継を入れて、スマホとつなぐ | 一般社団法人サーコミュニケーション</title>
+<meta name="description" content="Android アプリ TABband を使うための PC の準備を、順番に案内します。PC に AI 作曲ソフト ACE Music（無料）と中継 studio-relay を入れ、同じ Wi-Fi のスマホから QR でつなぎます。曲はあなたの PC で作られ、クラウドには送りません。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://surc.online/apps/tabband/setup/">
+<link rel="alternate" hreflang="ja" href="https://surc.online/apps/tabband/setup/">
+<link rel="alternate" hreflang="en" href="https://surc.online/apps/tabband/setup/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://surc.online/apps/tabband/setup/zh-hans/">
+<link rel="alternate" hreflang="ko" href="https://surc.online/apps/tabband/setup/ko/">
+<link rel="alternate" hreflang="de" href="https://surc.online/apps/tabband/setup/de/">
+<link rel="alternate" hreflang="es" href="https://surc.online/apps/tabband/setup/es/">
+<link rel="alternate" hreflang="fr" href="https://surc.online/apps/tabband/setup/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://surc.online/apps/tabband/setup/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://surc.online/apps/tabband/setup/en/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TABband の PC の準備 — ACE Music と中継を入れて、スマホとつなぐ">
+<meta property="og:description" content="PC に ACE Music と中継 studio-relay を入れ、同じ Wi-Fi のスマホから QR でつなぐまでを、順番に案内します。">
+<meta property="og:url" content="https://surc.online/apps/tabband/setup/">
+<meta property="og:image" content="https://surc.online/images/apps/tabband-icon.png">
+<link rel="icon" href="/images/apps/tabband-icon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/apps/apps.css">
+</head>
+<body class="theme-tabband guide">
+
+<nav class="topbar" aria-label="パンくず">
+  <div class="wrap">
+    <a href="/" class="topbar-brand">Sur Communication</a>
+    <ol class="crumbs">
+      <li><a href="/">ホーム</a></li>
+      <li><a href="/apps/">アプリ</a></li>
+      <li><span aria-current="page">TABband の PC の準備</span></li>
+    </ol>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <div class="app-hero">
+      <img src="/images/apps/tabband-icon.png" alt="TABband アプリアイコン" class="app-icon app-icon-lg" width="92" height="92">
+      <div class="app-hero-body">
+        <span class="eyebrow">TABband · PC Setup</span>
+        <h1>TABband を使うための<br>PC の準備</h1>
+        <p class="lede">
+          TABband（タブバンド）は、<strong>あなたの PC で動く AI 作曲ソフト「ACE Music」を、スマホから操作する Android アプリ</strong>です。
+          このページでは、PC に 2 つのソフトを入れて、スマホとつなぐまでを、順番に説明します。はじめの 1 回だけの作業です。
+        </p>
+        <div class="badges" style="margin-top:1.4rem">
+          <span class="badge">Android 13 以上</span>
+          <span class="badge">スマホと PC は同じ Wi-Fi</span>
+          <span class="badge">曲はクラウドに送らない</span>
+          <span class="badge badge-soon">Google Play で公開予定</span>
+        </div>
+        <nav class="lang-switch" aria-label="言語を選ぶ">
+          <ul>
+            <li><span aria-current="true" lang="ja">日本語</span></li>
+            <li><a href="/apps/tabband/setup/en/" hreflang="en" lang="en">English</a></li>
+            <li><a href="/apps/tabband/setup/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+            <li><a href="/apps/tabband/setup/ko/" hreflang="ko" lang="ko">한국어</a></li>
+            <li><a href="/apps/tabband/setup/de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="/apps/tabband/setup/es/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="/apps/tabband/setup/fr/" hreflang="fr" lang="fr">Français</a></li>
+            <li><a href="/apps/tabband/setup/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" aria-label="目次">
+    <div class="wrap">
+      <nav class="toc" aria-labelledby="toc-title">
+        <p class="toc-title" id="toc-title">このページの目次</p>
+        <ol>
+          <li><a href="#overview">はじめに（全体の流れ）</a></li>
+          <li><a href="#check-pc">あなたの PC は使えるか</a></li>
+          <li><a href="#install-ace">ACE Music を入れる</a></li>
+          <li><a href="#install-relay">中継を入れる</a></li>
+          <li><a href="#connect">スマホでつなぐ</a></li>
+          <li><a href="#daily">ふだんの使い方</a></li>
+          <li><a href="#trouble">うまくいかないとき</a></li>
+          <li><a href="#sheetsage2">（任意）音源から楽譜を作る機能を使う人へ</a></li>
+          <li><a href="#privacy">安全とプライバシー</a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section class="section" id="overview" aria-labelledby="h-overview">
+    <div class="wrap">
+      <h2 id="h-overview">はじめに（全体の流れ）</h2>
+      <p>
+        曲を作るのは、スマホではなく <strong>あなたの PC</strong> です。スマホは、同じ Wi-Fi を通して PC に「こんな曲を作って」と伝え、できた曲を聞いたり取り込んだりします。
+        そのために、PC に次の 2 つを入れます。
+      </p>
+
+      <figure class="net-fig" aria-labelledby="fig-net-cap">
+        <div class="net-row">
+          <div class="net-box">
+            <div class="net-box-title">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="18.5" x2="13" y2="18.5"/></svg>
+              スマホ
+            </div>
+            <p>アプリ <strong>TABband</strong>。曲の説明や歌詞、楽譜を PC に送り、できた曲を聞く。</p>
+          </div>
+          <div class="net-link">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12a10.5 10.5 0 0 1 14 0"/><path d="M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>
+            <span>同じ Wi-Fi<br>（暗号化してつなぐ）</span>
+            <span class="net-arrow net-arrow-h" aria-hidden="true">⇄</span>
+            <span class="net-arrow net-arrow-v" aria-hidden="true">⇅</span>
+          </div>
+          <div class="net-box">
+            <div class="net-box-title">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="13" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              あなたの PC
+            </div>
+            <div class="net-pc-inner">
+              <div class="net-part">
+                <b>中継 studio-relay</b>
+                <span>スマホと ACE Music を安全につなぐ、当社の小さなプログラム（無料）</span>
+              </div>
+              <div class="net-part">
+                <b>ACE Music</b>
+                <span>曲を作る AI のソフト。別の開発元が無料で公開しているもの</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption id="fig-net-cap">図：スマホの TABband は、同じ Wi-Fi の中で PC の中継につながり、中継が ACE Music に取り次ぎます。インターネット上のサーバーは通りません。</figcaption>
+      </figure>
+
+      <h3 id="flow">準備の流れ</h3>
+      <ol class="flow-cards">
+        <li><b>PC が使えるか確かめる</b><span>GPU（画像の処理をする部品）の種類で、入れ方の難しさが変わります。</span><a href="#check-pc">確かめ方へ</a></li>
+        <li><b>ACE Music を入れる</b><span>公式のインストーラーで入れ、初回に AI のモデル（約 13 GB）をダウンロードします。</span><a href="#install-ace">入れ方へ</a></li>
+        <li><b>中継を入れる</b><span>ダウンロードして展開し、<code>start.bat</code> を起動すると QR コードが出ます。</span><a href="#install-relay">入れ方へ</a></li>
+        <li><b>スマホでつなぐ</b><span>TABband の「PC」タブで QR を読めば準備完了です。</span><a href="#connect">つなぎ方へ</a></li>
+      </ol>
+
+      <h3 id="need">用意するもの</h3>
+      <ul class="feature-list">
+        <li><strong>Android のスマホ</strong> — Android 13 以上。iPhone の版はありません。</li>
+        <li><strong>PC 1 台</strong> — Windows（64 ビット）・Mac（Apple シリコン）・Linux。くわしくは <a href="#check-pc">次の節</a> で確かめます。</li>
+        <li><strong>同じ Wi-Fi</strong> — スマホと PC を、同じ家や事務所のネットワークにつなぎます。外出先から自宅の PC にはつながりません。</li>
+        <li><strong>ディスクの空き 約 13 GB 以上</strong> — AI のモデルの分です。ほかに、AI を動かすための部品の分も要ります。</li>
+        <li><strong>インターネット</strong> — ソフトとモデルのダウンロードに使います（はじめの 1 回）。</li>
+      </ul>
+
+      <h3 id="time">時間の目安</h3>
+      <div class="table-scroll">
+        <table class="table-plain">
+          <thead>
+            <tr><th scope="col">作業</th><th scope="col">目安</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>モデルのダウンロード（初回だけ）</td><td>約 13 GB。かかる時間は回線の速さで大きく変わります。途中で止めて、あとから続けられます。</td></tr>
+            <tr><td>ACE Music の起動ごとの準備</td><td>PC によって数分。<br>一例：当社の開発用 PC で約 5 分。</td></tr>
+            <tr><td>1 曲を作る時間</td><td>GPU によって大きく変わります。<br>一例：当社の開発用 PC で、楽譜つき 20 秒の曲が約 110 秒、楽譜なし 30 秒の曲が約 170 秒。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead-in" style="font-size:0.84rem;margin-top:0.7rem">
+        「一例」は、当社の開発用 PC（Windows、AMD Radeon 860M〔CPU に内蔵の GPU〕、後で説明する「上級者向け」の C++ の経路）で測ったものです。速い GPU ではもっと短くなります。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="check-pc" aria-labelledby="h-check-pc">
+    <div class="wrap">
+      <h2 id="h-check-pc">あなたの PC は使えるか</h2>
+      <p>
+        ACE Music の入れ方は、PC の <strong>GPU</strong>（ジーピーユー：画像の処理をする部品。AI もこれで速く動きます）の種類で変わります。
+        ACE Music の公式の説明をもとに、次の 3 つに分けました。
+      </p>
+
+      <div class="tier-grid">
+        <div class="tier tier-easy">
+          <h3><span class="tier-label">かんたん</span><span class="tier-head">画面の案内に沿って入れられる</span></h3>
+          <ul>
+            <li>Mac（Apple シリコン：M1 以降）</li>
+            <li>Windows ＋ NVIDIA の GPU</li>
+            <li>Linux ＋ NVIDIA の GPU</li>
+            <li>Linux ＋ AMD の GPU</li>
+          </ul>
+          <p>公式のインストーラーを入れて起動すれば、GPU に合った設定とモデルのダウンロードまで、画面が案内します。</p>
+        </div>
+        <div class="tier tier-adv">
+          <h3><span class="tier-label">上級者向け</span><span class="tier-head">自分で環境を作る</span></h3>
+          <ul>
+            <li>Windows ＋ AMD の GPU</li>
+            <li>そのほかの GPU</li>
+            <li>GPU なし（CPU だけ）</li>
+          </ul>
+          <p>公式の自動セットアップの対象外です。コマンドを打って、AI を動かす環境を手で作ります。</p>
+        </div>
+        <div class="tier tier-no">
+          <h3><span class="tier-label">使えない</span><span class="tier-head">ACE Music が動かない</span></h3>
+          <ul>
+            <li>Intel の Mac</li>
+          </ul>
+          <p>ACE Music の公式の版は、Mac では Apple シリコン向けだけです。</p>
+        </div>
+      </div>
+
+      <h3 id="find-gpu">自分の PC の GPU の調べ方</h3>
+      <p><strong>Windows</strong></p>
+      <ol class="step-list">
+        <li>キーボードの <kbd class="ui-label">Ctrl</kbd> ＋ <kbd class="ui-label">Shift</kbd> ＋ <kbd class="ui-label">Esc</kbd> を同時に押して、<span class="ui-label">タスク マネージャー</span> を開きます。</li>
+        <li>左の <span class="ui-label">パフォーマンス</span> を押します。</li>
+        <li><span class="ui-label">GPU</span> を押します。右上に GPU の名前が出ます。
+          <span class="step-sub">名前に「NVIDIA」「GeForce」「RTX」があれば NVIDIA、「AMD」「Radeon」があれば AMD です。GPU が 2 つあるときは、両方を見てください。「専用 GPU メモリ」が GPU のメモリの量です。</span>
+        </li>
+      </ol>
+      <p><strong>Mac</strong></p>
+      <ol class="step-list">
+        <li>画面の左上のアップルメニュー（りんごの印）を押します。</li>
+        <li><span class="ui-label">この Mac について</span> を押します。</li>
+        <li>「チップ」に「Apple M1」「Apple M2」などと出れば Apple シリコンです（使えます）。「プロセッサ」に「Intel」と出れば Intel の Mac です（使えません）。</li>
+      </ol>
+
+      <div class="tip">
+        <b class="box-title">目安（ACE Music の公式の説明より）</b>
+        <ul>
+          <li><strong>GPU のメモリ 8 GB 以上</strong>。それより少ない GPU や CPU だけでも動かせますが、時間がかかります。</li>
+          <li><strong>ディスクの空き 約 13 GB 以上</strong>（モデルの分）。ほかに AI を動かす部品の分も要ります。</li>
+        </ul>
+      </div>
+
+      <h3 id="advanced">「上級者向け」の PC の場合</h3>
+      <p>
+        Windows ＋ AMD の GPU では、ACE Music の自動セットアップは、何もダウンロードせずに止まるようになっています（公式の説明どおりの動きです）。
+        次の公式の手順で、AI を動かす環境を自分で用意してから使います。
+        どれもコマンドを打つ作業で、Python の環境づくりなどがあり（C++ の経路では、モデルの変換も）、<strong>慣れた人でも時間がかかります</strong>。
+      </p>
+      <ul class="feature-list ext-links">
+        <li><strong>Windows ＋ AMD の GPU</strong> — 公式の「<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/i18n/ja/docs/INSTALL.md#amd-gpu-on-windows" target="_blank" rel="noopener noreferrer">Windows での AMD GPU</a>」（<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md#amd-gpu-on-windows" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">英語の原文</a>）。ROCm 版の PyTorch と Python 3.14 を使います。</li>
+        <li><strong>そのほかの GPU・CPU だけ</strong> — 公式の「<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/i18n/ja/acemusic/backend/README.md#run-the-c-backend" target="_blank" rel="noopener noreferrer">C++ バックエンドを実行する</a>」（<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/acemusic/backend/README.md#run-the-c-backend" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">英語の原文</a>）。Vulkan（いろいろな GPU で使える仕組み）か CPU で動かします。モデルを GGUF という形に変換する作業があります。</li>
+        <li><strong>機種ごとの必要なもの</strong> — 公式の「<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/i18n/ja/docs/INSTALL.md" target="_blank" rel="noopener noreferrer">インストールとモデル</a>」（<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">英語の原文</a>）。</li>
+      </ul>
+      <p class="lead-in" style="font-size:0.86rem">
+        参考：当社の開発用 PC（Windows ＋ AMD Radeon 860M）は、C++ の経路（Vulkan）で入れました。日本語訳は ACE Music の開発元が用意したもので、英語の原文が新しいことがあります。
+      </p>
+      <p class="lead-in" style="font-size:0.86rem">
+        Linux ＋ AMD の GPU は自動セットアップの対象ですが、C のコンパイラーが要ります（公式の説明では、Ubuntu・Debian なら <code>sudo apt install gcc</code>）。無いときは、セットアップがダウンロードの前に止まります。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="install-ace" aria-labelledby="h-install-ace">
+    <div class="wrap">
+      <h2 id="h-install-ace">ACE Music を入れる</h2>
+
+      <div class="tip">
+        <b class="box-title">ACE Music は、別の開発元のソフトです</b>
+        <p>
+          ACE Music は、ACE Music の開発元が無料で公開しているソフトです。当社（TABband の開発元）のソフトではありません。
+          入れる前に、ACE Music の利用条件をご確認ください。
+        </p>
+        <ul class="ext-links">
+          <li>AI のモデル（重み）：<a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" lang="en">ACE Music v1 Flash Community License Agreement</a>（英語）</li>
+          <li>ソフトのソースコード：<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer" lang="en">Apache License 2.0</a>（英語）</li>
+          <li>公式サイト：<a href="https://acemusic.ai" target="_blank" rel="noopener noreferrer">acemusic.ai</a>　公式の配布元：<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener noreferrer">GitHub の ACE-Music-V1-Flash</a></li>
+        </ul>
+      </div>
+
+      <h3 id="ace-download">1. ダウンロードする</h3>
+      <p>「かんたん」の PC は、公式のインストーラーを使います。お使いの PC に合うものを押してください（公式の GitHub から、いちばん新しい版がダウンロードされます）。</p>
+      <div class="btn-row ext-links" style="margin:0.4rem 0 1rem">
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-Windows-x64-setup.exe" class="btn btn-primary" rel="noopener noreferrer">Windows 用</a>
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-macOS-arm64.dmg" class="btn btn-primary" rel="noopener noreferrer">Mac（Apple シリコン）用</a>
+        <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/ACE-Music-Linux-x86_64.AppImage" class="btn btn-primary" rel="noopener noreferrer">Linux 用（AppImage）</a>
+      </div>
+      <p class="lead-in" style="font-size:0.86rem">
+        ファイルの名前：Windows は <code>ACE-Music-Windows-x64-setup.exe</code>、Mac は <code>ACE-Music-macOS-arm64.dmg</code>、Linux は <code>ACE-Music-Linux-x86_64.AppImage</code>。
+        Windows の <code>.msi</code>、Linux の <code>.deb</code>・<code>.rpm</code> は、<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest" target="_blank" rel="noopener noreferrer">公式のリリースのページ</a> にあります。
+        入れたあとは、ACE Music が自分で新しい版に更新します。
+      </p>
+
+      <h3 id="ace-install">2. PC に入れる</h3>
+      <p><strong>Windows</strong></p>
+      <ol class="step-list">
+        <li>ダウンロードした <code>ACE-Music-Windows-x64-setup.exe</code> を開きます。</li>
+        <li>画面の案内に沿って、インストールを終えます。</li>
+      </ol>
+      <p><strong>Mac</strong></p>
+      <ol class="step-list">
+        <li>ダウンロードした <code>.dmg</code> を開きます。</li>
+        <li><span class="ui-label">ACE Music</span> を <span class="ui-label">アプリケーション</span> のフォルダへドラッグします。</li>
+        <li><span class="ui-label">アプリケーション</span> のフォルダから ACE Music を開きます。</li>
+      </ol>
+      <div class="warn">
+        <b class="box-title">Mac で「開発元を確認できません」などと出て開けないとき</b>
+        <p>公式のページからダウンロードしたもので、信頼できる場合だけ、次のようにします。</p>
+        <ul>
+          <li><span class="ui-label">システム設定</span> → <span class="ui-label">プライバシーとセキュリティ</span> を開き、下のほうにある <span class="ui-label">このまま開く</span> を押します。</li>
+          <li>macOS 14 では、Finder で ACE Music を右クリックして <span class="ui-label">開く</span> を選ぶ方法もあります。</li>
+          <li>「壊れている」と出たときは、そのファイルを消して、公式のページからダウンロードし直してください。参考：<a href="https://support.apple.com/en-us/102445" target="_blank" rel="noopener noreferrer">Apple のサポート記事</a></li>
+        </ul>
+      </div>
+      <p><strong>Linux</strong></p>
+      <ol class="step-list">
+        <li><code>.AppImage</code>（または <code>.deb</code>・<code>.rpm</code>）を、お使いのディストリビューションのいつもの方法で入れて、起動します。</li>
+      </ol>
+
+      <h3 id="ace-first">3. はじめて起動したときの設定（4 つの段階）</h3>
+      <p>初回だけ、ACE Music が設定の画面を順番に出します。画面の言語は PC の言語に合わせて変わるため、ボタンの名前は下と少し違うことがあります（英語の名前を添えます）。</p>
+      <ol class="step-list">
+        <li><strong>この PC</strong>（This computer）<span class="step-sub">GPU とそのメモリ、PC のメモリが表示されます。確かめて次へ進みます。</span></li>
+        <li><strong>モデルの動かし方</strong>（How the models will run）<span class="step-sub">GPU に合った設定が選ばれています。<strong>迷ったら、おすすめのまま</strong> 進みます。</span></li>
+        <li><strong>モデルのファイル</strong>（Model files）<span class="step-sub"><span class="ui-label">モデルをダウンロード</span>（Download the models）を押して、AI のモデルを取り寄せます。大きさが表示され、途中で止めて、あとから続きを取り寄せられます。曲を作るモデルは、最初から選ばれている「Flash」のままにします。</span></li>
+        <li><strong>開始</strong>（Start）<span class="step-sub">押すと、AI を動かす部品の準備と、AI の起動が始まります。初回は部品のダウンロードもあるので時間がかかります。かかった時間と記録が表示されます。</span></li>
+      </ol>
+      <p>
+        準備が終わると、ACE Music の音楽の画面が開きます。モデルの読み込みと「暖機」（AI を使える状態にする準備）の様子も、この画面に出ます。
+        2 回目からは、起動するとすぐにこの準備に進みます。
+      </p>
+      <div class="warn">
+        <b class="box-title">ACE Music のウィンドウを閉じると、AI も止まります</b>
+        <p>
+          曲を作るあいだは、ACE Music を開いたままにしてください。
+          ACE Music の設定で「閉じたらトレイにしまう」（Minimize to the tray when closed）を選んでいるときは、閉じても AI は動き続けます。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install-relay" aria-labelledby="h-install-relay">
+    <div class="wrap">
+      <h2 id="h-install-relay">中継を入れる</h2>
+      <p>
+        <strong>中継（studio-relay）</strong>は、スマホと PC の ACE Music を安全につなぐ、当社の小さなプログラムです（無料・Apache License 2.0）。
+        ACE Music は、その PC の中からの操作しか受け付けません。中継は、暗号化とペアリング（QR で行う、最初の 1 回の合言葉の交換）で守った入口を Wi-Fi に開き、曲を作る・聞くための操作だけを ACE Music に取り次ぎます。
+      </p>
+      <p>
+        中継は PC に住みつきません。窓を閉じると止まり、PC の起動時に勝手に動くこともありません。
+      </p>
+
+      <h3 id="relay-download">1. ダウンロードする</h3>
+      <div class="btn-row" style="margin:0.4rem 0 1rem">
+        <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">中継をダウンロード（GitHub）</a>
+      </div>
+      <p class="lead-in" style="font-size:0.86rem">開いたページの「Assets」から、お使いの PC に合うファイルを選びます。</p>
+
+      <h3 id="relay-start">2. 展開して起動する（Windows）</h3>
+      <ol class="step-list">
+        <li>ダウンロードした zip を右クリックして <span class="ui-label">すべて展開</span> を選び、好きなフォルダに展開します。</li>
+        <li>展開したフォルダの <code>start.bat</code> をダブルクリックします。黒い窓が開きます。
+          <span class="step-sub">「Windows によって PC が保護されました」と出たら、<span class="ui-label">詳細情報</span> を押してから <span class="ui-label">実行</span> を押します。</span>
+        </li>
+        <li>初回は、Windows のファイアウォールの確認が出ます。<span class="ui-label">プライベート ネットワーク</span> にチェックを入れて、<span class="ui-label">アクセスを許可する</span> を押します。
+          <span class="step-sub">許可しないと、スマホからつながりません。「パブリック ネットワーク」は許可しなくてかまいません。</span>
+        </li>
+        <li>窓に <strong>QR コード</strong> が出ます。<a href="#connect">次の「スマホでつなぐ」</a> に進みます。</li>
+      </ol>
+      <div class="tip">
+        <b class="box-title">QR コードは「10 分間・1 台だけ」使えます</b>
+        <p>
+          10 分が過ぎたら、中継の窓を閉じて、もう一度 <code>start.bat</code> を起動すると、新しい QR コードが出ます。
+          窓の文字は英語です（例：「Pairing is open until …（10 minutes, one phone, one time）」は「…まで、10 分・1 台・1 回だけつなげます」の意味）。
+        </p>
+      </div>
+
+      <h3 id="relay-mac-linux">Mac・Linux の場合</h3>
+      <p>
+        展開したフォルダで、ターミナル（文字でコマンドを打つ画面）から <code>start.sh</code> を起動します。QR コードが出たら、Windows と同じです。
+      </p>
+
+      <div class="warn">
+        <b class="box-title">中継の窓は、使うあいだ開いたままにします</b>
+        <p>窓を閉じると（または <kbd class="ui-label">Ctrl</kbd> ＋ <kbd class="ui-label">C</kbd> を押すと）中継が止まり、スマホからつながらなくなります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="connect" aria-labelledby="h-connect">
+    <div class="wrap">
+      <h2 id="h-connect">スマホでつなぐ</h2>
+      <div class="btn-row" style="margin:0.2rem 0 1rem">
+        <span class="btn btn-disabled" aria-disabled="true">Google Play で公開予定</span>
+      </div>
+      <ol class="step-list">
+        <li>Google Play で <strong>TABband</strong> を入れます（Android 13 以上）。</li>
+        <li>TABband を開き、利用規約を読みます。<span class="ui-label">上の内容を読み、守ることに同意します</span> にチェックを入れて、<span class="ui-label">同意して始める</span> を押します。</li>
+        <li>画面の下の <span class="ui-label">PC</span> タブを押します。</li>
+        <li><span class="ui-label">QR を読む</span> を押します。初めてのときは、カメラの許可を求められるので許可します。</li>
+        <li>PC の中継の窓に出ている QR コードを、スマホの画面の枠に入れて読み取ります。</li>
+        <li>「PC」タブに <span class="ui-label">使えます</span> と出れば、準備は完了です。</li>
+      </ol>
+      <p class="lead-in" style="font-size:0.88rem">
+        カメラが使えないときは、「PC」タブの <span class="ui-label">文字列を貼る</span> から、中継の窓の「Pairing text」の行の文字（<code>studiorelay://</code> で始まるもの）を貼り付けて、<span class="ui-label">つなぐ</span> を押してもつなげます。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="daily" aria-labelledby="h-daily">
+    <div class="wrap">
+      <h2 id="h-daily">ふだんの使い方</h2>
+      <p>2 回目からは、次の順で始めます。<strong>QR を読む必要はありません</strong>（中継の窓に QR は出ますが、読まなくてかまいません）。</p>
+      <ol class="step-list">
+        <li><strong>PC で ACE Music を起動</strong>し、準備ができるまで待ちます。<span class="step-sub">PC によって数分かかります（一例：当社の開発用 PC で約 5 分）。</span></li>
+        <li><strong>PC で中継を起動</strong>します（Windows は <code>start.bat</code>）。</li>
+        <li><strong>スマホで TABband を開き</strong>、<span class="ui-label">作る</span> タブで曲の説明（どんな曲か）と、必要なら歌詞を書いて、<span class="ui-label">作る</span> を押します。</li>
+      </ol>
+      <ul class="feature-list">
+        <li><strong>楽譜から作る</strong> — <span class="ui-label">ABC を貼る</span> か <span class="ui-label">ファイルから開く</span> で楽譜を付けられます（TABrec の MIDI も開けます）。楽譜を付けたら「AI 編曲の度合い」を選びます。</li>
+        <li><strong>待つあいだ</strong> — 曲ができるまで数分〜十数分かかることがあります。アプリを閉じても PC で作り続け、できたら通知でお知らせします。</li>
+        <li><strong>できた曲</strong> — <span class="ui-label">曲一覧</span> タブで、聞く・スマホに保存する・楽譜を見る、ができます。</li>
+        <li><strong>PC はスリープさせない</strong> — 曲を作るあいだは、PC がスリープしないようにしてください。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="trouble" aria-labelledby="h-trouble">
+    <div class="wrap">
+      <h2 id="h-trouble">うまくいかないとき</h2>
+      <div class="table-scroll">
+        <table class="table-plain">
+          <thead>
+            <tr><th scope="col">こんなとき</th><th scope="col">確かめること・直し方</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>スマホから PC につながらない（「PC に届きません」と出る）</td>
+              <td>スマホと PC が同じ Wi-Fi か。PC の中継の窓が開いているか。初回のファイアウォールの確認で「プライベート ネットワーク」を許可したか。</td>
+            </tr>
+            <tr>
+              <td>ファイアウォールの確認で、許可しなかった</td>
+              <td>Windows の <span class="ui-label">Windows セキュリティ</span> → <span class="ui-label">ファイアウォールとネットワーク保護</span> → <span class="ui-label">ファイアウォールによるアプリケーションの許可</span> で、studio-relay の「プライベート」にチェックを入れます。中継が使うポートは 23800〜23809 です。</td>
+            </tr>
+            <tr>
+              <td>QR を読んだら「ペアリングの符号が使えません」と出る</td>
+              <td>QR は 10 分で切れ、1 回だけ使えます。中継の窓を閉じて <code>start.bat</code> をもう一度起動し、新しい QR を読みます。</td>
+            </tr>
+            <tr>
+              <td>「ACE Music がモデルを読み込み中です」「モデルを読み込んでいます…」と出る</td>
+              <td>ACE Music は起動してから準備に数分かかります。そのまま待てば、準備ができ次第、曲を作り始めます。</td>
+            </tr>
+            <tr>
+              <td>「ACE Music が起動していません」と出る</td>
+              <td>PC で ACE Music を開きます。ウィンドウを閉じると AI も止まります。</td>
+            </tr>
+            <tr>
+              <td>「PC の ACE Music が止まっています」「モデルの読み込みに失敗しました」と出る</td>
+              <td>PC で ACE Music を閉じて、もう一度起動します。</td>
+            </tr>
+            <tr>
+              <td>ある日つながらなくなった（PC のアドレスが変わった）</td>
+              <td>ルーターの再起動などで、PC の IP アドレス（ネットワークの中の住所）が変わることがあります。中継を起動し直して新しい QR を出し、アプリの「PC」タブの <span class="ui-label">新しい QR を読む</span> で読み直します。同じ PC なら、登録した端末は増えません。<br>ルーターの設定で、この PC に毎回同じアドレスを割り当てる（「DHCP 予約」など）と、この手間がなくなります。</td>
+            </tr>
+            <tr>
+              <td>PC がスリープしていた</td>
+              <td>スリープから戻ったら、ACE Music と中継が動いているかを確かめます。</td>
+            </tr>
+            <tr>
+              <td>曲ができるのが遅い</td>
+              <td>GPU によって時間が大きく変わります。CPU だけの PC では特に長くかかります。</td>
+            </tr>
+            <tr>
+              <td>ACE Music の入れ方で困った</td>
+              <td>ACE Music は別の開発元のソフトです。<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/i18n/ja/docs/INSTALL.md" target="_blank" rel="noopener noreferrer">公式のインストールの説明</a> をご覧ください。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="lead-in" style="font-size:0.88rem;margin-top:0.9rem">
+        それでも解決しないときは、<a href="/contact/">お問い合わせ</a>（<a href="mailto:info@surc.online">info@surc.online</a>）からご連絡ください。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="sheetsage2" aria-labelledby="h-sheetsage2">
+    <div class="wrap">
+      <h2 id="h-sheetsage2">（任意）音源から楽譜を作る機能を使う人へ</h2>
+      <p>
+        TABband の <span class="ui-label">音源から楽譜を作る</span> は、自分の録音を PC に送って楽譜にする機能です。
+        使うには、PC の ACE Music に <strong>SheetSage2</strong>（シートセージ 2：音源から旋律とコードを書き起こす AI）を、あなた自身で準備する必要があります。
+        この機能を使わない人は、この節は読まなくてかまいません。
+      </p>
+      <div class="warn">
+        <b class="box-title">SheetSage2 は、商用の目的には使えません</b>
+        <ul>
+          <li>SheetSage2 のモデルは <strong>非商用のライセンス（CC BY-NC 4.0）</strong> です。利用者が自分で入れて使うもので、TABband にも ACE Music にも含まれていません。<strong>商用の目的には使えません。</strong></li>
+          <li>使ってよいのは、<strong>あなたが権利を持つ曲（自作曲・許諾を得た曲）だけ</strong> です。</li>
+        </ul>
+      </div>
+      <h3 id="ss2-need">必要なもの（ACE Music の公式の説明より）</h3>
+      <ul class="feature-list ext-links">
+        <li><strong>約 2.7 GB</strong> — <a href="https://huggingface.co/m-a-p/SheetSage2" target="_blank" rel="noopener noreferrer">SheetSage2</a> と、その部品の <a href="https://huggingface.co/m-a-p/MERT-v2-FullSong" target="_blank" rel="noopener noreferrer">MERT-v2-FullSong</a> の合計。どちらも Hugging Face でのアクセスの許可が要ります。</li>
+        <li><strong>Python 3.10 か 3.11</strong>、<strong>FFmpeg</strong>（音のファイルを扱う道具）。</li>
+        <li>GPU で動かすときは、曲を作る AI とは別に、GPU のメモリをさらに使います。</li>
+      </ul>
+      <h3 id="ss2-steps">準備のしかた</h3>
+      <ol class="step-list">
+        <li>PC で ACE Music の画面を開きます。</li>
+        <li>ライブラリの曲を開いて、<span class="ui-label">Cover</span> を押します。</li>
+        <li>初回は、SheetSage2 の入れ方が画面に出ます。その案内に沿って入れ、SheetSage2 のフォルダを指定します。</li>
+        <li><span class="ui-label">Check</span> を押して、動くことを確かめます。</li>
+      </ol>
+      <p class="lead-in ext-links" style="font-size:0.86rem">
+        くわしくは、ACE Music の公式の「<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/i18n/ja/docs/COVER.md" target="_blank" rel="noopener noreferrer">カバーを作る</a>」（<a href="https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/COVER.md" target="_blank" rel="noopener noreferrer" lang="en" hreflang="en">英語の原文</a>）をご覧ください。コマンドを打つ作業があります。
+        採譜（音を楽譜に書き起こすこと）には誤りが出ることがあり、その誤りはそのまま曲に出ます。アプリの「五線で見る」で確かめてください。
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="privacy" aria-labelledby="h-privacy">
+    <div class="wrap">
+      <h2 id="h-privacy">安全とプライバシー</h2>
+      <ul class="feature-list">
+        <li><strong>曲はインターネットのサーバーに送りません</strong> — 曲の説明・歌詞・楽譜・できた曲は、あなたの PC とスマホの中だけに置かれます。TABband にはサーバーがありません。</li>
+        <li><strong>暗号化してつなぎます</strong> — スマホと PC のあいだは暗号化し、最初に QR で読み取った PC としか通信しません。</li>
+        <li><strong>取り次ぐのは、曲を作る・聞くための操作だけ</strong> — 中継は、ACE Music の設定の変更や停止などの操作は通しません。家や事務所の中のネットワーク（プライベートなアドレス）以外からの接続は受け付けません。</li>
+        <li><strong>マイクは「重ねて録る」ときだけ</strong> — 録った音はスマホの中だけに置き、どこにも送りません。保存した WAV はスマホの Music/TABband フォルダに置かれ、ほかのアプリからも開けます。</li>
+        <li><strong>ACE Music 自身の通信</strong> — ACE Music は、モデルのダウンロード（Hugging Face または ModelScope から）と、新しい版の確認のためにインターネットを使います。くわしくは ACE Music の開発元の説明をご覧ください。</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="dev-name">一般社団法人サーコミュニケーション</p>
+    <p>名古屋市東区代官町39-18 5階</p>
+    <ul class="foot-links">
+      <li><a href="/">法人サイト</a></li>
+      <li><a href="/apps/">アプリ一覧</a></li>
+      <li><a href="/apps/terms/">アプリ利用規約</a></li>
+      <li><a href="/contact/">お問い合わせ</a></li>
+      <li><a href="/privacy/">プライバシーポリシー</a></li>
+      <li><a href="/terms/">利用規約</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 一般社団法人サーコミュニケーション All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="/apps/apps.js" defer></script>
+
+</body>
+</html>
