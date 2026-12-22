@@ -54,7 +54,7 @@
           <span class="badge">Android 13 及以上</span>
           <span class="badge">手机和电脑连同一 Wi-Fi</span>
           <span class="badge">歌曲不发送到云端</span>
-          <span class="badge badge-soon">即将在 Google Play 上架</span>
+          <span class="badge">已在 Google Play 上架</span>
         </div>
         <nav class="lang-switch" aria-label="选择语言">
           <ul>
@@ -137,7 +137,7 @@
       <ol class="flow-cards">
         <li><b>确认电脑能否使用</b><span>安装的难易程度取决于 GPU（负责图形处理的部件）的类型。</span><a href="#check-pc">查看确认方法</a></li>
         <li><b>安装 ACE Music</b><span>用官方安装程序安装，首次使用时下载 AI 模型（约 13 GB）。</span><a href="#install-ace">查看安装方法</a></li>
-        <li><b>安装中继</b><span>下载并解压，运行 <code>start.bat</code> 后会显示二维码。</span><a href="#install-relay">查看安装方法</a></li>
+        <li><b>安装中继</b><span>下载并解压，运行 <code>start.bat</code> 后，浏览器中会显示二维码。</span><a href="#install-relay">查看安装方法</a></li>
         <li><b>用手机连接</b><span>在 TABband 的“电脑”标签页扫描二维码，准备就完成了。</span><a href="#connect">查看连接方法</a></li>
       </ol>
 
@@ -316,7 +316,7 @@
       <p>
         <strong>中继（studio-relay）</strong>是本公司的一个小程序，安全地连接手机和电脑上的 ACE Music（免费，Apache License 2.0）。ACE Music 只接受来自本机内部的操作。中继在 Wi-Fi 上开放一个受加密和配对（用二维码进行的、仅第一次的口令交换）保护的入口，只把创作和收听歌曲的操作转交给 ACE Music。</p>
       <p>
-        中继不会常驻电脑。关闭窗口就会停止，也不会在电脑开机时自动运行。</p>
+        中继不会在电脑开机时自动运行。电脑重启后，请再启动一次。</p>
 
       <h3 id="relay-download">1. 下载</h3>
       <div class="btn-row" style="margin:0.4rem 0 1rem">
@@ -327,25 +327,30 @@
       <h3 id="relay-start">2. 解压并启动（Windows）</h3>
       <ol class="step-list">
         <li>右键点击下载的 zip，选择<span class="ui-label">全部解压缩</span>，解压到任意文件夹。</li>
-        <li>双击解压后文件夹里的 <code>start.bat</code>，会打开一个黑色窗口。<span class="step-sub">如果出现“Windows 已保护你的电脑”，先点击<span class="ui-label">更多信息</span>，再点击<span class="ui-label">仍要运行</span>（Run anyway）。</span>
+        <li>双击解压后文件夹里的 <code>start.bat</code>。黑色窗口会一闪而过，随后浏览器中打开中继的页面。<span class="step-sub">如果出现“Windows 已保护你的电脑”，先点击<span class="ui-label">更多信息</span>，再点击<span class="ui-label">仍要运行</span>（Run anyway）。</span>
         </li>
-        <li>第一次会出现 Windows 防火墙的确认。勾选<span class="ui-label">专用网络</span>，然后点击<span class="ui-label">允许访问</span>。<span class="step-sub">不允许的话，手机将无法连接。“公用网络”可以不允许。</span>
+        <li>第一次会出现 Windows 防火墙的确认。勾选<span class="ui-label">专用网络</span>，然后点击<span class="ui-label">允许访问</span>。<span class="step-sub">不允许的话，手机将无法连接。“公用网络”可以不允许。确认画面中显示的名称是 <code>tabband-relay-windows-amd64.exe</code>（ARM 电脑为 <code>tabband-relay-windows-arm64.exe</code>）。用过旧版本（0.1.0）的人，也会再看到一次这个确认。</span>
         </li>
-        <li>窗口中会显示<strong>二维码</strong>。请继续看<a href="#connect">下一节“用手机连接”</a>。</li>
+        <li>中继页面上会显示<strong>二维码</strong>。请继续看<a href="#connect">下一节“用手机连接”</a>。
+          <span class="step-sub">这个页面还会显示 ACE Music 的状态和已登记手机的列表。用列表中的<span class="ui-label">断开连接</span>可以移除手机。</span>
+        </li>
       </ol>
       <div class="tip">
         <b class="box-title">二维码“10 分钟内、仅限 1 台”有效</b>
         <p>
-          超过 10 分钟后，关闭中继窗口，再次运行 <code>start.bat</code>，就会显示新的二维码。窗口中的文字是英文（例如“Pairing is open until …（10 minutes, one phone, one time）”的意思是“在 … 之前可以连接：10 分钟、1 台、仅 1 次”）。</p>
+          超过 10 分钟后，请点中继页面上的<span class="ui-label">显示新的二维码</span>。<br>页面会按浏览器的语言显示（8 种语言）。</p>
       </div>
 
       <h3 id="relay-mac-linux">Mac、Linux 的情况</h3>
       <p>
-        在解压后的文件夹中，从终端（输入命令的画面）运行 <code>start.sh</code>。显示二维码之后的步骤与 Windows 相同。</p>
+        在解压后的文件夹中，从终端（输入命令的画面）运行 <code>./start.sh</code>。浏览器中会打开同样的中继页面。之后的步骤与 Windows 相同。请保持终端打开。也可以按 <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd> 停止中继。</p>
+      <p>
+        如果 Mac 提示无法验证开发者而无法启动，请在同一终端中运行一次 <code>xattr -dr com.apple.quarantine .</code>，然后再次运行 <code>./start.sh</code>。
+      </p>
 
       <div class="warn">
-        <b class="box-title">使用期间，请保持中继窗口打开</b>
-        <p>关闭窗口（或按 <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>）后，中继会停止，手机将无法连接。</p>
+        <b class="box-title">请用中继页面上的“停止中继”来停止中继</b>
+        <p>只关闭浏览器标签页，中继不会停止。如果关掉了页面，再运行一次 <code>start.bat</code>（Mac、Linux 为 <code>./start.sh</code>），页面就会重新打开。</p>
       </div>
     </div>
   </section>
@@ -354,28 +359,28 @@
     <div class="wrap">
       <h2 id="h-connect">用手机连接</h2>
       <div class="btn-row" style="margin:0.2rem 0 1rem">
-        <span class="btn btn-disabled" aria-disabled="true">即将在 Google Play 上架</span>
+        <a href="https://play.google.com/store/apps/details?id=online.surc.tabband&amp;referrer=utm_source%3Dsurc%26utm_medium%3Dsite%26utm_campaign%3Dtabband-setup" target="_blank" rel="noopener noreferrer" class="btn btn-primary">在 Google Play 获取</a>
       </div>
       <ol class="step-list">
         <li>在 Google Play 安装 <strong>TABband</strong>（Android 13 及以上）。</li>
         <li>打开 TABband，阅读使用条款。勾选<span class="ui-label">我已阅读以上内容，并同意遵守</span>，然后点按<span class="ui-label">同意并开始</span>。</li>
         <li>点按屏幕下方的<span class="ui-label">电脑</span>标签页。</li>
         <li>点按<span class="ui-label">扫描二维码</span>。第一次会请求相机权限，请允许。</li>
-        <li>把电脑上中继窗口中的二维码对准手机屏幕上的取景框进行扫描。</li>
+        <li>把电脑浏览器里中继页面上的二维码对准手机屏幕上的取景框进行扫描。<span class="step-sub">如果没有显示二维码，请点页面上的<span class="ui-label">显示新的二维码</span>。<br>应用中可能会提示以 <code>--pair</code> 启动，但不需要输入命令。运行 <code>start.bat</code>（Mac、Linux 为 <code>./start.sh</code>）即可，效果相同。</span></li>
         <li>“电脑”标签页显示<span class="ui-label">可以使用</span>，准备就完成了。</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
-        无法使用相机时，也可以在“电脑”标签页点按<span class="ui-label">粘贴文本</span>，粘贴中继窗口中“Pairing text”一行的文字（以 <code>studiorelay://</code> 开头），再点按<span class="ui-label">连接</span>。</p>
+        无法使用相机时，在中继页面上打开<span class="ui-label">无法扫描？改用文字连接</span>，点<span class="ui-label">复制</span>。把复制的文字（以 <code>studiorelay://</code> 开头）发送到手机。然后在“电脑”标签页点按<span class="ui-label">粘贴文本</span>，粘贴后点按<span class="ui-label">连接</span>。</p>
     </div>
   </section>
 
   <section class="section" id="daily" aria-labelledby="h-daily">
     <div class="wrap">
       <h2 id="h-daily">日常使用</h2>
-      <p>从第二次起，按下面的顺序开始。<strong>不需要扫描二维码</strong>（中继窗口仍会显示二维码，但不扫描也没关系）。</p>
+      <p>从第二次起，按下面的顺序开始。<strong>不需要扫描二维码</strong>（已有登记的手机时，中继页面不会显示二维码）。</p>
       <ol class="step-list">
         <li><strong>在电脑上启动 ACE Music</strong>，等待准备完成。<span class="step-sub">因电脑而异，需要几分钟（示例：本公司的开发用电脑约 5 分钟）。</span></li>
-        <li><strong>在电脑上启动中继</strong>（Windows 为 <code>start.bat</code>）。</li>
+        <li><strong>在电脑上启动中继</strong>（Windows 为 <code>start.bat</code>）。浏览器中会打开中继页面。这个标签页可以关闭。</li>
         <li><strong>在手机上打开 TABband</strong>，在<span class="ui-label">创作</span>标签页写下歌曲的描述（什么样的歌），需要的话再写歌词，然后点按<span class="ui-label">创作</span>。</li>
       </ol>
       <ul class="feature-list">
@@ -398,15 +403,15 @@
           <tbody>
             <tr>
               <td>手机连不上电脑（显示“无法连接电脑”）</td>
-              <td>手机和电脑是否在同一 Wi-Fi 下。电脑上的中继窗口是否打开。第一次的防火墙确认中是否允许了“专用网络”。</td>
+              <td>手机和电脑是否在同一 Wi-Fi 下。电脑上的中继是否在运行（不确定时运行 <code>start.bat</code>，就会打开中继页面）。第一次的防火墙确认中是否允许了“专用网络”。</td>
             </tr>
             <tr>
               <td>在防火墙确认中没有允许</td>
-              <td>在 Windows 的<span class="ui-label">Windows 安全中心</span> → <span class="ui-label">防火墙和网络保护</span> → <span class="ui-label">允许应用通过防火墙</span>中，勾选 studio-relay 的“专用”。中继使用的端口是 23800–23809。</td>
+              <td>在 Windows 的<span class="ui-label">Windows 安全中心</span> → <span class="ui-label">防火墙和网络保护</span> → <span class="ui-label">允许应用通过防火墙</span>中，勾选 <code>tabband-relay-windows-amd64.exe</code>（ARM 电脑为 <code>tabband-relay-windows-arm64.exe</code>）的“专用”。中继使用的端口是 23800–23809。</td>
             </tr>
             <tr>
               <td>扫描二维码后显示“配对码无法使用”</td>
-              <td>二维码 10 分钟后失效，且只能使用一次。关闭中继窗口，再次运行 <code>start.bat</code>，扫描新的二维码。</td>
+              <td>二维码 10 分钟后失效，且只能使用一次。请点中继页面上的<span class="ui-label">显示新的二维码</span>，扫描新的二维码。</td>
             </tr>
             <tr>
               <td>显示“ACE Music 仍在加载模型”“正在加载模型…”</td>
@@ -422,7 +427,7 @@
             </tr>
             <tr>
               <td>某天突然连不上了（电脑的地址变了）</td>
-              <td>重启路由器等情况下，电脑的 IP 地址（在网络中的地址）可能会改变。重新启动中继以显示新的二维码，然后在应用“电脑”标签页的<span class="ui-label">扫描新的二维码</span>中重新扫描。如果是同一台电脑，登记的设备数不会增加。<br>在路由器设置中为这台电脑固定分配同一个地址（如“DHCP 保留”），就可以省去这个麻烦。</td>
+              <td>重启路由器等情况下，电脑的 IP 地址（在网络中的地址）可能会改变。打开中继页面（如果已关闭，运行 <code>start.bat</code> 打开），点<span class="ui-label">显示新的二维码</span>，然后在应用“电脑”标签页的<span class="ui-label">扫描新的二维码</span>中重新扫描。如果是同一台电脑，登记的设备数不会增加。<br>在路由器设置中为这台电脑固定分配同一个地址（如“DHCP 保留”），就可以省去这个麻烦。</td>
             </tr>
             <tr>
               <td>电脑进入了睡眠</td>

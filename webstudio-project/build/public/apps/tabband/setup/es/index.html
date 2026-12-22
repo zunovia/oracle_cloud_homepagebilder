@@ -56,7 +56,7 @@
           <span class="badge">Android 13 o posterior</span>
           <span class="badge">Móvil y PC en la misma Wi-Fi</span>
           <span class="badge">Las canciones no se envían a la nube</span>
-          <span class="badge badge-soon">Próximamente en Google Play</span>
+          <span class="badge">Disponible en Google Play</span>
         </div>
         <nav class="lang-switch" aria-label="Elegir idioma">
           <ul>
@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>Comprobar si tu PC sirve</b><span>La dificultad de la instalación depende del tipo de GPU (la pieza que procesa los gráficos).</span><a href="#check-pc">Cómo comprobarlo</a></li>
         <li><b>Instalar ACE Music</b><span>Se instala con el instalador oficial y, la primera vez, descarga el modelo de IA (unos 13 GB).</span><a href="#install-ace">Cómo instalarlo</a></li>
-        <li><b>Instalar el relé</b><span>Descárgalo, descomprímelo y abre <code>start.bat</code>: aparecerá un código QR.</span><a href="#install-relay">Cómo instalarlo</a></li>
+        <li><b>Instalar el relé</b><span>Descárgalo, descomprímelo y abre <code>start.bat</code>: aparecerá un código QR en el navegador.</span><a href="#install-relay">Cómo instalarlo</a></li>
         <li><b>Conectar el móvil</b><span>Escanea el QR en la pestaña «PC» de TABband y ya está listo.</span><a href="#connect">Cómo conectarlo</a></li>
       </ol>
 
@@ -342,7 +342,7 @@
         ACE Music solo acepta órdenes desde el propio PC. El relé abre en la Wi-Fi una entrada protegida con cifrado y emparejamiento (un intercambio de clave que se hace una sola vez, con el QR), y solo pasa a ACE Music las acciones para crear y escuchar canciones.
       </p>
       <p>
-        El relé no se queda instalado en segundo plano. Se detiene al cerrar su ventana y no se abre solo al encender el PC.
+        El relé no se abre solo al encender el PC. Después de reiniciar el PC, vuelve a abrirlo.
       </p>
 
       <h3 id="relay-download">1. Descargar</h3>
@@ -354,30 +354,34 @@
       <h3 id="relay-start">2. Descomprimir y abrir (Windows)</h3>
       <ol class="step-list">
         <li>Haz clic derecho en el zip descargado, elige <span class="ui-label">Extraer todo</span> y descomprímelo en la carpeta que quieras.</li>
-        <li>En la carpeta descomprimida, haz doble clic en <code>start.bat</code>. Se abre una ventana negra.
+        <li>En la carpeta descomprimida, haz doble clic en <code>start.bat</code>. Aparece un instante una ventana negra, desaparece y se abre en el navegador la página del relé.
           <span class="step-sub">Si aparece «Windows protegió su PC», pulsa <span class="ui-label">Más información</span> y luego <span class="ui-label">Ejecutar de todas formas</span> (Run anyway).</span>
         </li>
         <li>La primera vez aparece un aviso del Firewall de Windows. Marca <span class="ui-label">Redes privadas</span> y pulsa <span class="ui-label">Permitir acceso</span>.
-          <span class="step-sub">Si no lo permites, el móvil no podrá conectarse. No hace falta permitir «Redes públicas».</span>
+          <span class="step-sub">Si no lo permites, el móvil no podrá conectarse. No hace falta permitir «Redes públicas». El nombre que aparece en el aviso es <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> en un PC ARM). Si usabas la versión anterior (0.1.0), el aviso aparecerá otra vez.</span>
         </li>
-        <li>En la ventana aparece un <strong>código QR</strong>. Pasa a <a href="#connect">«Conectar el móvil»</a>.</li>
+        <li>En la página del relé aparece un <strong>código QR</strong>. Pasa a <a href="#connect">«Conectar el móvil»</a>.
+          <span class="step-sub">La página muestra también el estado de ACE Music y la lista de móviles registrados. Con <span class="ui-label">Desconectar</span> en la lista puedes quitar un móvil.</span>
+        </li>
       </ol>
       <div class="tip">
         <b class="box-title">El código QR sirve «10 minutos y para 1 móvil»</b>
         <p>
-          Pasados 10 minutos, cierra la ventana del relé y vuelve a abrir <code>start.bat</code>: aparecerá un código QR nuevo.
-          El texto de la ventana está en inglés (por ejemplo, «Pairing is open until … (10 minutes, one phone, one time)» significa «se puede conectar hasta …: 10 minutos, 1 móvil, 1 sola vez»).
+          Pasados 10 minutos, pulsa <span class="ui-label">Mostrar un QR nuevo</span> en la página del relé.<br>La página aparece en el idioma del navegador (8 idiomas).
         </p>
       </div>
 
       <h3 id="relay-mac-linux">En Mac y Linux</h3>
       <p>
-        En la carpeta descomprimida, abre <code>start.sh</code> desde el Terminal (la pantalla donde se escriben comandos). Cuando aparezca el código QR, todo es igual que en Windows.
+        En la carpeta descomprimida, abre <code>./start.sh</code> desde el Terminal (la pantalla donde se escriben comandos). Se abre en el navegador la misma página del relé. Lo demás es igual que en Windows. Deja abierto el Terminal. También puedes detener el relé con <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>.
+      </p>
+      <p>
+        Si el Mac dice que no se puede verificar al desarrollador y no se abre, ejecuta una vez <code>xattr -dr com.apple.quarantine .</code> en el mismo Terminal y vuelve a abrir <code>./start.sh</code>.
       </p>
 
       <div class="warn">
-        <b class="box-title">Deja abierta la ventana del relé mientras lo uses</b>
-        <p>Si cierras la ventana (o pulsas <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>), el relé se detiene y el móvil ya no puede conectarse.</p>
+        <b class="box-title">Detén el relé con «Detener el relé» en su página</b>
+        <p>Cerrar la pestaña del navegador no detiene el relé. Si has cerrado la página, vuelve a abrir <code>start.bat</code> (<code>./start.sh</code> en Mac y Linux) y la página se abrirá otra vez.</p>
       </div>
     </div>
   </section>
@@ -386,18 +390,18 @@
     <div class="wrap">
       <h2 id="h-connect">Conectar el móvil</h2>
       <div class="btn-row" style="margin:0.2rem 0 1rem">
-        <span class="btn btn-disabled" aria-disabled="true">Próximamente en Google Play</span>
+        <a href="https://play.google.com/store/apps/details?id=online.surc.tabband&amp;referrer=utm_source%3Dsurc%26utm_medium%3Dsite%26utm_campaign%3Dtabband-setup" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Descargar en Google Play</a>
       </div>
       <ol class="step-list">
         <li>Instala <strong>TABband</strong> desde Google Play (Android 13 o posterior).</li>
         <li>Abre TABband y lee los términos de uso. Marca <span class="ui-label">He leído lo anterior y acepto cumplirlo</span> y pulsa <span class="ui-label">Aceptar y empezar</span>.</li>
         <li>Pulsa la pestaña <span class="ui-label">PC</span> en la parte inferior de la pantalla.</li>
         <li>Pulsa <span class="ui-label">Escanear QR</span>. La primera vez te pedirá permiso para usar la cámara: concédelo.</li>
-        <li>Encuadra en el marco de la pantalla del móvil el código QR de la ventana del relé en el PC.</li>
+        <li>Encuadra en el marco de la pantalla del móvil el código QR de la página del relé, en el navegador del PC.<span class="step-sub">Si no se ve ningún QR, pulsa <span class="ui-label">Mostrar un QR nuevo</span> en la página.<br>Es posible que la app te pida iniciar con <code>--pair</code>, pero no hace falta escribir ningún comando: abrir <code>start.bat</code> (<code>./start.sh</code> en Mac y Linux) hace lo mismo.</span></li>
         <li>Cuando la pestaña «PC» muestre <span class="ui-label">Listo</span>, la preparación ha terminado.</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
-        Si no puedes usar la cámara, en la pestaña «PC» pulsa <span class="ui-label">Pegar el texto</span>, pega el texto de la línea «Pairing text» de la ventana del relé (el que empieza por <code>studiorelay://</code>) y pulsa <span class="ui-label">Conectar</span>.
+        Si no puedes usar la cámara, abre <span class="ui-label">¿No puedes escanear? Conecta con texto</span> en la página del relé y pulsa <span class="ui-label">Copiar</span>. Envía al móvil el texto copiado (empieza por <code>studiorelay://</code>). Después, en la pestaña «PC» pulsa <span class="ui-label">Pegar el texto</span>, pégalo y pulsa <span class="ui-label">Conectar</span>.
       </p>
     </div>
   </section>
@@ -405,10 +409,10 @@
   <section class="section" id="daily" aria-labelledby="h-daily">
     <div class="wrap">
       <h2 id="h-daily">Uso diario</h2>
-      <p>A partir de la segunda vez, empieza en este orden. <strong>No hace falta escanear el QR</strong> (la ventana del relé muestra un QR, pero no tienes que escanearlo).</p>
+      <p>A partir de la segunda vez, empieza en este orden. <strong>No hace falta escanear el QR</strong> (si ya hay un móvil registrado, la página del relé no muestra ningún QR).</p>
       <ol class="step-list">
         <li><strong>Abre ACE Music en el PC</strong> y espera a que esté listo.<span class="step-sub">Tarda unos minutos, según el PC (ejemplo: unos 5 minutos en nuestro PC de desarrollo).</span></li>
-        <li><strong>Abre el relé en el PC</strong> (en Windows, <code>start.bat</code>).</li>
+        <li><strong>Abre el relé en el PC</strong> (en Windows, <code>start.bat</code>). Se abre en el navegador la página del relé. Puedes cerrar esa pestaña.</li>
         <li><strong>Abre TABband en el móvil</strong>; en la pestaña <span class="ui-label">Crear</span>, escribe la descripción de la canción (cómo es) y, si quieres, la letra, y pulsa <span class="ui-label">Crear</span>.</li>
       </ol>
       <ul class="feature-list">
@@ -431,15 +435,15 @@
           <tbody>
             <tr>
               <td>El móvil no se conecta al PC (aparece «No se puede llegar al PC»)</td>
-              <td>Que el móvil y el PC estén en la misma Wi-Fi. Que la ventana del relé esté abierta en el PC. Que en el aviso del firewall de la primera vez permitieras «Redes privadas».</td>
+              <td>Que el móvil y el PC estén en la misma Wi-Fi. Que el relé esté en marcha en el PC (si no lo sabes, abre <code>start.bat</code> y se abrirá la página del relé). Que en el aviso del firewall de la primera vez permitieras «Redes privadas».</td>
             </tr>
             <tr>
               <td>No permití el acceso en el aviso del firewall</td>
-              <td>En Windows, ve a <span class="ui-label">Seguridad de Windows</span> → <span class="ui-label">Firewall y protección de red</span> → <span class="ui-label">Permitir una aplicación a través del firewall</span> (Allow an app through firewall) y marca «Privada» para studio-relay. El relé usa los puertos 23800–23809.</td>
+              <td>En Windows, ve a <span class="ui-label">Seguridad de Windows</span> → <span class="ui-label">Firewall y protección de red</span> → <span class="ui-label">Permitir una aplicación a través del firewall</span> (Allow an app through firewall) y marca «Privada» para <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> en un PC ARM). El relé usa los puertos 23800–23809.</td>
             </tr>
             <tr>
               <td>Al escanear el QR aparece «El código de emparejamiento no sirve»</td>
-              <td>El QR caduca a los 10 minutos y solo se puede usar una vez. Cierra la ventana del relé, abre <code>start.bat</code> de nuevo y escanea el QR nuevo.</td>
+              <td>El QR caduca a los 10 minutos y solo se puede usar una vez. Pulsa <span class="ui-label">Mostrar un QR nuevo</span> en la página del relé y escanea el QR nuevo.</td>
             </tr>
             <tr>
               <td>Aparece «ACE Music aún está cargando el modelo» o «Cargando el modelo…»</td>
@@ -455,7 +459,7 @@
             </tr>
             <tr>
               <td>Un día dejó de conectar (cambió la dirección del PC)</td>
-              <td>Al reiniciar el router, por ejemplo, la dirección IP del PC (su dirección dentro de la red) puede cambiar. Reinicia el relé para que muestre un QR nuevo y escanéalo con <span class="ui-label">Escanear un QR nuevo</span> en la pestaña «PC» de la app. Si es el mismo PC, no se añade otro dispositivo registrado.<br>Si en el router asignas siempre la misma dirección a este PC (por ejemplo, con una «reserva DHCP»), te ahorras este paso.</td>
+              <td>Al reiniciar el router, por ejemplo, la dirección IP del PC (su dirección dentro de la red) puede cambiar. Abre la página del relé (si la cerraste, con <code>start.bat</code>), pulsa <span class="ui-label">Mostrar un QR nuevo</span> y escanea el código nuevo con <span class="ui-label">Escanear un QR nuevo</span> en la pestaña «PC» de la app. Si es el mismo PC, no se añade otro dispositivo registrado.<br>Si en el router asignas siempre la misma dirección a este PC (por ejemplo, con una «reserva DHCP»), te ahorras este paso.</td>
             </tr>
             <tr>
               <td>El PC estaba en suspensión</td>

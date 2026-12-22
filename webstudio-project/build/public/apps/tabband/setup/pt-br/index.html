@@ -56,7 +56,7 @@
           <span class="badge">Android 13 ou superior</span>
           <span class="badge">Celular e PC no mesmo Wi-Fi</span>
           <span class="badge">As músicas não vão para a nuvem</span>
-          <span class="badge badge-soon">Em breve no Google Play</span>
+          <span class="badge">Disponível no Google Play</span>
         </div>
         <nav class="lang-switch" aria-label="Escolher idioma">
           <ul>
@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>Verificar se o seu PC é compatível</b><span>A dificuldade da instalação depende do tipo de GPU (a peça que processa imagens).</span><a href="#check-pc">Como verificar</a></li>
         <li><b>Instalar o ACE Music</b><span>Instale com o instalador oficial; na primeira vez, ele baixa o modelo de IA (cerca de 13 GB).</span><a href="#install-ace">Como instalar</a></li>
-        <li><b>Instalar o relay</b><span>Baixe, extraia e abra o <code>start.bat</code>: aparece um QR code.</span><a href="#install-relay">Como instalar</a></li>
+        <li><b>Instalar o relay</b><span>Baixe, extraia e abra o <code>start.bat</code>: aparece um QR code no navegador.</span><a href="#install-relay">Como instalar</a></li>
         <li><b>Conectar o celular</b><span>Leia o QR code na aba “PC” do TABband e pronto.</span><a href="#connect">Como conectar</a></li>
       </ol>
 
@@ -342,7 +342,7 @@
         O ACE Music só aceita comandos vindos do próprio PC. O relay abre no Wi-Fi uma entrada protegida por criptografia e pareamento (uma troca de senha feita uma única vez, pelo QR code) e repassa ao ACE Music apenas as ações de criar e ouvir músicas.
       </p>
       <p>
-        O relay não fica rodando em segundo plano. Ele para quando você fecha a janela e não abre sozinho ao ligar o PC.
+        O relay não abre sozinho ao ligar o PC. Depois de reiniciar o PC, abra-o de novo.
       </p>
 
       <h3 id="relay-download">1. Baixar</h3>
@@ -354,30 +354,34 @@
       <h3 id="relay-start">2. Extrair e abrir (Windows)</h3>
       <ol class="step-list">
         <li>Clique com o botão direito no zip baixado, escolha <span class="ui-label">Extrair Tudo</span> e extraia na pasta que preferir.</li>
-        <li>Na pasta extraída, clique duas vezes em <code>start.bat</code>. Abre uma janela preta.
+        <li>Na pasta extraída, clique duas vezes em <code>start.bat</code>. Uma janela preta aparece por um instante e some, e a página do relay abre no navegador.
           <span class="step-sub">Se aparecer “O Windows protegeu o computador”, clique em <span class="ui-label">Mais informações</span> e depois em <span class="ui-label">Executar assim mesmo</span> (Run anyway).</span>
         </li>
         <li>Na primeira vez, aparece um aviso do Firewall do Windows. Marque <span class="ui-label">Redes privadas</span> e clique em <span class="ui-label">Permitir acesso</span>.
-          <span class="step-sub">Sem essa permissão, o celular não consegue conectar. Não é preciso permitir “Redes públicas”.</span>
+          <span class="step-sub">Sem essa permissão, o celular não consegue conectar. Não é preciso permitir “Redes públicas”. O nome que aparece no aviso é <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> em um PC ARM). Se você usava a versão anterior (0.1.0), o aviso aparece de novo.</span>
         </li>
-        <li>A janela mostra um <strong>QR code</strong>. Siga para <a href="#connect">“Conectar o celular”</a>.</li>
+        <li>A página do relay mostra um <strong>QR code</strong>. Siga para <a href="#connect">“Conectar o celular”</a>.
+          <span class="step-sub">A página também mostra o estado do ACE Music e a lista de celulares registrados. Use <span class="ui-label">Desconectar</span> na lista para remover um celular.</span>
+        </li>
       </ol>
       <div class="tip">
         <b class="box-title">O QR code vale por “10 minutos e para 1 celular”</b>
         <p>
-          Depois de 10 minutos, feche a janela do relay e abra o <code>start.bat</code> de novo: aparece um QR code novo.
-          O texto da janela está em inglês (por exemplo, “Pairing is open until … (10 minutes, one phone, one time)” quer dizer “dá para conectar até …: 10 minutos, 1 celular, 1 vez só”).
+          Depois de 10 minutos, clique em <span class="ui-label">Mostrar um novo QR code</span> na página do relay.<br>A página aparece no idioma do navegador (8 idiomas).
         </p>
       </div>
 
       <h3 id="relay-mac-linux">No Mac e no Linux</h3>
       <p>
-        Na pasta extraída, abra o <code>start.sh</code> pelo Terminal (a tela onde se digitam comandos). Quando o QR code aparecer, é igual ao Windows.
+        Na pasta extraída, abra o <code>./start.sh</code> pelo Terminal (a tela onde se digitam comandos). A mesma página do relay abre no navegador. O resto é igual ao Windows. Deixe o Terminal aberto. Também dá para parar o relay com <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>.
+      </p>
+      <p>
+        Se o Mac disser que não é possível verificar o desenvolvedor e o relay não abrir, execute uma vez <code>xattr -dr com.apple.quarantine .</code> no mesmo Terminal e abra o <code>./start.sh</code> de novo.
       </p>
 
       <div class="warn">
-        <b class="box-title">Deixe a janela do relay aberta enquanto usar</b>
-        <p>Se você fechar a janela (ou pressionar <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>), o relay para e o celular não consegue mais conectar.</p>
+        <b class="box-title">Pare o relay com “Parar o relay” na página dele</b>
+        <p>Fechar a aba do navegador não para o relay. Se você fechou a página, abra <code>start.bat</code> (no Mac e no Linux, <code>./start.sh</code>) de novo, e a página abre outra vez.</p>
       </div>
     </div>
   </section>
@@ -386,18 +390,18 @@
     <div class="wrap">
       <h2 id="h-connect">Conectar o celular</h2>
       <div class="btn-row" style="margin:0.2rem 0 1rem">
-        <span class="btn btn-disabled" aria-disabled="true">Em breve no Google Play</span>
+        <a href="https://play.google.com/store/apps/details?id=online.surc.tabband&amp;referrer=utm_source%3Dsurc%26utm_medium%3Dsite%26utm_campaign%3Dtabband-setup" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Baixar no Google Play</a>
       </div>
       <ol class="step-list">
         <li>Instale o <strong>TABband</strong> pelo Google Play (Android 13 ou superior).</li>
         <li>Abra o TABband e leia os termos de uso. Marque <span class="ui-label">Li o texto acima e concordo em cumpri-lo</span> e toque em <span class="ui-label">Concordar e começar</span>.</li>
         <li>Toque na aba <span class="ui-label">PC</span>, na parte de baixo da tela.</li>
         <li>Toque em <span class="ui-label">Ler QR code</span>. Na primeira vez, o app pede permissão para usar a câmera: permita.</li>
-        <li>Enquadre na moldura da tela do celular o QR code que aparece na janela do relay no PC.</li>
+        <li>Enquadre na moldura da tela do celular o QR code da página do relay, no navegador do PC.<span class="step-sub">Se não houver QR code, clique em <span class="ui-label">Mostrar um novo QR code</span> na página.<br>O app pode pedir para iniciar com <code>--pair</code>, mas você não precisa digitar nenhum comando: abrir o <code>start.bat</code> (<code>./start.sh</code> no Mac e no Linux) faz o mesmo.</span></li>
         <li>Quando a aba “PC” mostrar <span class="ui-label">Pronto</span>, a preparação terminou.</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
-        Se não der para usar a câmera, na aba “PC” toque em <span class="ui-label">Colar o texto</span>, cole o texto da linha “Pairing text” da janela do relay (o que começa com <code>studiorelay://</code>) e toque em <span class="ui-label">Conectar</span>.
+        Se não der para usar a câmera, abra <span class="ui-label">Não consegue ler? Conecte com texto</span> na página do relay e clique em <span class="ui-label">Copiar</span>. Envie para o celular o texto copiado (ele começa com <code>studiorelay://</code>). Depois, na aba “PC”, toque em <span class="ui-label">Colar o texto</span>, cole o texto e toque em <span class="ui-label">Conectar</span>.
       </p>
     </div>
   </section>
@@ -405,10 +409,10 @@
   <section class="section" id="daily" aria-labelledby="h-daily">
     <div class="wrap">
       <h2 id="h-daily">Uso no dia a dia</h2>
-      <p>A partir da segunda vez, comece nesta ordem. <strong>Não é preciso ler o QR code</strong> (a janela do relay mostra um QR code, mas você não precisa lê-lo).</p>
+      <p>A partir da segunda vez, comece nesta ordem. <strong>Não é preciso ler o QR code</strong> (se já houver um celular registrado, a página do relay não mostra QR code).</p>
       <ol class="step-list">
         <li><strong>Abra o ACE Music no PC</strong> e espere ele ficar pronto.<span class="step-sub">Leva alguns minutos, conforme o PC (exemplo: cerca de 5 minutos no nosso PC de desenvolvimento).</span></li>
-        <li><strong>Abra o relay no PC</strong> (no Windows, o <code>start.bat</code>).</li>
+        <li><strong>Abra o relay no PC</strong> (no Windows, o <code>start.bat</code>). A página do relay abre no navegador. Você pode fechar essa aba.</li>
         <li><strong>Abra o TABband no celular</strong>; na aba <span class="ui-label">Criar</span>, escreva a descrição da música (como ela é) e, se quiser, a letra, e toque em <span class="ui-label">Criar</span>.</li>
       </ol>
       <ul class="feature-list">
@@ -431,15 +435,15 @@
           <tbody>
             <tr>
               <td>O celular não conecta ao PC (aparece “Não foi possível alcançar o PC”)</td>
-              <td>Se o celular e o PC estão no mesmo Wi-Fi. Se a janela do relay está aberta no PC. Se, no aviso do firewall da primeira vez, você permitiu “Redes privadas”.</td>
+              <td>Se o celular e o PC estão no mesmo Wi-Fi. Se o relay está rodando no PC (na dúvida, abra o <code>start.bat</code>: a página do relay se abre). Se, no aviso do firewall da primeira vez, você permitiu “Redes privadas”.</td>
             </tr>
             <tr>
               <td>Não permiti o acesso no aviso do firewall</td>
-              <td>No Windows, vá em <span class="ui-label">Segurança do Windows</span> → <span class="ui-label">Firewall e proteção de rede</span> → <span class="ui-label">Permitir um aplicativo pelo firewall</span> (Allow an app through firewall) e marque “Privada” para o studio-relay. O relay usa as portas 23800–23809.</td>
+              <td>No Windows, vá em <span class="ui-label">Segurança do Windows</span> → <span class="ui-label">Firewall e proteção de rede</span> → <span class="ui-label">Permitir um aplicativo pelo firewall</span> (Allow an app through firewall) e marque “Privada” para <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> em um PC ARM). O relay usa as portas 23800–23809.</td>
             </tr>
             <tr>
               <td>Ao ler o QR code aparece “O código de pareamento não serve”</td>
-              <td>O QR code expira em 10 minutos e vale uma vez só. Feche a janela do relay, abra o <code>start.bat</code> de novo e leia o QR code novo.</td>
+              <td>O QR code expira em 10 minutos e vale uma vez só. Clique em <span class="ui-label">Mostrar um novo QR code</span> na página do relay e leia o QR code novo.</td>
             </tr>
             <tr>
               <td>Aparece “O ACE Music ainda está carregando o modelo” ou “Carregando o modelo…”</td>
@@ -455,7 +459,7 @@
             </tr>
             <tr>
               <td>Um dia parou de conectar (o endereço do PC mudou)</td>
-              <td>Ao reiniciar o roteador, por exemplo, o endereço IP do PC (o endereço dele dentro da rede) pode mudar. Reinicie o relay para mostrar um QR code novo e leia-o com <span class="ui-label">Ler um novo QR code</span> na aba “PC” do app. Se for o mesmo PC, não é criado outro aparelho registrado.<br>Se nas configurações do roteador você reservar sempre o mesmo endereço para este PC (por exemplo, com “reserva de DHCP”), esse passo deixa de ser necessário.</td>
+              <td>Ao reiniciar o roteador, por exemplo, o endereço IP do PC (o endereço dele dentro da rede) pode mudar. Abra a página do relay (se a fechou, com o <code>start.bat</code>), clique em <span class="ui-label">Mostrar um novo QR code</span> e leia o novo código com <span class="ui-label">Ler um novo QR code</span> na aba “PC” do app. Se for o mesmo PC, não é criado outro aparelho registrado.<br>Se nas configurações do roteador você reservar sempre o mesmo endereço para este PC (por exemplo, com “reserva de DHCP”), esse passo deixa de ser necessário.</td>
             </tr>
             <tr>
               <td>O PC estava em suspensão</td>

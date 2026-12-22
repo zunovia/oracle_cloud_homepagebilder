@@ -56,7 +56,7 @@
           <span class="badge">Android 13 以上</span>
           <span class="badge">スマホと PC は同じ Wi-Fi</span>
           <span class="badge">曲はクラウドに送らない</span>
-          <span class="badge badge-soon">Google Play で公開予定</span>
+          <span class="badge">Google Play で公開中</span>
         </div>
         <nav class="lang-switch" aria-label="言語を選ぶ">
           <ul>
@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>PC が使えるか確かめる</b><span>GPU（画像の処理をする部品）の種類で、入れ方の難しさが変わります。</span><a href="#check-pc">確かめ方へ</a></li>
         <li><b>ACE Music を入れる</b><span>公式のインストーラーで入れ、初回に AI のモデル（約 13 GB）をダウンロードします。</span><a href="#install-ace">入れ方へ</a></li>
-        <li><b>中継を入れる</b><span>ダウンロードして展開し、<code>start.bat</code> を起動すると QR コードが出ます。</span><a href="#install-relay">入れ方へ</a></li>
+        <li><b>中継を入れる</b><span>ダウンロードして展開し、<code>start.bat</code> を起動すると、ブラウザに QR コードが出ます。</span><a href="#install-relay">入れ方へ</a></li>
         <li><b>スマホでつなぐ</b><span>TABband の「PC」タブで QR を読めば準備完了です。</span><a href="#connect">つなぎ方へ</a></li>
       </ol>
 
@@ -342,7 +342,7 @@
         ACE Music は、その PC の中からの操作しか受け付けません。中継は、暗号化とペアリング（QR で行う、最初の 1 回の合言葉の交換）で守った入口を Wi-Fi に開き、曲を作る・聞くための操作だけを ACE Music に取り次ぎます。
       </p>
       <p>
-        中継は PC に住みつきません。窓を閉じると止まり、PC の起動時に勝手に動くこともありません。
+        中継が、PC の起動時に勝手に動くことはありません。PC を再起動したあとは、もう一度起動してください。
       </p>
 
       <h3 id="relay-download">1. ダウンロードする</h3>
@@ -354,30 +354,34 @@
       <h3 id="relay-start">2. 展開して起動する（Windows）</h3>
       <ol class="step-list">
         <li>ダウンロードした zip を右クリックして <span class="ui-label">すべて展開</span> を選び、好きなフォルダに展開します。</li>
-        <li>展開したフォルダの <code>start.bat</code> をダブルクリックします。黒い窓が開きます。
+        <li>展開したフォルダの <code>start.bat</code> をダブルクリックします。黒い窓が一瞬出て消え、ブラウザに中継の案内ページが開きます。
           <span class="step-sub">「Windows によって PC が保護されました」と出たら、<span class="ui-label">詳細情報</span> を押してから <span class="ui-label">実行</span> を押します。</span>
         </li>
         <li>初回は、Windows のファイアウォールの確認が出ます。<span class="ui-label">プライベート ネットワーク</span> にチェックを入れて、<span class="ui-label">アクセスを許可する</span> を押します。
-          <span class="step-sub">許可しないと、スマホからつながりません。「パブリック ネットワーク」は許可しなくてかまいません。</span>
+          <span class="step-sub">許可しないと、スマホからつながりません。「パブリック ネットワーク」は許可しなくてかまいません。確認の画面に出る名前は <code>tabband-relay-windows-amd64.exe</code> です（ARM の PC は <code>tabband-relay-windows-arm64.exe</code>）。前の版（0.1.0）を使っていた方にも、この確認がもう一度出ます。</span>
         </li>
-        <li>窓に <strong>QR コード</strong> が出ます。<a href="#connect">次の「スマホでつなぐ」</a> に進みます。</li>
+        <li>案内ページに <strong>QR コード</strong> が出ます。<a href="#connect">次の「スマホでつなぐ」</a> に進みます。
+          <span class="step-sub">このページでは、ACE Music の状態と、登録したスマホの一覧も見られます。一覧の <span class="ui-label">接続を解除</span> で、そのスマホを外せます。</span>
+        </li>
       </ol>
       <div class="tip">
         <b class="box-title">QR コードは「10 分間・1 台だけ」使えます</b>
         <p>
-          10 分が過ぎたら、中継の窓を閉じて、もう一度 <code>start.bat</code> を起動すると、新しい QR コードが出ます。
-          窓の文字は英語です（例：「Pairing is open until …（10 minutes, one phone, one time）」は「…まで、10 分・1 台・1 回だけつなげます」の意味）。
+          10 分が過ぎたら、案内ページの <span class="ui-label">新しい QR を出す</span> を押します。<br>案内ページの言葉は、ブラウザの言語に合わせて表示されます（8 言語）。
         </p>
       </div>
 
       <h3 id="relay-mac-linux">Mac・Linux の場合</h3>
       <p>
-        展開したフォルダで、ターミナル（文字でコマンドを打つ画面）から <code>start.sh</code> を起動します。QR コードが出たら、Windows と同じです。
+        展開したフォルダで、ターミナル（文字でコマンドを打つ画面）から <code>./start.sh</code> を起動します。ブラウザに同じ案内ページが開きます。そのあとは Windows と同じです。ターミナルは開いたままにします。<kbd class="ui-label">Ctrl</kbd> ＋ <kbd class="ui-label">C</kbd> でも中継を止められます。
+      </p>
+      <p>
+        Mac で「開発元を検証できません」などと出て起動できないときは、同じターミナルで <code>xattr -dr com.apple.quarantine .</code> を一度だけ実行してから、もう一度 <code>./start.sh</code> を起動します。
       </p>
 
       <div class="warn">
-        <b class="box-title">中継の窓は、使うあいだ開いたままにします</b>
-        <p>窓を閉じると（または <kbd class="ui-label">Ctrl</kbd> ＋ <kbd class="ui-label">C</kbd> を押すと）中継が止まり、スマホからつながらなくなります。</p>
+        <b class="box-title">中継は、案内ページの「中継を止める」で止めます</b>
+        <p>ブラウザのタブを閉じただけでは、中継は止まりません。ページを閉じてしまったら、<code>start.bat</code>（Mac・Linux は <code>./start.sh</code>）をもう一度起動すると、ページがまた開きます。</p>
       </div>
     </div>
   </section>
@@ -386,18 +390,18 @@
     <div class="wrap">
       <h2 id="h-connect">スマホでつなぐ</h2>
       <div class="btn-row" style="margin:0.2rem 0 1rem">
-        <span class="btn btn-disabled" aria-disabled="true">Google Play で公開予定</span>
+        <a href="https://play.google.com/store/apps/details?id=online.surc.tabband&amp;referrer=utm_source%3Dsurc%26utm_medium%3Dsite%26utm_campaign%3Dtabband-setup" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Google Play で入手</a>
       </div>
       <ol class="step-list">
         <li>Google Play で <strong>TABband</strong> を入れます（Android 13 以上）。</li>
         <li>TABband を開き、利用規約を読みます。<span class="ui-label">上の内容を読み、守ることに同意します</span> にチェックを入れて、<span class="ui-label">同意して始める</span> を押します。</li>
         <li>画面の下の <span class="ui-label">PC</span> タブを押します。</li>
         <li><span class="ui-label">QR を読む</span> を押します。初めてのときは、カメラの許可を求められるので許可します。</li>
-        <li>PC の中継の窓に出ている QR コードを、スマホの画面の枠に入れて読み取ります。</li>
+        <li>PC のブラウザの案内ページに出ている QR コードを、スマホの画面の枠に入れて読み取ります。<span class="step-sub">QR コードが出ていないときは、案内ページの <span class="ui-label">新しい QR を出す</span> を押します。<br>アプリに <code>--pair</code> をつけて始めるよう出ますが、コマンドを打つ必要はありません。<code>start.bat</code>（Mac・Linux は <code>./start.sh</code>）を起動すれば同じです。</span></li>
         <li>「PC」タブに <span class="ui-label">使えます</span> と出れば、準備は完了です。</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
-        カメラが使えないときは、「PC」タブの <span class="ui-label">文字列を貼る</span> から、中継の窓の「Pairing text」の行の文字（<code>studiorelay://</code> で始まるもの）を貼り付けて、<span class="ui-label">つなぐ</span> を押してもつなげます。
+        カメラが使えないときは、案内ページの <span class="ui-label">QR を読めないときは（文字で接続する）</span> を開き、<span class="ui-label">コピー</span> を押します。コピーした文字（<code>studiorelay://</code> で始まるもの）をスマホに送ります。「PC」タブの <span class="ui-label">文字列を貼る</span> で貼り付けて、<span class="ui-label">つなぐ</span> を押してもつなげます。
       </p>
     </div>
   </section>
@@ -405,10 +409,10 @@
   <section class="section" id="daily" aria-labelledby="h-daily">
     <div class="wrap">
       <h2 id="h-daily">ふだんの使い方</h2>
-      <p>2 回目からは、次の順で始めます。<strong>QR を読む必要はありません</strong>（中継の窓に QR は出ますが、読まなくてかまいません）。</p>
+      <p>2 回目からは、次の順で始めます。<strong>QR を読む必要はありません</strong>（登録したスマホがあるときは、案内ページに QR は出ません）。</p>
       <ol class="step-list">
         <li><strong>PC で ACE Music を起動</strong>し、準備ができるまで待ちます。<span class="step-sub">PC によって数分かかります（一例：当社の開発用 PC で約 5 分）。</span></li>
-        <li><strong>PC で中継を起動</strong>します（Windows は <code>start.bat</code>）。</li>
+        <li><strong>PC で中継を起動</strong>します（Windows は <code>start.bat</code>）。ブラウザに案内ページが開きます。このタブは閉じてもかまいません。</li>
         <li><strong>スマホで TABband を開き</strong>、<span class="ui-label">作る</span> タブで曲の説明（どんな曲か）と、必要なら歌詞を書いて、<span class="ui-label">作る</span> を押します。</li>
       </ol>
       <ul class="feature-list">
@@ -431,15 +435,15 @@
           <tbody>
             <tr>
               <td>スマホから PC につながらない（「PC に届きません」と出る）</td>
-              <td>スマホと PC が同じ Wi-Fi か。PC の中継の窓が開いているか。初回のファイアウォールの確認で「プライベート ネットワーク」を許可したか。</td>
+              <td>スマホと PC が同じ Wi-Fi か。PC で中継が動いているか（分からないときは <code>start.bat</code> を起動すると、案内ページが開きます）。初回のファイアウォールの確認で「プライベート ネットワーク」を許可したか。</td>
             </tr>
             <tr>
               <td>ファイアウォールの確認で、許可しなかった</td>
-              <td>Windows の <span class="ui-label">Windows セキュリティ</span> → <span class="ui-label">ファイアウォールとネットワーク保護</span> → <span class="ui-label">ファイアウォールによるアプリケーションの許可</span> で、studio-relay の「プライベート」にチェックを入れます。中継が使うポートは 23800〜23809 です。</td>
+              <td>Windows の <span class="ui-label">Windows セキュリティ</span> → <span class="ui-label">ファイアウォールとネットワーク保護</span> → <span class="ui-label">ファイアウォールによるアプリケーションの許可</span> で、<code>tabband-relay-windows-amd64.exe</code>（ARM の PC は <code>tabband-relay-windows-arm64.exe</code>）の「プライベート」にチェックを入れます。中継が使うポートは 23800〜23809 です。</td>
             </tr>
             <tr>
               <td>QR を読んだら「ペアリングの符号が使えません」と出る</td>
-              <td>QR は 10 分で切れ、1 回だけ使えます。中継の窓を閉じて <code>start.bat</code> をもう一度起動し、新しい QR を読みます。</td>
+              <td>QR は 10 分で切れ、1 回だけ使えます。中継の案内ページの <span class="ui-label">新しい QR を出す</span> を押して、新しい QR を読みます。</td>
             </tr>
             <tr>
               <td>「ACE Music がモデルを読み込み中です」「モデルを読み込んでいます…」と出る</td>
@@ -455,7 +459,7 @@
             </tr>
             <tr>
               <td>ある日つながらなくなった（PC のアドレスが変わった）</td>
-              <td>ルーターの再起動などで、PC の IP アドレス（ネットワークの中の住所）が変わることがあります。中継を起動し直して新しい QR を出し、アプリの「PC」タブの <span class="ui-label">新しい QR を読む</span> で読み直します。同じ PC なら、登録した端末は増えません。<br>ルーターの設定で、この PC に毎回同じアドレスを割り当てる（「DHCP 予約」など）と、この手間がなくなります。</td>
+              <td>ルーターの再起動などで、PC の IP アドレス（ネットワークの中の住所）が変わることがあります。中継の案内ページ（閉じていたら <code>start.bat</code> で開きます）の <span class="ui-label">新しい QR を出す</span> を押します。次に、アプリの「PC」タブの <span class="ui-label">新しい QR を読む</span> で読み直します。同じ PC なら、登録した端末は増えません。<br>ルーターの設定で、この PC に毎回同じアドレスを割り当てる（「DHCP 予約」など）と、この手間がなくなります。</td>
             </tr>
             <tr>
               <td>PC がスリープしていた</td>
