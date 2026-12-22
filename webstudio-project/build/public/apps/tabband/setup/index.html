@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>PC が使えるか確かめる</b><span>GPU（画像の処理をする部品）の種類で、入れ方の難しさが変わります。</span><a href="#check-pc">確かめ方へ</a></li>
         <li><b>ACE Music を入れる</b><span>公式のインストーラーで入れ、初回に AI のモデル（約 13 GB）をダウンロードします。</span><a href="#install-ace">入れ方へ</a></li>
-        <li><b>中継を入れる</b><span>ダウンロードして展開し、<code>start.bat</code> を起動すると、ブラウザに QR コードが出ます。</span><a href="#install-relay">入れ方へ</a></li>
+        <li><b>中継を入れる</b><span>ダウンロードして展開し、<code>start.bat</code> を起動すると、ブラウザに QR コードが出ます。（Mac は 1 行を貼るだけです）</span><a href="#install-relay">入れ方へ</a></li>
         <li><b>スマホでつなぐ</b><span>TABband の「PC」タブで QR を読めば準備完了です。</span><a href="#connect">つなぎ方へ</a></li>
       </ol>
 
@@ -349,7 +349,7 @@
       <div class="btn-row" style="margin:0.4rem 0 1rem">
         <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">中継をダウンロード（GitHub）</a>
       </div>
-      <p class="lead-in" style="font-size:0.86rem">開いたページの「Assets」から、お使いの PC に合うファイルを選びます。</p>
+      <p class="lead-in" style="font-size:0.86rem">開いたページの「Assets」から、お使いの PC に合うファイルを選びます。Mac の方は、ダウンロードしなくても <a href="#relay-mac-linux">1 行で入れる方法</a> が使えます。</p>
 
       <h3 id="relay-start">2. 展開して起動する（Windows）</h3>
       <ol class="step-list">
@@ -372,6 +372,27 @@
       </div>
 
       <h3 id="relay-mac-linux">Mac・Linux の場合</h3>
+      <p><strong>Mac は macOS 13（Ventura）以降が必要です</strong>（1 行の方法も、zip を使う方法も同じです）。</p>
+      <p><strong>Mac：ターミナルに 1 行貼って入れる（おすすめ）</strong></p>
+      <ol class="step-list">
+        <li><span class="ui-label">ターミナル</span> を開きます。<span class="step-sub"><kbd class="ui-label">command</kbd> ＋ <kbd class="ui-label">スペース</kbd> を押し、「ターミナル」と入力して <kbd class="ui-label">return</kbd> を押すと開きます。</span></li>
+        <li>次の 1 行をコピーしてターミナルに貼り、<kbd class="ui-label">return</kbd> を押します。
+          <code class="cmd">curl -fsSL https://surc.online/apps/tabband/relay.sh | sh</code>
+          <span class="step-sub">行を一度押すと、全体が選ばれます。管理者のパスワードは要りません。画面に出る文字は英語です。何をする台本かは、<a href="https://surc.online/apps/tabband/relay.sh">先に中身を読めます</a>。</span>
+        </li>
+        <li>ブラウザに <strong>QR コード</strong> の案内ページが開きます。<a href="#connect">「スマホでつなぐ」</a> に進みます。<span class="step-sub">ターミナルの窓は閉じてかまいません。</span></li>
+        <li>「ネットワーク接続を許可しますか」という意味の確認が出たら、<span class="ui-label">許可</span> を押します。<span class="step-sub">確認が出ないこともあります。許可しなかったときは、<span class="ui-label">システム設定</span> → <span class="ui-label">ネットワーク</span> → <span class="ui-label">ファイアウォール</span> → <span class="ui-label">オプション</span> で <code>tabband-relay</code> を許可します。</span></li>
+      </ol>
+      <p><strong>次からは</strong>：ホームフォルダの中の <span class="ui-label">Applications（アプリケーション）</span> → <span class="ui-label">TABband Relay</span> を開き、<code>TABband Relay.command</code> をダブルクリックします。ホームフォルダは、Finder の <span class="ui-label">移動</span> → <span class="ui-label">ホーム</span> で開けます（サイドバーの「アプリケーション」とは別のフォルダです）。開いたターミナルの窓は、中継を使うあいだ閉じないでください。</p>
+      <p><strong>やめ方・新しい版</strong>：案内ページの <span class="ui-label">中継を止める</span> で止まります。新しい版にするときは、止めてから、同じ 1 行をもう一度実行します。</p>
+      <p><strong>消し方</strong>：中継を止めてから、次の 3 つをゴミ箱に入れます。Finder の <span class="ui-label">移動</span> → <span class="ui-label">フォルダへ移動</span> に貼ると開けます。</p>
+      <ul class="feature-list">
+        <li><code>~/Applications/TABband Relay</code>（中継の本体）</li>
+        <li><code>~/Library/Application Support/studio-relay</code>（設定と、登録したスマホの記録）</li>
+        <li><code>~/.local/bin/tabband-relay</code>（台本が作った、コマンド用の近道。前から同じ名前の別のファイルがあったときは、そのまま残っているので消さないでください）</li>
+      </ul>
+      <p id="relay-zip"><strong>zip を使う方法（Linux。Mac でも使えます）</strong></p>
+      <p>上の「1. ダウンロードする」から zip をダウンロードして使います。</p>
       <p>
         展開したフォルダで、ターミナル（文字でコマンドを打つ画面）から <code>./start.sh</code> を起動します。ブラウザに同じ案内ページが開きます。そのあとは Windows と同じです。ターミナルは開いたままにします。<kbd class="ui-label">Ctrl</kbd> ＋ <kbd class="ui-label">C</kbd> でも中継を止められます。
       </p>
@@ -381,7 +402,7 @@
 
       <div class="warn">
         <b class="box-title">中継は、案内ページの「中継を止める」で止めます</b>
-        <p>ブラウザのタブを閉じただけでは、中継は止まりません。ページを閉じてしまったら、<code>start.bat</code>（Mac・Linux は <code>./start.sh</code>）をもう一度起動すると、ページがまた開きます。</p>
+        <p>ブラウザのタブを閉じただけでは、中継は止まりません。ページを閉じてしまったら、<code>start.bat</code>（Mac は <code>TABband Relay.command</code>、zip で使うときは <code>./start.sh</code>）をもう一度起動すると、ページがまた開きます。</p>
       </div>
     </div>
   </section>
@@ -397,7 +418,7 @@
         <li>TABband を開き、利用規約を読みます。<span class="ui-label">上の内容を読み、守ることに同意します</span> にチェックを入れて、<span class="ui-label">同意して始める</span> を押します。</li>
         <li>画面の下の <span class="ui-label">PC</span> タブを押します。</li>
         <li><span class="ui-label">QR を読む</span> を押します。初めてのときは、カメラの許可を求められるので許可します。</li>
-        <li>PC のブラウザの案内ページに出ている QR コードを、スマホの画面の枠に入れて読み取ります。<span class="step-sub">QR コードが出ていないときは、案内ページの <span class="ui-label">新しい QR を出す</span> を押します。<br>アプリに <code>--pair</code> をつけて始めるよう出ますが、コマンドを打つ必要はありません。<code>start.bat</code>（Mac・Linux は <code>./start.sh</code>）を起動すれば同じです。</span></li>
+        <li>PC のブラウザの案内ページに出ている QR コードを、スマホの画面の枠に入れて読み取ります。<span class="step-sub">QR コードが出ていないときは、案内ページの <span class="ui-label">新しい QR を出す</span> を押します。<br>アプリに <code>--pair</code> をつけて始めるよう出ることがありますが、コマンドを打つ必要はありません。<code>start.bat</code>（Mac は <code>TABband Relay.command</code>、zip で使うときは <code>./start.sh</code>）を起動すれば同じです。</span></li>
         <li>「PC」タブに <span class="ui-label">使えます</span> と出れば、準備は完了です。</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
@@ -412,7 +433,7 @@
       <p>2 回目からは、次の順で始めます。<strong>QR を読む必要はありません</strong>（登録したスマホがあるときは、案内ページに QR は出ません）。</p>
       <ol class="step-list">
         <li><strong>PC で ACE Music を起動</strong>し、準備ができるまで待ちます。<span class="step-sub">PC によって数分かかります（一例：当社の開発用 PC で約 5 分）。</span></li>
-        <li><strong>PC で中継を起動</strong>します（Windows は <code>start.bat</code>）。ブラウザに案内ページが開きます。このタブは閉じてもかまいません。</li>
+        <li><strong>PC で中継を起動</strong>します（Windows は <code>start.bat</code>、Mac は <code>TABband Relay.command</code>）。ブラウザに案内ページが開きます。このタブは閉じてもかまいません。</li>
         <li><strong>スマホで TABband を開き</strong>、<span class="ui-label">作る</span> タブで曲の説明（どんな曲か）と、必要なら歌詞を書いて、<span class="ui-label">作る</span> を押します。</li>
       </ol>
       <ul class="feature-list">
@@ -435,11 +456,15 @@
           <tbody>
             <tr>
               <td>スマホから PC につながらない（「PC に届きません」と出る）</td>
-              <td>スマホと PC が同じ Wi-Fi か。PC で中継が動いているか（分からないときは <code>start.bat</code> を起動すると、案内ページが開きます）。初回のファイアウォールの確認で「プライベート ネットワーク」を許可したか。</td>
+              <td>スマホと PC が同じ Wi-Fi か。PC で中継が動いているか（分からないときは <code>start.bat</code>、Mac は <code>TABband Relay.command</code> を起動すると、案内ページが開きます）。初回のファイアウォールの確認で「プライベート ネットワーク」を許可したか。</td>
             </tr>
             <tr>
               <td>ファイアウォールの確認で、許可しなかった</td>
               <td>Windows の <span class="ui-label">Windows セキュリティ</span> → <span class="ui-label">ファイアウォールとネットワーク保護</span> → <span class="ui-label">ファイアウォールによるアプリケーションの許可</span> で、<code>tabband-relay-windows-amd64.exe</code>（ARM の PC は <code>tabband-relay-windows-arm64.exe</code>）の「プライベート」にチェックを入れます。中継が使うポートは 23800〜23809 です。</td>
+            </tr>
+            <tr>
+              <td>Mac で 1 行を実行したら「Error:」か「It stopped right away」と出て止まった</td>
+              <td>出ている英語の文を確かめます。<code>macOS 13 or newer is needed</code> とあれば、その Mac では使えません。<code>is running</code> とあれば、中継を止めてから、もう一度実行します。<code>It stopped right away</code> とあれば、インストールは済んでいます。Mac を再起動してから、<code>TABband Relay.command</code> を開きます。そのほかのときは、インターネットの接続を確かめて、もう一度実行します。それでもだめなら、<a href="#relay-zip">zip を使う方法</a> をお試しください。</td>
             </tr>
             <tr>
               <td>QR を読んだら「ペアリングの符号が使えません」と出る</td>
@@ -459,7 +484,7 @@
             </tr>
             <tr>
               <td>ある日つながらなくなった（PC のアドレスが変わった）</td>
-              <td>ルーターの再起動などで、PC の IP アドレス（ネットワークの中の住所）が変わることがあります。中継の案内ページ（閉じていたら <code>start.bat</code> で開きます）の <span class="ui-label">新しい QR を出す</span> を押します。次に、アプリの「PC」タブの <span class="ui-label">新しい QR を読む</span> で読み直します。同じ PC なら、登録した端末は増えません。<br>ルーターの設定で、この PC に毎回同じアドレスを割り当てる（「DHCP 予約」など）と、この手間がなくなります。</td>
+              <td>ルーターの再起動などで、PC の IP アドレス（ネットワークの中の住所）が変わることがあります。中継の案内ページ（閉じていたら <code>start.bat</code>、Mac は <code>TABband Relay.command</code> で開きます）の <span class="ui-label">新しい QR を出す</span> を押します。次に、アプリの「PC」タブの <span class="ui-label">新しい QR を読む</span> で読み直します。同じ PC なら、登録した端末は増えません。<br>ルーターの設定で、この PC に毎回同じアドレスを割り当てる（「DHCP 予約」など）と、この手間がなくなります。</td>
             </tr>
             <tr>
               <td>PC がスリープしていた</td>

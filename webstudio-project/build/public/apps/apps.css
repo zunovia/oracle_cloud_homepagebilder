@@ -1656,6 +1656,17 @@ th { background: var(--brand-tint); color: var(--brand-dark); font-weight: 700; 
     border-radius: 4px;
     overflow-wrap: anywhere;
 }
+/* 1 行のコマンド：折り返しても改行は入らない。1 回押すと全体が選ばれる */
+.guide .section code.cmd {
+    display: block;
+    margin: 0.5rem 0;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--border);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-user-select: all;
+    user-select: all;
+}
 
 /* 狭い表：1 列目を見出しとして太字に */
 .guide .table-plain td:first-child { font-weight: 700; color: var(--ink); min-width: 9em; }

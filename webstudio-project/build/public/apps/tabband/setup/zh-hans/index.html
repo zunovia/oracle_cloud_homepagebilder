@@ -137,7 +137,7 @@
       <ol class="flow-cards">
         <li><b>确认电脑能否使用</b><span>安装的难易程度取决于 GPU（负责图形处理的部件）的类型。</span><a href="#check-pc">查看确认方法</a></li>
         <li><b>安装 ACE Music</b><span>用官方安装程序安装，首次使用时下载 AI 模型（约 13 GB）。</span><a href="#install-ace">查看安装方法</a></li>
-        <li><b>安装中继</b><span>下载并解压，运行 <code>start.bat</code> 后，浏览器中会显示二维码。</span><a href="#install-relay">查看安装方法</a></li>
+        <li><b>安装中继</b><span>下载并解压，运行 <code>start.bat</code> 后，浏览器中会显示二维码。Mac 只需粘贴一行命令。</span><a href="#install-relay">查看安装方法</a></li>
         <li><b>用手机连接</b><span>在 TABband 的“电脑”标签页扫描二维码，准备就完成了。</span><a href="#connect">查看连接方法</a></li>
       </ol>
 
@@ -322,7 +322,7 @@
       <div class="btn-row" style="margin:0.4rem 0 1rem">
         <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">下载中继（GitHub）</a>
       </div>
-      <p class="lead-in" style="font-size:0.86rem">在打开的页面的“Assets”中，选择适合你电脑的文件。</p>
+      <p class="lead-in" style="font-size:0.86rem">在打开的页面的“Assets”中，选择适合你电脑的文件。使用 Mac 时无需下载，可以用 <a href="#relay-mac-linux">一行命令安装</a>。</p>
 
       <h3 id="relay-start">2. 解压并启动（Windows）</h3>
       <ol class="step-list">
@@ -342,6 +342,27 @@
       </div>
 
       <h3 id="relay-mac-linux">Mac、Linux 的情况</h3>
+      <p><strong>Mac 需要 macOS 13（Ventura）或更高版本</strong>（一行命令和 zip 两种方法都一样）。</p>
+      <p><strong>Mac：在终端中粘贴一行命令（推荐）</strong></p>
+      <ol class="step-list">
+        <li>打开<span class="ui-label">终端</span>。<span class="step-sub">按 <kbd class="ui-label">Command</kbd> + <kbd class="ui-label">空格</kbd>，输入“终端”后按 <kbd class="ui-label">Return</kbd>。</span></li>
+        <li>复制下面这一行，粘贴到终端中，然后按 <kbd class="ui-label">Return</kbd>。
+          <code class="cmd">curl -fsSL https://surc.online/apps/tabband/relay.sh | sh</code>
+          <span class="step-sub">点一下这一行即可全部选中。不需要管理员密码。画面上的文字是英文。也可以<a href="https://surc.online/apps/tabband/relay.sh">先查看脚本内容</a>。</span>
+        </li>
+        <li>浏览器中会打开带<strong>二维码</strong>的中继页面。请继续看<a href="#connect">“用手机连接”</a>。<span class="step-sub">终端窗口可以关闭。</span></li>
+        <li>如果 Mac 询问是否接受传入网络连接，请点<span class="ui-label">允许</span>。<span class="step-sub">有时不会询问。如果当时没有允许，请在<span class="ui-label">系统设置</span> → <span class="ui-label">网络</span> → <span class="ui-label">防火墙</span> → <span class="ui-label">选项</span>中允许 <code>tabband-relay</code>。</span></li>
+      </ol>
+      <p><strong>下次启动</strong>：在个人文件夹中打开 <span class="ui-label">Applications（应用程序）</span> → <span class="ui-label">TABband Relay</span>，双击 <code>TABband Relay.command</code>。在访达中选<span class="ui-label">前往</span> → <span class="ui-label">个人</span>即可打开个人文件夹（它不是边栏里的“应用程序”）。使用中继期间，请不要关闭弹出的终端窗口。</p>
+      <p><strong>停止与更新</strong>：在中继页面上点<span class="ui-label">停止中继</span>。要换成新版本时，先停止中继，再运行同一行命令。</p>
+      <p><strong>删除方法</strong>：先停止中继，再把下面三项移到废纸篓。在访达的<span class="ui-label">前往</span> → <span class="ui-label">前往文件夹</span>中粘贴路径即可打开。</p>
+      <ul class="feature-list">
+        <li><code>~/Applications/TABband Relay</code>（中继本体）</li>
+        <li><code>~/Library/Application Support/studio-relay</code>（设置和已登记手机的记录）</li>
+        <li><code>~/.local/bin/tabband-relay</code>（脚本创建的命令行快捷方式。如果原来就有同名的其他文件，它会原样保留，请不要删除）</li>
+      </ul>
+      <p id="relay-zip"><strong>使用 zip 的方法（Linux；Mac 也可以用）</strong></p>
+      <p>请从上面的“1. 下载”获取 zip。</p>
       <p>
         在解压后的文件夹中，从终端（输入命令的画面）运行 <code>./start.sh</code>。浏览器中会打开同样的中继页面。之后的步骤与 Windows 相同。请保持终端打开。也可以按 <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd> 停止中继。</p>
       <p>
@@ -350,7 +371,7 @@
 
       <div class="warn">
         <b class="box-title">请用中继页面上的“停止中继”来停止中继</b>
-        <p>只关闭浏览器标签页，中继不会停止。如果关掉了页面，再运行一次 <code>start.bat</code>（Mac、Linux 为 <code>./start.sh</code>），页面就会重新打开。</p>
+        <p>只关闭浏览器标签页，中继不会停止。如果关掉了页面，再运行一次 <code>start.bat</code>（Mac 为 <code>TABband Relay.command</code>，使用 zip 时为 <code>./start.sh</code>），页面就会重新打开。</p>
       </div>
     </div>
   </section>
@@ -366,7 +387,7 @@
         <li>打开 TABband，阅读使用条款。勾选<span class="ui-label">我已阅读以上内容，并同意遵守</span>，然后点按<span class="ui-label">同意并开始</span>。</li>
         <li>点按屏幕下方的<span class="ui-label">电脑</span>标签页。</li>
         <li>点按<span class="ui-label">扫描二维码</span>。第一次会请求相机权限，请允许。</li>
-        <li>把电脑浏览器里中继页面上的二维码对准手机屏幕上的取景框进行扫描。<span class="step-sub">如果没有显示二维码，请点页面上的<span class="ui-label">显示新的二维码</span>。<br>应用中可能会提示以 <code>--pair</code> 启动，但不需要输入命令。运行 <code>start.bat</code>（Mac、Linux 为 <code>./start.sh</code>）即可，效果相同。</span></li>
+        <li>把电脑浏览器里中继页面上的二维码对准手机屏幕上的取景框进行扫描。<span class="step-sub">如果没有显示二维码，请点页面上的<span class="ui-label">显示新的二维码</span>。<br>应用中可能会提示以 <code>--pair</code> 启动，但不需要输入命令。运行 <code>start.bat</code>（Mac 为 <code>TABband Relay.command</code>，使用 zip 时为 <code>./start.sh</code>）即可，效果相同。</span></li>
         <li>“电脑”标签页显示<span class="ui-label">可以使用</span>，准备就完成了。</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
@@ -380,7 +401,7 @@
       <p>从第二次起，按下面的顺序开始。<strong>不需要扫描二维码</strong>（已有登记的手机时，中继页面不会显示二维码）。</p>
       <ol class="step-list">
         <li><strong>在电脑上启动 ACE Music</strong>，等待准备完成。<span class="step-sub">因电脑而异，需要几分钟（示例：本公司的开发用电脑约 5 分钟）。</span></li>
-        <li><strong>在电脑上启动中继</strong>（Windows 为 <code>start.bat</code>）。浏览器中会打开中继页面。这个标签页可以关闭。</li>
+        <li><strong>在电脑上启动中继</strong>（Windows 为 <code>start.bat</code>，Mac 为 <code>TABband Relay.command</code>）。浏览器中会打开中继页面。这个标签页可以关闭。</li>
         <li><strong>在手机上打开 TABband</strong>，在<span class="ui-label">创作</span>标签页写下歌曲的描述（什么样的歌），需要的话再写歌词，然后点按<span class="ui-label">创作</span>。</li>
       </ol>
       <ul class="feature-list">
@@ -403,11 +424,15 @@
           <tbody>
             <tr>
               <td>手机连不上电脑（显示“无法连接电脑”）</td>
-              <td>手机和电脑是否在同一 Wi-Fi 下。电脑上的中继是否在运行（不确定时运行 <code>start.bat</code>，就会打开中继页面）。第一次的防火墙确认中是否允许了“专用网络”。</td>
+              <td>手机和电脑是否在同一 Wi-Fi 下。电脑上的中继是否在运行（不确定时运行 <code>start.bat</code> 或 Mac 上的 <code>TABband Relay.command</code>，就会打开中继页面）。第一次的防火墙确认中是否允许了“专用网络”。</td>
             </tr>
             <tr>
               <td>在防火墙确认中没有允许</td>
               <td>在 Windows 的<span class="ui-label">Windows 安全中心</span> → <span class="ui-label">防火墙和网络保护</span> → <span class="ui-label">允许应用通过防火墙</span>中，勾选 <code>tabband-relay-windows-amd64.exe</code>（ARM 电脑为 <code>tabband-relay-windows-arm64.exe</code>）的“专用”。中继使用的端口是 23800–23809。</td>
+            </tr>
+            <tr>
+              <td>在 Mac 上运行那一行命令后显示“Error:”或“It stopped right away”并停止</td>
+              <td>请查看显示的英文。如果有 <code>macOS 13 or newer is needed</code>，这台 Mac 无法使用中继。如果有 <code>is running</code>，请先停止中继再运行一次。如果有 <code>It stopped right away</code>，说明已安装但没有启动，请重启 Mac 后打开 <code>TABband Relay.command</code>。其他情况请检查网络连接后重试。仍然不行时，请用<a href="#relay-zip">使用 zip 的方法</a>。</td>
             </tr>
             <tr>
               <td>扫描二维码后显示“配对码无法使用”</td>
@@ -427,7 +452,7 @@
             </tr>
             <tr>
               <td>某天突然连不上了（电脑的地址变了）</td>
-              <td>重启路由器等情况下，电脑的 IP 地址（在网络中的地址）可能会改变。打开中继页面（如果已关闭，运行 <code>start.bat</code> 打开），点<span class="ui-label">显示新的二维码</span>，然后在应用“电脑”标签页的<span class="ui-label">扫描新的二维码</span>中重新扫描。如果是同一台电脑，登记的设备数不会增加。<br>在路由器设置中为这台电脑固定分配同一个地址（如“DHCP 保留”），就可以省去这个麻烦。</td>
+              <td>重启路由器等情况下，电脑的 IP 地址（在网络中的地址）可能会改变。打开中继页面（如果已关闭，运行 <code>start.bat</code> 或 Mac 上的 <code>TABband Relay.command</code> 打开），点<span class="ui-label">显示新的二维码</span>，然后在应用“电脑”标签页的<span class="ui-label">扫描新的二维码</span>中重新扫描。如果是同一台电脑，登记的设备数不会增加。<br>在路由器设置中为这台电脑固定分配同一个地址（如“DHCP 保留”），就可以省去这个麻烦。</td>
             </tr>
             <tr>
               <td>电脑进入了睡眠</td>

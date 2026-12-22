@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>Verificar se o seu PC é compatível</b><span>A dificuldade da instalação depende do tipo de GPU (a peça que processa imagens).</span><a href="#check-pc">Como verificar</a></li>
         <li><b>Instalar o ACE Music</b><span>Instale com o instalador oficial; na primeira vez, ele baixa o modelo de IA (cerca de 13 GB).</span><a href="#install-ace">Como instalar</a></li>
-        <li><b>Instalar o relay</b><span>Baixe, extraia e abra o <code>start.bat</code>: aparece um QR code no navegador.</span><a href="#install-relay">Como instalar</a></li>
+        <li><b>Instalar o relay</b><span>Baixe, extraia e abra o <code>start.bat</code>: aparece um QR code no navegador. No Mac, basta colar uma linha.</span><a href="#install-relay">Como instalar</a></li>
         <li><b>Conectar o celular</b><span>Leia o QR code na aba “PC” do TABband e pronto.</span><a href="#connect">Como conectar</a></li>
       </ol>
 
@@ -349,7 +349,7 @@
       <div class="btn-row" style="margin:0.4rem 0 1rem">
         <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Baixar o relay (GitHub)</a>
       </div>
-      <p class="lead-in" style="font-size:0.86rem">Na página que abrir, escolha em “Assets” o arquivo certo para o seu PC.</p>
+      <p class="lead-in" style="font-size:0.86rem">Na página que abrir, escolha em “Assets” o arquivo certo para o seu PC. No Mac não é preciso baixar nada: há uma <a href="#relay-mac-linux">instalação com uma única linha</a>.</p>
 
       <h3 id="relay-start">2. Extrair e abrir (Windows)</h3>
       <ol class="step-list">
@@ -372,6 +372,27 @@
       </div>
 
       <h3 id="relay-mac-linux">No Mac e no Linux</h3>
+      <p><strong>O Mac precisa do macOS 13 (Ventura) ou mais recente</strong> (tanto para a linha quanto para o zip).</p>
+      <p><strong>Mac: cole uma linha no Terminal (recomendado)</strong></p>
+      <ol class="step-list">
+        <li>Abra o <span class="ui-label">Terminal</span>.<span class="step-sub">Pressione <kbd class="ui-label">Command</kbd> + <kbd class="ui-label">Espaço</kbd>, digite “Terminal” e pressione <kbd class="ui-label">Return</kbd>.</span></li>
+        <li>Copie a linha abaixo, cole no Terminal e pressione <kbd class="ui-label">Return</kbd>.
+          <code class="cmd">curl -fsSL https://surc.online/apps/tabband/relay.sh | sh</code>
+          <span class="step-sub">Um clique na linha seleciona tudo. Não é preciso a senha de administrador. As mensagens são em inglês. Você pode <a href="https://surc.online/apps/tabband/relay.sh">ler o script antes</a>.</span>
+        </li>
+        <li>A página do relay com um <strong>QR code</strong> abre no navegador. Siga para <a href="#connect">“Conectar o celular”</a>.<span class="step-sub">Você pode fechar a janela do Terminal.</span></li>
+        <li>Se o Mac perguntar se deve aceitar conexões de rede recebidas, clique em <span class="ui-label">Permitir</span>.<span class="step-sub">Talvez ele nem pergunte. Se você não permitiu, permita o <code>tabband-relay</code> em <span class="ui-label">Ajustes do Sistema</span> → <span class="ui-label">Rede</span> → <span class="ui-label">Firewall</span> → <span class="ui-label">Opções</span>.</span></li>
+      </ol>
+      <p><strong>Das próximas vezes</strong>: na sua pasta de início, abra <span class="ui-label">Applications (Aplicativos)</span> → <span class="ui-label">TABband Relay</span> e clique duas vezes em <code>TABband Relay.command</code>. No Finder, <span class="ui-label">Ir</span> → <span class="ui-label">Início</span> abre essa pasta (não é a pasta Aplicativos da barra lateral). Não feche a janela do Terminal que abrir enquanto usar o relay.</p>
+      <p><strong>Parar e atualizar</strong>: clique em <span class="ui-label">Parar o relay</span> na página do relay. Para ter uma versão nova, pare o relay e execute a mesma linha de novo.</p>
+      <p><strong>Como remover</strong>: pare o relay e mova estes três itens para o Lixo. Para abrir um caminho, cole-o em <span class="ui-label">Ir</span> → <span class="ui-label">Ir para Pasta</span> no Finder.</p>
+      <ul class="feature-list">
+        <li><code>~/Applications/TABband Relay</code> (o relay)</li>
+        <li><code>~/Library/Application Support/studio-relay</code> (ajustes e lista de celulares registrados)</li>
+        <li><code>~/.local/bin/tabband-relay</code> (atalho para a linha de comando criado pelo script; se já havia outro arquivo com o mesmo nome, ele foi mantido: não o apague)</li>
+      </ul>
+      <p id="relay-zip"><strong>Com o zip (Linux; também funciona no Mac)</strong></p>
+      <p>Baixe o zip em “1. Baixar”, mais acima.</p>
       <p>
         Na pasta extraída, abra o <code>./start.sh</code> pelo Terminal (a tela onde se digitam comandos). A mesma página do relay abre no navegador. O resto é igual ao Windows. Deixe o Terminal aberto. Também dá para parar o relay com <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>.
       </p>
@@ -381,7 +402,7 @@
 
       <div class="warn">
         <b class="box-title">Pare o relay com “Parar o relay” na página dele</b>
-        <p>Fechar a aba do navegador não para o relay. Se você fechou a página, abra <code>start.bat</code> (no Mac e no Linux, <code>./start.sh</code>) de novo, e a página abre outra vez.</p>
+        <p>Fechar a aba do navegador não para o relay. Se você fechou a página, abra <code>start.bat</code> (no Mac, <code>TABband Relay.command</code>; com o zip, <code>./start.sh</code>) de novo, e a página abre outra vez.</p>
       </div>
     </div>
   </section>
@@ -397,7 +418,7 @@
         <li>Abra o TABband e leia os termos de uso. Marque <span class="ui-label">Li o texto acima e concordo em cumpri-lo</span> e toque em <span class="ui-label">Concordar e começar</span>.</li>
         <li>Toque na aba <span class="ui-label">PC</span>, na parte de baixo da tela.</li>
         <li>Toque em <span class="ui-label">Ler QR code</span>. Na primeira vez, o app pede permissão para usar a câmera: permita.</li>
-        <li>Enquadre na moldura da tela do celular o QR code da página do relay, no navegador do PC.<span class="step-sub">Se não houver QR code, clique em <span class="ui-label">Mostrar um novo QR code</span> na página.<br>O app pode pedir para iniciar com <code>--pair</code>, mas você não precisa digitar nenhum comando: abrir o <code>start.bat</code> (<code>./start.sh</code> no Mac e no Linux) faz o mesmo.</span></li>
+        <li>Enquadre na moldura da tela do celular o QR code da página do relay, no navegador do PC.<span class="step-sub">Se não houver QR code, clique em <span class="ui-label">Mostrar um novo QR code</span> na página.<br>O app pode pedir para iniciar com <code>--pair</code>, mas você não precisa digitar nenhum comando: abrir o <code>start.bat</code> (no Mac, <code>TABband Relay.command</code>; com o zip, <code>./start.sh</code>) faz o mesmo.</span></li>
         <li>Quando a aba “PC” mostrar <span class="ui-label">Pronto</span>, a preparação terminou.</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
@@ -412,7 +433,7 @@
       <p>A partir da segunda vez, comece nesta ordem. <strong>Não é preciso ler o QR code</strong> (se já houver um celular registrado, a página do relay não mostra QR code).</p>
       <ol class="step-list">
         <li><strong>Abra o ACE Music no PC</strong> e espere ele ficar pronto.<span class="step-sub">Leva alguns minutos, conforme o PC (exemplo: cerca de 5 minutos no nosso PC de desenvolvimento).</span></li>
-        <li><strong>Abra o relay no PC</strong> (no Windows, o <code>start.bat</code>). A página do relay abre no navegador. Você pode fechar essa aba.</li>
+        <li><strong>Abra o relay no PC</strong> (no Windows, o <code>start.bat</code>; no Mac, o <code>TABband Relay.command</code>). A página do relay abre no navegador. Você pode fechar essa aba.</li>
         <li><strong>Abra o TABband no celular</strong>; na aba <span class="ui-label">Criar</span>, escreva a descrição da música (como ela é) e, se quiser, a letra, e toque em <span class="ui-label">Criar</span>.</li>
       </ol>
       <ul class="feature-list">
@@ -435,11 +456,15 @@
           <tbody>
             <tr>
               <td>O celular não conecta ao PC (aparece “Não foi possível alcançar o PC”)</td>
-              <td>Se o celular e o PC estão no mesmo Wi-Fi. Se o relay está rodando no PC (na dúvida, abra o <code>start.bat</code>: a página do relay se abre). Se, no aviso do firewall da primeira vez, você permitiu “Redes privadas”.</td>
+              <td>Se o celular e o PC estão no mesmo Wi-Fi. Se o relay está rodando no PC (na dúvida, abra o <code>start.bat</code> ou, no Mac, o <code>TABband Relay.command</code>: a página do relay se abre). Se, no aviso do firewall da primeira vez, você permitiu “Redes privadas”.</td>
             </tr>
             <tr>
               <td>Não permiti o acesso no aviso do firewall</td>
               <td>No Windows, vá em <span class="ui-label">Segurança do Windows</span> → <span class="ui-label">Firewall e proteção de rede</span> → <span class="ui-label">Permitir um aplicativo pelo firewall</span> (Allow an app through firewall) e marque “Privada” para <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> em um PC ARM). O relay usa as portas 23800–23809.</td>
+            </tr>
+            <tr>
+              <td>No Mac, a linha para com “Error:” ou “It stopped right away”</td>
+              <td>Leia a mensagem. Se aparecer <code>macOS 13 or newer is needed</code>, o relay não pode ser usado nesse Mac. Se aparecer <code>is running</code>, pare o relay e execute a linha de novo. Se aparecer <code>It stopped right away</code>, o relay está instalado, mas não iniciou: reinicie o Mac e abra o <code>TABband Relay.command</code>. Nos outros casos, verifique a conexão com a internet e tente outra vez. Se continuar falhando, use <a href="#relay-zip">o método com o zip</a>.</td>
             </tr>
             <tr>
               <td>Ao ler o QR code aparece “O código de pareamento não serve”</td>
@@ -459,7 +484,7 @@
             </tr>
             <tr>
               <td>Um dia parou de conectar (o endereço do PC mudou)</td>
-              <td>Ao reiniciar o roteador, por exemplo, o endereço IP do PC (o endereço dele dentro da rede) pode mudar. Abra a página do relay (se a fechou, com o <code>start.bat</code>), clique em <span class="ui-label">Mostrar um novo QR code</span> e leia o novo código com <span class="ui-label">Ler um novo QR code</span> na aba “PC” do app. Se for o mesmo PC, não é criado outro aparelho registrado.<br>Se nas configurações do roteador você reservar sempre o mesmo endereço para este PC (por exemplo, com “reserva de DHCP”), esse passo deixa de ser necessário.</td>
+              <td>Ao reiniciar o roteador, por exemplo, o endereço IP do PC (o endereço dele dentro da rede) pode mudar. Abra a página do relay (se a fechou, com o <code>start.bat</code> ou, no Mac, o <code>TABband Relay.command</code>), clique em <span class="ui-label">Mostrar um novo QR code</span> e leia o novo código com <span class="ui-label">Ler um novo QR code</span> na aba “PC” do app. Se for o mesmo PC, não é criado outro aparelho registrado.<br>Se nas configurações do roteador você reservar sempre o mesmo endereço para este PC (por exemplo, com “reserva de DHCP”), esse passo deixa de ser necessário.</td>
             </tr>
             <tr>
               <td>O PC estava em suspensão</td>

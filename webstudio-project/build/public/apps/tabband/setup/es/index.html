@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>Comprobar si tu PC sirve</b><span>La dificultad de la instalación depende del tipo de GPU (la pieza que procesa los gráficos).</span><a href="#check-pc">Cómo comprobarlo</a></li>
         <li><b>Instalar ACE Music</b><span>Se instala con el instalador oficial y, la primera vez, descarga el modelo de IA (unos 13 GB).</span><a href="#install-ace">Cómo instalarlo</a></li>
-        <li><b>Instalar el relé</b><span>Descárgalo, descomprímelo y abre <code>start.bat</code>: aparecerá un código QR en el navegador.</span><a href="#install-relay">Cómo instalarlo</a></li>
+        <li><b>Instalar el relé</b><span>Descárgalo, descomprímelo y abre <code>start.bat</code>: aparecerá un código QR en el navegador. En un Mac basta con pegar una línea.</span><a href="#install-relay">Cómo instalarlo</a></li>
         <li><b>Conectar el móvil</b><span>Escanea el QR en la pestaña «PC» de TABband y ya está listo.</span><a href="#connect">Cómo conectarlo</a></li>
       </ol>
 
@@ -349,7 +349,7 @@
       <div class="btn-row" style="margin:0.4rem 0 1rem">
         <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Descargar el relé (GitHub)</a>
       </div>
-      <p class="lead-in" style="font-size:0.86rem">En la página que se abre, elige en «Assets» el archivo que corresponda a tu PC.</p>
+      <p class="lead-in" style="font-size:0.86rem">En la página que se abre, elige en «Assets» el archivo que corresponda a tu PC. En un Mac no hace falta descargar nada: hay una <a href="#relay-mac-linux">instalación con una sola línea</a>.</p>
 
       <h3 id="relay-start">2. Descomprimir y abrir (Windows)</h3>
       <ol class="step-list">
@@ -372,6 +372,27 @@
       </div>
 
       <h3 id="relay-mac-linux">En Mac y Linux</h3>
+      <p><strong>El Mac necesita macOS 13 (Ventura) o posterior</strong> (tanto para la línea como para el zip).</p>
+      <p><strong>Mac: pega una línea en el Terminal (recomendado)</strong></p>
+      <ol class="step-list">
+        <li>Abre el <span class="ui-label">Terminal</span>.<span class="step-sub">Pulsa <kbd class="ui-label">Comando</kbd> + <kbd class="ui-label">Espacio</kbd>, escribe «Terminal» y pulsa <kbd class="ui-label">Retorno</kbd>.</span></li>
+        <li>Copia la línea siguiente, pégala en el Terminal y pulsa <kbd class="ui-label">Retorno</kbd>.
+          <code class="cmd">curl -fsSL https://surc.online/apps/tabband/relay.sh | sh</code>
+          <span class="step-sub">Con un clic en la línea se selecciona entera. No se necesita la contraseña de administrador. Los mensajes están en inglés. Puedes <a href="https://surc.online/apps/tabband/relay.sh">leer antes el script</a>.</span>
+        </li>
+        <li>Se abre en el navegador la página del relé con un <strong>código QR</strong>. Sigue con <a href="#connect">«Conectar el móvil»</a>.<span class="step-sub">Puedes cerrar la ventana del Terminal.</span></li>
+        <li>Si el Mac pregunta si se deben aceptar conexiones de red entrantes, pulsa <span class="ui-label">Permitir</span>.<span class="step-sub">Puede que no lo pregunte. Si no lo permitiste, permite <code>tabband-relay</code> en <span class="ui-label">Ajustes del Sistema</span> → <span class="ui-label">Red</span> → <span class="ui-label">Firewall</span> → <span class="ui-label">Opciones</span>.</span></li>
+      </ol>
+      <p><strong>La próxima vez</strong>: en tu carpeta de inicio, abre <span class="ui-label">Applications (Aplicaciones)</span> → <span class="ui-label">TABband Relay</span> y haz doble clic en <code>TABband Relay.command</code>. En el Finder, <span class="ui-label">Ir</span> → <span class="ui-label">Inicio</span> abre tu carpeta de inicio (no es la carpeta Aplicaciones de la barra lateral). No cierres la ventana del Terminal que se abre mientras uses el relé.</p>
+      <p><strong>Detener y actualizar</strong>: pulsa <span class="ui-label">Detener el relé</span> en la página del relé. Para tener una versión nueva, detén el relé y ejecuta otra vez la misma línea.</p>
+      <p><strong>Desinstalar</strong>: detén el relé y mueve a la Papelera estos tres elementos. Para abrir una ruta, pégala en <span class="ui-label">Ir</span> → <span class="ui-label">Ir a la carpeta</span> del Finder.</p>
+      <ul class="feature-list">
+        <li><code>~/Applications/TABband Relay</code> (el relé)</li>
+        <li><code>~/Library/Application Support/studio-relay</code> (ajustes y lista de móviles registrados)</li>
+        <li><code>~/.local/bin/tabband-relay</code> (acceso directo para la línea de comandos creado por el script; si ya había otro archivo con ese nombre, se ha conservado: no lo borres)</li>
+      </ul>
+      <p id="relay-zip"><strong>Con el zip (Linux; también sirve en Mac)</strong></p>
+      <p>Descarga el zip en «1. Descargar», más arriba.</p>
       <p>
         En la carpeta descomprimida, abre <code>./start.sh</code> desde el Terminal (la pantalla donde se escriben comandos). Se abre en el navegador la misma página del relé. Lo demás es igual que en Windows. Deja abierto el Terminal. También puedes detener el relé con <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>.
       </p>
@@ -381,7 +402,7 @@
 
       <div class="warn">
         <b class="box-title">Detén el relé con «Detener el relé» en su página</b>
-        <p>Cerrar la pestaña del navegador no detiene el relé. Si has cerrado la página, vuelve a abrir <code>start.bat</code> (<code>./start.sh</code> en Mac y Linux) y la página se abrirá otra vez.</p>
+        <p>Cerrar la pestaña del navegador no detiene el relé. Si has cerrado la página, vuelve a abrir <code>start.bat</code> (en Mac, <code>TABband Relay.command</code>; con el zip, <code>./start.sh</code>) y la página se abrirá otra vez.</p>
       </div>
     </div>
   </section>
@@ -397,7 +418,7 @@
         <li>Abre TABband y lee los términos de uso. Marca <span class="ui-label">He leído lo anterior y acepto cumplirlo</span> y pulsa <span class="ui-label">Aceptar y empezar</span>.</li>
         <li>Pulsa la pestaña <span class="ui-label">PC</span> en la parte inferior de la pantalla.</li>
         <li>Pulsa <span class="ui-label">Escanear QR</span>. La primera vez te pedirá permiso para usar la cámara: concédelo.</li>
-        <li>Encuadra en el marco de la pantalla del móvil el código QR de la página del relé, en el navegador del PC.<span class="step-sub">Si no se ve ningún QR, pulsa <span class="ui-label">Mostrar un QR nuevo</span> en la página.<br>Es posible que la app te pida iniciar con <code>--pair</code>, pero no hace falta escribir ningún comando: abrir <code>start.bat</code> (<code>./start.sh</code> en Mac y Linux) hace lo mismo.</span></li>
+        <li>Encuadra en el marco de la pantalla del móvil el código QR de la página del relé, en el navegador del PC.<span class="step-sub">Si no se ve ningún QR, pulsa <span class="ui-label">Mostrar un QR nuevo</span> en la página.<br>Es posible que la app te pida iniciar con <code>--pair</code>, pero no hace falta escribir ningún comando: abrir <code>start.bat</code> (en Mac, <code>TABband Relay.command</code>; con el zip, <code>./start.sh</code>) hace lo mismo.</span></li>
         <li>Cuando la pestaña «PC» muestre <span class="ui-label">Listo</span>, la preparación ha terminado.</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
@@ -412,7 +433,7 @@
       <p>A partir de la segunda vez, empieza en este orden. <strong>No hace falta escanear el QR</strong> (si ya hay un móvil registrado, la página del relé no muestra ningún QR).</p>
       <ol class="step-list">
         <li><strong>Abre ACE Music en el PC</strong> y espera a que esté listo.<span class="step-sub">Tarda unos minutos, según el PC (ejemplo: unos 5 minutos en nuestro PC de desarrollo).</span></li>
-        <li><strong>Abre el relé en el PC</strong> (en Windows, <code>start.bat</code>). Se abre en el navegador la página del relé. Puedes cerrar esa pestaña.</li>
+        <li><strong>Abre el relé en el PC</strong> (en Windows, <code>start.bat</code>; en Mac, <code>TABband Relay.command</code>). Se abre en el navegador la página del relé. Puedes cerrar esa pestaña.</li>
         <li><strong>Abre TABband en el móvil</strong>; en la pestaña <span class="ui-label">Crear</span>, escribe la descripción de la canción (cómo es) y, si quieres, la letra, y pulsa <span class="ui-label">Crear</span>.</li>
       </ol>
       <ul class="feature-list">
@@ -435,11 +456,15 @@
           <tbody>
             <tr>
               <td>El móvil no se conecta al PC (aparece «No se puede llegar al PC»)</td>
-              <td>Que el móvil y el PC estén en la misma Wi-Fi. Que el relé esté en marcha en el PC (si no lo sabes, abre <code>start.bat</code> y se abrirá la página del relé). Que en el aviso del firewall de la primera vez permitieras «Redes privadas».</td>
+              <td>Que el móvil y el PC estén en la misma Wi-Fi. Que el relé esté en marcha en el PC (si no lo sabes, abre <code>start.bat</code> o, en Mac, <code>TABband Relay.command</code> y se abrirá la página del relé). Que en el aviso del firewall de la primera vez permitieras «Redes privadas».</td>
             </tr>
             <tr>
               <td>No permití el acceso en el aviso del firewall</td>
               <td>En Windows, ve a <span class="ui-label">Seguridad de Windows</span> → <span class="ui-label">Firewall y protección de red</span> → <span class="ui-label">Permitir una aplicación a través del firewall</span> (Allow an app through firewall) y marca «Privada» para <code>tabband-relay-windows-amd64.exe</code> (<code>tabband-relay-windows-arm64.exe</code> en un PC ARM). El relé usa los puertos 23800–23809.</td>
+            </tr>
+            <tr>
+              <td>En Mac, la línea se detiene con «Error:» o «It stopped right away»</td>
+              <td>Lee el mensaje. Si dice <code>macOS 13 or newer is needed</code>, el relé no se puede usar en ese Mac. Si dice <code>is running</code>, detén el relé y ejecuta la línea otra vez. Si dice <code>It stopped right away</code>, el relé está instalado pero no se inició: reinicia el Mac y abre <code>TABband Relay.command</code>. En los demás casos, comprueba la conexión a internet e inténtalo de nuevo. Si sigue fallando, usa <a href="#relay-zip">el método con el zip</a>.</td>
             </tr>
             <tr>
               <td>Al escanear el QR aparece «El código de emparejamiento no sirve»</td>
@@ -459,7 +484,7 @@
             </tr>
             <tr>
               <td>Un día dejó de conectar (cambió la dirección del PC)</td>
-              <td>Al reiniciar el router, por ejemplo, la dirección IP del PC (su dirección dentro de la red) puede cambiar. Abre la página del relé (si la cerraste, con <code>start.bat</code>), pulsa <span class="ui-label">Mostrar un QR nuevo</span> y escanea el código nuevo con <span class="ui-label">Escanear un QR nuevo</span> en la pestaña «PC» de la app. Si es el mismo PC, no se añade otro dispositivo registrado.<br>Si en el router asignas siempre la misma dirección a este PC (por ejemplo, con una «reserva DHCP»), te ahorras este paso.</td>
+              <td>Al reiniciar el router, por ejemplo, la dirección IP del PC (su dirección dentro de la red) puede cambiar. Abre la página del relé (si la cerraste, con <code>start.bat</code> o, en Mac, <code>TABband Relay.command</code>), pulsa <span class="ui-label">Mostrar un QR nuevo</span> y escanea el código nuevo con <span class="ui-label">Escanear un QR nuevo</span> en la pestaña «PC» de la app. Si es el mismo PC, no se añade otro dispositivo registrado.<br>Si en el router asignas siempre la misma dirección a este PC (por ejemplo, con una «reserva DHCP»), te ahorras este paso.</td>
             </tr>
             <tr>
               <td>El PC estaba en suspensión</td>

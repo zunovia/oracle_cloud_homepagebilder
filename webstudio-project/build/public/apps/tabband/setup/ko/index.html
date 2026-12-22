@@ -143,7 +143,7 @@
       <ol class="flow-cards">
         <li><b>PC를 쓸 수 있는지 확인</b><span>GPU(그래픽 처리를 하는 부품)의 종류에 따라 설치 난이도가 달라집니다.</span><a href="#check-pc">확인 방법 보기</a></li>
         <li><b>ACE Music 설치</b><span>공식 설치 프로그램으로 설치하고, 처음에 AI 모델(약 13 GB)을 다운로드합니다.</span><a href="#install-ace">설치 방법 보기</a></li>
-        <li><b>릴레이 설치</b><span>다운로드해 압축을 풀고 <code>start.bat</code>을 실행하면 브라우저에 QR 코드가 나옵니다.</span><a href="#install-relay">설치 방법 보기</a></li>
+        <li><b>릴레이 설치</b><span>다운로드해 압축을 풀고 <code>start.bat</code>을 실행하면 브라우저에 QR 코드가 나옵니다. Mac은 한 줄만 붙여넣으면 됩니다.</span><a href="#install-relay">설치 방법 보기</a></li>
         <li><b>휴대폰으로 연결</b><span>TABband의 ‘PC’ 탭에서 QR을 읽으면 준비 완료입니다.</span><a href="#connect">연결 방법 보기</a></li>
       </ol>
 
@@ -349,7 +349,7 @@
       <div class="btn-row" style="margin:0.4rem 0 1rem">
         <a href="https://github.com/zunovia/tabband-relay/releases/latest" class="btn btn-primary" target="_blank" rel="noopener noreferrer">릴레이 다운로드(GitHub)</a>
       </div>
-      <p class="lead-in" style="font-size:0.86rem">열린 페이지의 ‘Assets’에서 사용 중인 PC에 맞는 파일을 고릅니다.</p>
+      <p class="lead-in" style="font-size:0.86rem">열린 페이지의 ‘Assets’에서 사용 중인 PC에 맞는 파일을 고릅니다. Mac에서는 다운로드하지 않고 <a href="#relay-mac-linux">한 줄로 설치하는 방법</a>을 쓸 수 있습니다.</p>
 
       <h3 id="relay-start">2. 압축을 풀고 실행하기(Windows)</h3>
       <ol class="step-list">
@@ -372,6 +372,27 @@
       </div>
 
       <h3 id="relay-mac-linux">Mac·Linux인 경우</h3>
+      <p><strong>Mac은 macOS 13(Ventura) 이상이 필요합니다</strong>(한 줄 방법과 zip 방법 모두 같습니다).</p>
+      <p><strong>Mac: 터미널에 한 줄을 붙여넣어 설치(권장)</strong></p>
+      <ol class="step-list">
+        <li><span class="ui-label">터미널</span>을 엽니다.<span class="step-sub"><kbd class="ui-label">Command</kbd> + <kbd class="ui-label">스페이스</kbd>를 누르고 “터미널”을 입력한 뒤 <kbd class="ui-label">Return</kbd>을 누르면 열립니다.</span></li>
+        <li>아래 한 줄을 복사해 터미널에 붙여넣고 <kbd class="ui-label">Return</kbd>을 누릅니다.
+          <code class="cmd">curl -fsSL https://surc.online/apps/tabband/relay.sh | sh</code>
+          <span class="step-sub">줄을 한 번 누르면 전체가 선택됩니다. 관리자 암호는 필요 없습니다. 화면의 글은 영어입니다. <a href="https://surc.online/apps/tabband/relay.sh">스크립트 내용을 먼저 읽을 수 있습니다</a>.</span>
+        </li>
+        <li>브라우저에 <strong>QR 코드</strong>가 있는 안내 페이지가 열립니다. <a href="#connect">‘휴대폰으로 연결하기’</a>로 넘어갑니다.<span class="step-sub">터미널 창은 닫아도 됩니다.</span></li>
+        <li>들어오는 네트워크 연결을 허용할지 묻는 창이 나오면 <span class="ui-label">허용</span>을 누릅니다.<span class="step-sub">묻지 않을 수도 있습니다. 허용하지 않았다면 <span class="ui-label">시스템 설정</span> → <span class="ui-label">네트워크</span> → <span class="ui-label">방화벽</span> → <span class="ui-label">옵션</span>에서 <code>tabband-relay</code>를 허용합니다.</span></li>
+      </ol>
+      <p><strong>다음부터는</strong>: 홈 폴더 안의 <span class="ui-label">Applications(응용 프로그램)</span> → <span class="ui-label">TABband Relay</span>를 열고 <code>TABband Relay.command</code>를 더블클릭합니다. 홈 폴더는 Finder의 <span class="ui-label">이동</span> → <span class="ui-label">홈</span>으로 엽니다(사이드바의 ‘응용 프로그램’과는 다른 폴더입니다). 열린 터미널 창은 릴레이를 쓰는 동안 닫지 마세요.</p>
+      <p><strong>중지와 업데이트</strong>: 안내 페이지의 <span class="ui-label">릴레이 중지</span>로 멈춥니다. 새 버전으로 바꿀 때는 먼저 멈춘 뒤 같은 한 줄을 다시 실행합니다.</p>
+      <p><strong>삭제 방법</strong>: 릴레이를 멈춘 뒤 다음 세 가지를 휴지통에 넣습니다. Finder의 <span class="ui-label">이동</span> → <span class="ui-label">폴더로 이동</span>에 경로를 붙여넣으면 열립니다.</p>
+      <ul class="feature-list">
+        <li><code>~/Applications/TABband Relay</code>(릴레이 본체)</li>
+        <li><code>~/Library/Application Support/studio-relay</code>(설정과 등록한 휴대폰 기록)</li>
+        <li><code>~/.local/bin/tabband-relay</code>(스크립트가 만든 명령어용 바로가기. 전부터 같은 이름의 다른 파일이 있었다면 그대로 남아 있으니 삭제하지 마세요)</li>
+      </ul>
+      <p id="relay-zip"><strong>zip을 사용하는 방법(Linux. Mac에서도 가능)</strong></p>
+      <p>위의 ‘1. 다운로드하기’에서 zip을 받아 사용합니다.</p>
       <p>
         압축을 푼 폴더에서 터미널(문자로 명령어를 입력하는 화면)로 <code>./start.sh</code>를 실행합니다. 브라우저에 같은 안내 페이지가 열립니다. 그다음은 Windows와 같습니다. 터미널은 열어 둡니다. <kbd class="ui-label">Ctrl</kbd> + <kbd class="ui-label">C</kbd>로도 릴레이를 멈출 수 있습니다.
       </p>
@@ -381,7 +402,7 @@
 
       <div class="warn">
         <b class="box-title">릴레이는 안내 페이지의 ‘릴레이 중지’로 멈춥니다</b>
-        <p>브라우저 탭을 닫는 것만으로는 릴레이가 멈추지 않습니다. 페이지를 닫았다면 <code>start.bat</code>(Mac·Linux는 <code>./start.sh</code>)를 다시 실행하면 페이지가 다시 열립니다.</p>
+        <p>브라우저 탭을 닫는 것만으로는 릴레이가 멈추지 않습니다. 페이지를 닫았다면 <code>start.bat</code>(Mac은 <code>TABband Relay.command</code>, zip으로 쓸 때는 <code>./start.sh</code>)를 다시 실행하면 페이지가 다시 열립니다.</p>
       </div>
     </div>
   </section>
@@ -397,7 +418,7 @@
         <li>TABband를 열고 이용약관을 읽습니다. <span class="ui-label">위 내용을 읽었으며 지키는 데 동의합니다</span>에 체크하고 <span class="ui-label">동의하고 시작</span>을 누릅니다.</li>
         <li>화면 아래의 <span class="ui-label">PC</span> 탭을 누릅니다.</li>
         <li><span class="ui-label">QR 읽기</span>를 누릅니다. 처음에는 카메라 권한을 요청하므로 허용합니다.</li>
-        <li>PC 브라우저의 안내 페이지에 나온 QR 코드를 휴대폰 화면의 틀 안에 맞춰 읽습니다.<span class="step-sub">QR 코드가 보이지 않으면 페이지의 <span class="ui-label">새 QR 표시</span>를 누릅니다.<br>앱에 <code>--pair</code>와 함께 시작하라는 안내가 나와도 명령어를 입력할 필요는 없습니다. <code>start.bat</code>(Mac·Linux는 <code>./start.sh</code>)을 실행하면 같습니다.</span></li>
+        <li>PC 브라우저의 안내 페이지에 나온 QR 코드를 휴대폰 화면의 틀 안에 맞춰 읽습니다.<span class="step-sub">QR 코드가 보이지 않으면 페이지의 <span class="ui-label">새 QR 표시</span>를 누릅니다.<br>앱에 <code>--pair</code>와 함께 시작하라는 안내가 나와도 명령어를 입력할 필요는 없습니다. <code>start.bat</code>(Mac은 <code>TABband Relay.command</code>, zip으로 쓸 때는 <code>./start.sh</code>)을 실행하면 같습니다.</span></li>
         <li>‘PC’ 탭에 <span class="ui-label">사용할 수 있음</span>이 나오면 준비가 끝났습니다.</li>
       </ol>
       <p class="lead-in" style="font-size:0.88rem">
@@ -412,7 +433,7 @@
       <p>두 번째부터는 다음 순서로 시작합니다. <strong>QR을 읽을 필요는 없습니다</strong>(등록한 스마트폰이 있으면 안내 페이지에 QR이 나오지 않습니다).</p>
       <ol class="step-list">
         <li><strong>PC에서 ACE Music을 실행</strong>하고 준비가 끝날 때까지 기다립니다.<span class="step-sub">PC에 따라 몇 분 걸립니다(예: 당사 개발용 PC에서 약 5분).</span></li>
-        <li><strong>PC에서 릴레이를 실행</strong>합니다(Windows는 <code>start.bat</code>). 브라우저에 안내 페이지가 열립니다. 이 탭은 닫아도 됩니다.</li>
+        <li><strong>PC에서 릴레이를 실행</strong>합니다(Windows는 <code>start.bat</code>, Mac은 <code>TABband Relay.command</code>). 브라우저에 안내 페이지가 열립니다. 이 탭은 닫아도 됩니다.</li>
         <li><strong>휴대폰에서 TABband를 열고</strong> <span class="ui-label">만들기</span> 탭에서 곡 설명(어떤 곡인지)과, 필요하면 가사를 쓴 뒤 <span class="ui-label">만들기</span>를 누릅니다.</li>
       </ol>
       <ul class="feature-list">
@@ -435,11 +456,15 @@
           <tbody>
             <tr>
               <td>휴대폰에서 PC로 연결되지 않음(‘PC에 연결할 수 없습니다’가 나옴)</td>
-              <td>휴대폰과 PC가 같은 Wi-Fi인지. PC에서 릴레이가 실행 중인지(모르겠으면 <code>start.bat</code>을 실행하면 안내 페이지가 열립니다). 처음 방화벽 확인에서 ‘개인 네트워크’를 허용했는지.</td>
+              <td>휴대폰과 PC가 같은 Wi-Fi인지. PC에서 릴레이가 실행 중인지(모르겠으면 <code>start.bat</code> 또는 Mac의 <code>TABband Relay.command</code>를 실행하면 안내 페이지가 열립니다). 처음 방화벽 확인에서 ‘개인 네트워크’를 허용했는지.</td>
             </tr>
             <tr>
               <td>방화벽 확인에서 허용하지 않았음</td>
               <td>Windows의 <span class="ui-label">Windows 보안</span> → <span class="ui-label">방화벽 및 네트워크 보호</span> → <span class="ui-label">방화벽에서 앱 허용</span>에서 <code>tabband-relay-windows-amd64.exe</code>(ARM PC는 <code>tabband-relay-windows-arm64.exe</code>)의 ‘개인’에 체크합니다. 릴레이가 쓰는 포트는 23800~23809입니다.</td>
+            </tr>
+            <tr>
+              <td>Mac에서 한 줄을 실행했더니 “Error:”나 “It stopped right away”가 나오며 멈췄다</td>
+              <td>표시된 영어 문장을 확인합니다. <code>macOS 13 or newer is needed</code>가 있으면 그 Mac에서는 사용할 수 없습니다. <code>is running</code>이 있으면 릴레이를 멈춘 뒤 다시 실행합니다. <code>It stopped right away</code>가 있으면 설치는 끝난 상태입니다. Mac을 다시 시작한 뒤 <code>TABband Relay.command</code>를 엽니다. 그 밖의 경우에는 인터넷 연결을 확인하고 다시 실행합니다. 그래도 안 되면 <a href="#relay-zip">zip을 사용하는 방법</a>을 써 보세요.</td>
             </tr>
             <tr>
               <td>QR을 읽었더니 ‘페어링 코드를 사용할 수 없습니다’가 나옴</td>
@@ -459,7 +484,7 @@
             </tr>
             <tr>
               <td>어느 날 연결되지 않게 됨(PC의 주소가 바뀜)</td>
-              <td>공유기를 다시 시작하는 등의 이유로 PC의 IP 주소(네트워크 안의 주소)가 바뀔 수 있습니다. 릴레이 안내 페이지를 열고(닫았다면 <code>start.bat</code>으로 엽니다) <span class="ui-label">새 QR 표시</span>를 누른 다음, 앱 ‘PC’ 탭의 <span class="ui-label">새 QR 읽기</span>로 다시 읽습니다. 같은 PC라면 등록된 기기가 늘어나지 않습니다.<br>공유기 설정에서 이 PC에 늘 같은 주소를 할당하면(‘DHCP 예약’ 등) 이 수고가 없어집니다.</td>
+              <td>공유기를 다시 시작하는 등의 이유로 PC의 IP 주소(네트워크 안의 주소)가 바뀔 수 있습니다. 릴레이 안내 페이지를 열고(닫았다면 <code>start.bat</code> 또는 Mac의 <code>TABband Relay.command</code>로 엽니다) <span class="ui-label">새 QR 표시</span>를 누른 다음, 앱 ‘PC’ 탭의 <span class="ui-label">새 QR 읽기</span>로 다시 읽습니다. 같은 PC라면 등록된 기기가 늘어나지 않습니다.<br>공유기 설정에서 이 PC에 늘 같은 주소를 할당하면(‘DHCP 예약’ 등) 이 수고가 없어집니다.</td>
             </tr>
             <tr>
               <td>PC가 절전 모드였음</td>
