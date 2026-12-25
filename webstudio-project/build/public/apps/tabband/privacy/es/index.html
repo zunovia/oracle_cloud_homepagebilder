@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Política de privacidad de TABband | Sur Communication Inc.</title>
-<meta name="description" content="Política de privacidad de la app para Android TABband. Las canciones se crean con ACE Music en el PC del usuario, y el móvil solo se comunica, de forma cifrada, con el PC de la misma red Wi-Fi. Los datos del usuario no se envían a servidores del proveedor.">
+<meta name="description" content="Política de privacidad de la app para Android TABband. Las canciones se crean con ACE Music en el PC del usuario, y el móvil se comunica, de forma cifrada, con el PC de la misma red Wi-Fi. El proveedor solo recibe las denuncias que el usuario envía con «Denunciar esta canción».">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://surc.online/apps/tabband/privacy/es/">
 <link rel="alternate" hreflang="ja" href="https://surc.online/apps/tabband/privacy/">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Política de privacidad de TABband">
-<meta property="og:description" content="TABband solo se comunica con el PC del usuario que está en la misma red Wi-Fi. Nunca envía canciones, letras, partituras ni grabaciones a servidores del proveedor.">
+<meta property="og:description" content="Para crear canciones, TABband solo se comunica con el PC del usuario que está en la misma red Wi-Fi. Nunca envía el audio de las canciones, las partituras ni las grabaciones a servidores del proveedor.">
 <meta property="og:url" content="https://surc.online/apps/tabband/privacy/es/">
 <meta property="og:image" content="https://surc.online/images/apps/tabband-icon.png">
 <link rel="icon" href="/images/apps/tabband-icon.png" type="image/png">
@@ -45,7 +45,7 @@
   <div class="wrap narrow">
     <span class="eyebrow">Privacy Policy</span>
     <h1 style="font-size:clamp(1.4rem,3.6vw,1.9rem);font-weight:800;line-height:1.5">Política de privacidad de TABband</h1>
-    <p class="updated">Establecida: 20 de diciembre de 2026 / Última actualización: 20 de diciembre de 2026<br>Esta versión en español es una traducción. Si difiere de la <a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">versión en japonés</a>, prevalecerá la versión en japonés.</p>
+    <p class="updated">Establecida: 20 de diciembre de 2026 / Última actualización: 25 de diciembre de 2026<br>Esta versión en español es una traducción. Si difiere de la <a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">versión en japonés</a>, prevalecerá la versión en japonés.</p>
     <nav class="lang-switch" aria-label="Elegir idioma" style="margin:-1.4rem 0 2rem">
       <ul>
         <li><a href="/apps/tabband/privacy/" hreflang="ja" lang="ja">日本語</a></li>
@@ -66,27 +66,36 @@
     </p>
 
     <h2>Principios básicos</h2>
-    <p>TABband (en adelante, «la app») es una app para Android que permite manejar «ACE Music», un software de composición con IA que funciona en el PC del usuario, desde un móvil conectado a la misma red Wi-Fi. Las canciones se crean en el PC del usuario, y la app solo se comunica con el programa de retransmisión «studio-relay» (en adelante, «el relé») del PC que el usuario ha registrado mediante un código QR.</p>
-    <p>El proveedor no utiliza servidores ni servicios en la nube, y ni la app ni el relé envían datos del usuario al proveedor. Tampoco es necesario registrar una cuenta.</p>
+    <p>TABband (en adelante, «la app») es una app para Android que permite manejar «ACE Music», un software de composición con IA que funciona en el PC del usuario, desde un móvil conectado a la misma red Wi-Fi. Las canciones se crean en el PC del usuario y, para crearlas, la app solo se comunica con el programa de retransmisión «studio-relay» (en adelante, «el relé») del PC que el usuario ha registrado mediante un código QR.</p>
+    <p>Para crear canciones no se utilizan servidores ni servicios en la nube del proveedor. La app solo envía al proveedor algo escrito por el usuario cuando este envía una denuncia con «Denunciar esta canción». El relé no envía datos del usuario al proveedor. Tampoco es necesario registrar una cuenta.</p>
 
     <h2>Información que recopila el proveedor</h2>
-    <p>El proveedor no recopila información del usuario a través de la app ni del relé. El proveedor no recibe las descripciones de las canciones, las letras, las partituras, las canciones creadas, las grabaciones ni información del dispositivo.</p>
+    <p>A través de la app y del relé, el proveedor solo recibe las denuncias que el usuario envía con «Denunciar esta canción» (a partir de la versión 0.3.0). Una denuncia contiene:</p>
+    <ul>
+      <li>el motivo elegido, el texto escrito (hasta 500 caracteres), el lugar donde se creó la canción (PC), la versión de la app y el idioma de la pantalla, y un número aleatorio que se genera para cada denuncia</li>
+      <li>la descripción y la letra de la canción, solo si se elige «Enviar también la descripción y la letra» (o «Enviar también la descripción»)</li>
+    </ul>
+    <p>No se envían el audio de las canciones, las partituras, las grabaciones ni los identificadores del dispositivo. El nombre y los datos de contacto tampoco se incluyen, salvo que el propio usuario los escriba. El proveedor usa las denuncias únicamente para revisarlas y tomar las medidas necesarias, y las borra en un plazo de 90 días desde su recepción. Después de borrarlas, pueden permanecer hasta 30 días en el sistema de recuperación de la base de datos.</p>
+    <p>La dirección IP de origen solo se usa al recibir la denuncia, para evitar muchos envíos en poco tiempo, y el proveedor no la guarda (Cloudflare, Inc., que transporta la comunicación, trata las direcciones IP para prestar y proteger su servicio). Las denuncias pueden guardarse en servidores situados fuera de Japón.</p>
+    <p>Aparte de esto, el proveedor no recopila información del usuario a través de la app ni del relé.</p>
     <p>La app no incluye componentes de análisis de uso, publicidad ni informes de fallos (como Firebase). No obtiene la ubicación, los contactos, las fotos ni el ID de publicidad.</p>
 
     <h2>Con quién se comunica la app y qué información envía</h2>
-    <p>La app solo se comunica con el relé del PC que el usuario ha registrado mediante un código QR (o una cadena de texto con el mismo contenido). El relé transmite las solicitudes que recibe a ACE Music en el mismo PC. La comunicación no pasa por ningún servidor del proveedor en Internet. La app envía al PC la siguiente información:</p>
+    <p>Para crear canciones, la app solo se comunica con el relé del PC que el usuario ha registrado mediante un código QR (o una cadena de texto con el mismo contenido). El relé transmite las solicitudes que recibe a ACE Music en el mismo PC. Esta comunicación no pasa por ningún servidor del proveedor en Internet. La app envía al PC la siguiente información:</p>
     <ul>
       <li>Instrucciones para crear canciones: la descripción de la canción, la letra, la partitura (en formato ABC, incluidas las convertidas desde MIDI) y ajustes como la duración, el tempo, la tonalidad y la voz</li>
       <li>El archivo de audio que el usuario elige en «Crear una partitura desde audio» y el nombre de ese archivo</li>
       <li>Al conectar con el PC por primera vez: el nombre del modelo del móvil (por ejemplo, Pixel 6a; para que el relé del PC pueda distinguir los móviles conectados)</li>
       <li>Solicitudes para ver la lista de canciones, escucharlas e importarlas</li>
     </ul>
+    <p>Cuando la app no puede conectarse con el PC registrado (por ejemplo, porque ha cambiado su dirección), busca automáticamente el relé de ese PC en la misma red Wi-Fi (a partir de la versión 0.2.0). Solo vuelve a conectarse si el certificado confirma que se trata del relé del PC registrado.</p>
+    <p>Solo cuando el usuario toca «Enviar» en «Denunciar esta canción», la app envía la denuncia, cifrada con TLS, al servidor que el proveedor tiene en los servicios de Cloudflare, Inc.</p>
     <p>Además, la app puede comunicarse con Google Play para las actualizaciones dentro de la app (consulte «Software y servicios de terceros» más abajo).</p>
 
     <h2>Información guardada en el móvil</h2>
     <p>La siguiente información se guarda en el almacenamiento exclusivo de la app y no se envía fuera del dispositivo. La app está configurada para quedar excluida de la copia de seguridad automática de Android y de la transferencia de datos de un dispositivo a otro.</p>
     <ul>
-      <li><strong>Información del PC conectado</strong>: el nombre, la dirección y el número de puerto del PC, la huella digital del certificado (pin), el ID que el PC asignó a este móvil y el token de dispositivo que se usa para conectarse. El token de dispositivo se cifra con una clave de Android Keystore (una clave que no se puede extraer del dispositivo) antes de guardarse.</li>
+      <li><strong>Información del PC conectado</strong>: el nombre, la dirección y el número de puerto del PC, la huella digital del certificado (pin), el ID del relé, el ID que el PC asignó a este móvil y el token de dispositivo que se usa para conectarse. El token de dispositivo se cifra con una clave de Android Keystore (una clave que no se puede extraer del dispositivo) antes de guardarse.</li>
       <li><strong>Ajustes y pequeños registros</strong>: el ajuste de tema (claro u oscuro), la última pantalla abierta, si ya se pidió permiso para las notificaciones, las últimas opciones elegidas en los ajustes para crear canciones, si el usuario aceptó los Términos de uso y las advertencias de «Crear una partitura desde audio», el ID de la última canción creada, el comienzo de su descripción y la hora en que se empezó a crear (para seguir el progreso al volver a abrir la app), los ID de las canciones importadas al móvil, los tiempos que tardaron las creaciones anteriores (para estimar el tiempo restante) y el registro de las sugerencias de actualización.</li>
       <li><strong>Grabar encima</strong>: la copia de la canción importada desde el PC como acompañamiento, el sonido grabado con el micrófono, el sonido pulido y los ajustes de grabación. Solo se guarda una canción a la vez; al cambiar a otra canción, se borra.</li>
       <li><strong>Copias temporales</strong>: el audio elegido en «Crear una partitura desde audio» se copia en el almacenamiento temporal de la app para enviarlo al PC. Esta copia se borra la próxima vez que se elija un audio o la próxima vez que se abra la app. La copia de la grabación que se entrega con «Crear tablatura en TABrec» se guarda en el almacenamiento temporal, y las que tengan más de una hora se borran la próxima vez que se entregue una grabación.</li>
@@ -106,9 +115,12 @@
       <li>Imagen del QR de emparejamiento (pair-qr.png): solo existe mientras se aceptan emparejamientos y se borra al terminar</li>
       <li>ID del relé (relay_id): una cadena hexadecimal aleatoria de 32 caracteres que se crea la primera vez que se inicia el relé y sirve para distinguirlo. No contiene información personal</li>
       <li>Marca de bloqueo (devices.lock): un archivo vacío que evita que dos procesos escriban en devices.json al mismo tiempo</li>
+      <li>Registro de funcionamiento (relay.log, relay.log.1): se escribe cuando el relé se inicia con el archivo de inicio incluido, como start.bat (a partir del relé 0.2.0). Su contenido se describe más abajo. Ocupa como máximo unos 2 MB en total y se borra lo más antiguo</li>
+      <li>Información de la página del relé (app.json, app.lock): el número de puerto de la página del relé que aparece en el navegador del PC y la clave para abrirla (a partir del relé 0.2.0; se borra al detener el relé). app.lock es un archivo vacío que evita que el relé se inicie dos veces al mismo tiempo</li>
     </ul>
     <p>La carpeta de configuración está en <code>%AppData%\studio-relay</code> en Windows, en <code>~/Library/Application Support/studio-relay</code> en macOS y en <code>~/.config/studio-relay</code> en Linux (o dentro de <code>XDG_CONFIG_HOME</code>, si está definida). Si al iniciar el relé se indica otra ubicación con <code>--config</code>, se usará esa ubicación.</p>
-    <p>Para cada solicitud, el relé muestra en su pantalla (la consola) la hora, el tipo y la ruta de la operación, el resultado, el tiempo que tardó y la dirección de origen de la conexión. Además, muestra en la misma pantalla el ID y el nombre del modelo del móvil cuando se completa el emparejamiento, y la dirección de origen cuando, por ejemplo, rechaza una conexión que no procede de la red de una casa u oficina. El relé no guarda nada de esto en ningún archivo. Estos mensajes no incluyen los tokens de dispositivo, los códigos de emparejamiento ni el contenido enviado (el código de emparejamiento solo aparece en pantalla como código QR y texto mientras el emparejamiento está abierto).</p>
+    <p>Para cada solicitud, el relé registra la hora, el tipo y la ruta de la operación, el resultado, el tiempo que tardó y la dirección de origen de la conexión. También registra el ID y el nombre del modelo del móvil cuando se completa el emparejamiento, el ID de un móvil cuando se desconecta en la página del relé, y la dirección de origen cuando, por ejemplo, rechaza una conexión que no procede de la red de una casa u oficina. Si el relé se inicia con el archivo de inicio incluido (como start.bat) o con <code>studio-relay app</code>, estos datos se guardan en el relay.log indicado arriba; si se inicia con <code>studio-relay serve</code>, solo se muestran en la pantalla (la consola). El relé no envía nada de esto fuera del PC. Estos registros no incluyen los tokens de dispositivo, los códigos de emparejamiento ni el contenido enviado. El código de emparejamiento solo aparece en pantalla como código QR y texto mientras el emparejamiento está abierto.</p>
+    <p>Para que el móvil pueda volver a encontrar el PC, el relé anuncia dentro de la misma red un identificador (16 caracteres calculados a partir de su certificado), su número de puerto y la dirección del PC (a partir del relé 0.2.0). No incluye el nombre del PC ni nada escrito por el usuario. Si el relé se inicia con <code>studio-relay app --no-mdns</code> o <code>studio-relay serve --no-mdns</code>, no los anuncia.</p>
 
     <h2>Permisos de Android y su uso</h2>
     <p>Los permisos que solicita la app y su uso son los siguientes. Para la cámara, el micrófono y las notificaciones, Android pide permiso en el momento en que se van a usar. Aunque no se conceda un permiso, se puede usar el resto de la app aparte de esa función.</p>
@@ -117,19 +129,21 @@
       <li><strong>Micrófono (RECORD_AUDIO)</strong>: se usa solo al grabar con «Grabar encima». El sonido grabado se queda en el móvil y no se envía a ninguna parte, salvo que el usuario elija compartirlo, por ejemplo con «Crear tablatura en TABrec». La grabación puede captar sonidos del entorno o conversaciones.</li>
       <li><strong>Notificaciones (POST_NOTIFICATIONS)</strong>: se usan para informar del progreso mientras el PC crea una canción y de si se ha terminado o ha fallado. El permiso se pide al crear la primera canción. Aunque no se conceda, la creación de la canción continúa.</li>
       <li><strong>Servicio en primer plano (FOREGROUND_SERVICE y FOREGROUND_SERVICE_DATA_SYNC)</strong>: crear una canción en el PC puede tardar desde unos minutos hasta más de diez minutos. Durante ese tiempo, se usa para seguir comprobando el progreso en el PC aunque se cierre la app. Se detiene cuando termina la creación de la canción.</li>
-      <li><strong>Internet (INTERNET)</strong>: se usa para comunicarse con el relé del PC del usuario que está en la misma red Wi-Fi. La app está configurada para no usar comunicaciones sin cifrar (HTTP en texto plano).</li>
+      <li><strong>Internet (INTERNET)</strong>: se usa para comunicarse con el relé del PC del usuario que está en la misma red Wi-Fi y para enviar las denuncias de «Denunciar esta canción». La app está configurada para no usar comunicaciones sin cifrar (HTTP en texto plano).</li>
     </ul>
     <p>Además, existe un permiso que añade automáticamente un componente de Android (AndroidX) y que solo se usa dentro de la app (<code style="overflow-wrap:anywhere">online.surc.tabband.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>). No se concede a otras apps ni se usa para obtener información.</p>
     <p>La app no solicita permisos para leer archivos como fotos, vídeos o música, ni permisos de ubicación o de contactos. Solo lee los archivos de audio y de partituras que el usuario elige mediante el selector de archivos o la función de compartir de Android.</p>
 
     <h2>Intercambio con otras apps</h2>
     <ul>
-      <li><strong>Recibir</strong>: la app recibe partituras (texto ABC o archivos MIDI) compartidas desde otras apps (como TABrec) y las usa para crear canciones.</li>
+      <li><strong>Recibir</strong>: la app recibe partituras (texto ABC o archivos MIDI) compartidas desde otras apps (como TABrec o TABchorus), junto con el título, la letra y la descripción que las acompañen, y las usa para crear canciones. Si el usuario ya ha escrito una letra o una descripción, la app pregunta antes de sustituirlas.</li>
       <li><strong>Entregar</strong>: solo cuando el usuario elige «Crear tablatura en TABrec», la app entrega el sonido grabado encima (WAV) a la app que el usuario elija, mediante la función de compartir de Android. Lo que ocurra después se rige por las condiciones de la app que lo recibe.</li>
+      <li><strong>Entregar a TABchorus</strong>: solo cuando el usuario toca «Añadir armonías en TABchorus» en la pantalla «Partitura de la canción» (a partir de la versión 0.3.0), la app entrega la partitura (texto ABC) y el título de la canción a la app hermana TABchorus del dispositivo. Lo que ocurra después se rige por la <a href="/apps/tabchorus/privacy/en/" hreflang="en">política de privacidad de TABchorus (en inglés)</a>.</li>
       <li><strong>Compartir, copiar y guardar partituras</strong>: solo cuando el usuario toca «Compartir», «Copiar» o «Guardar como archivo» en la pantalla «Partitura de la canción», la app entrega la partitura de la canción (texto ABC) a la app que el usuario elija mediante la función de compartir de Android, la copia al portapapeles o la guarda como archivo en el lugar que el usuario elija.</li>
       <li><strong>Abrir una canción guardada</strong>: solo cuando el usuario toca «Abrir», que aparece después de guardar una canción con «Guardar en el dispositivo», la app entrega ese archivo (WAV o MP3) a otra app del dispositivo (como un reproductor de música) para abrirlo.</li>
-      <li><strong>Portapapeles</strong>: la app solo lee el texto del portapapeles cuando el usuario toca «Pegar» (para pegar una partitura ABC o la cadena de texto para conectar con el PC). Solo copia al portapapeles el comando que se ejecuta en el PC (<code>studio-relay serve --pair</code>) cuando el usuario toca «Copiar el comando» en la pantalla «PC». Si un enlace no se puede abrir en el navegador, solo copia su URL al portapapeles cuando el usuario toca «Copiar URL».</li>
-      <li><strong>Visibilidad</strong>: para comprobar si en el dispositivo hay una app que pueda recibir el sonido grabado (como TABrec), la app consulta qué apps pueden recibir archivos WAV compartidos. El resultado no se envía fuera del dispositivo.</li>
+      <li><strong>Portapapeles</strong>: la app solo lee el texto del portapapeles cuando el usuario toca «Pegar» (para pegar una partitura ABC o la cadena de texto para conectar con el PC). Si un enlace no se puede abrir en el navegador, solo copia su URL al portapapeles cuando el usuario toca «Copiar URL».</li>
+      <li><strong>Enviar la guía de preparación del PC</strong>: solo cuando el usuario toca «Enviar la guía a mi PC», la app entrega la URL de la página de preparación a la app que el usuario elija, mediante la función de compartir de Android.</li>
+      <li><strong>Visibilidad</strong>: para comprobar si en el dispositivo hay una app que pueda recibir el sonido grabado (como TABrec) y si está TABchorus, que recibe las partituras, la app consulta qué apps pueden recibir archivos WAV compartidos y si TABchorus está instalada. El resultado no se envía fuera del dispositivo.</li>
       <li><strong>Enlaces externos</strong>: los enlaces al sitio de ACE Music, a las licencias, a esta política, etc. solo se abren en el navegador del dispositivo.</li>
     </ul>
 
@@ -140,27 +154,29 @@
     Es el modelo que usa ACE Music en el PC para transcribir el audio a partitura en «Crear una partitura desde audio». Lo instala el propio usuario en su PC y no está incluido ni en la app ni en el relé. Se publica con una licencia no comercial (CC BY-NC 4.0).</p>
     <p><strong>Google Play</strong><br>
     La app se distribuye a través de Google Play. Para las actualizaciones dentro de la app (avisos de nuevas versiones y actualización), usa el sistema de Google Play (Play Core). Google Play se encarga de comprobar y descargar las actualizaciones, y la app no recibe ninguna información. El tratamiento de la información en Google Play se rige por la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>. Además, al distribuir la app, Google Play puede añadirle un permiso para verificar la licencia (<code style="overflow-wrap:anywhere">com.android.vending.CHECK_LICENSE</code>). Esta verificación la realiza Google Play, y el proveedor no recibe ninguna información.</p>
+    <p><strong>Cloudflare</strong><br>
+    Para recibir y guardar las denuncias enviadas con «Denunciar esta canción», el proveedor usa servicios de Cloudflare, Inc. (Workers y D1). Para saber cómo trata Cloudflare la información, consulte la <a href="https://www.cloudflare.com/es-es/privacypolicy/" target="_blank" rel="noopener noreferrer">política de privacidad de Cloudflare</a>.</p>
 
     <h2>Medidas de seguridad</h2>
     <ul>
-      <li><strong>Cifrado</strong>: la comunicación entre el móvil y el relé del PC se cifra con TLS 1.3.</li>
-      <li><strong>Fijación del certificado</strong>: la app solo se comunica con el relé cuya huella digital del certificado (pin) coincide con la leída en el QR la primera vez, y no se comunica con ningún otro destino.</li>
+      <li><strong>Cifrado</strong>: la comunicación entre el móvil y el relé del PC se cifra con TLS 1.3. Las denuncias también se envían cifradas con TLS.</li>
+      <li><strong>Fijación del certificado</strong>: para crear canciones, la app solo se comunica con el relé cuya huella digital del certificado (pin) coincide con la leída en el QR la primera vez, y no se comunica con ningún otro destino.</li>
       <li><strong>Emparejamiento</strong>: el código de un solo uso incluido en el QR caduca a los 10 minutos y solo puede usarse una vez. A cambio de este código, cada móvil recibe su propio token de dispositivo. El relé no guarda el token en sí, sino solo su valor SHA-256.</li>
       <li><strong>Alcance de lo que se transmite</strong>: el relé solo transmite a ACE Music las operaciones para crear y escuchar canciones, y no deja pasar operaciones como cambiar los ajustes de ACE Music o detenerlo. No acepta conexiones que no procedan de la red de una casa u oficina (como direcciones privadas).</li>
     </ul>
     <p>Estas medidas aumentan la seguridad de las comunicaciones y los datos, pero no garantizan una seguridad total en todas las circunstancias. Le rogamos que también gestione adecuadamente su PC y su móvil.</p>
 
-    <h2>Cómo borrar los datos</h2>
+    <h2 id="delete">Cómo borrar los datos</h2>
     <ul>
       <li><strong>Móvil</strong>: al desinstalar la app, la información del almacenamiento exclusivo de la app (información del PC conectado, token de dispositivo, ajustes, sonido grabado encima y copias temporales) se borra del dispositivo. Los archivos (WAV y MP3) guardados en Music/TABband se conservan; si es necesario, bórrelos con una app de gestión de archivos u otra similar.</li>
-      <li><strong>Desvincular el móvil del PC</strong>: al ejecutar <code>studio-relay devices</code> en el PC, se muestra la lista de móviles conectados. Al ejecutar <code>studio-relay revoke &lt;ID&gt;</code>, ese móvil se desvincula y ya no se aceptan conexiones desde él. <code>studio-relay reset</code> vuelve a crear el certificado y desvincula todos los móviles.</li>
+      <li><strong>Desvincular el móvil del PC</strong>: en la página del relé en el PC, al hacer clic en «Desconectar» dentro de «Móviles conectados», ese móvil se desvincula y ya no se aceptan conexiones desde él (a partir del relé 0.2.0). También se puede hacer con comandos: <code>studio-relay devices</code> muestra la lista de móviles conectados y <code>studio-relay revoke &lt;ID&gt;</code> desvincula ese móvil. <code>studio-relay reset</code> vuelve a crear el certificado y desvincula todos los móviles.</li>
       <li><strong>Borrar toda la configuración del relé</strong>: detenga el relé y, después, borre la carpeta de configuración indicada arriba en «Información guardada en el PC» (en Windows, <code>%AppData%\studio-relay</code>).</li>
       <li><strong>Canciones y audio</strong>: borre las canciones creadas y el audio enviado de la biblioteca de ACE Music del PC. Para saber cómo hacerlo, siga las instrucciones de ACE Music.</li>
     </ul>
-    <p>Como el proveedor no tiene datos del usuario, no hay datos que el proveedor deba borrar ni divulgar por su parte.</p>
+    <p>Para que una denuncia se borre antes de los 90 días, escriba a <a href="mailto:info@surc.online">info@surc.online</a> indicando la fecha y la hora en que la envió y lo que decía. Las denuncias no contienen ningún identificador del usuario ni del dispositivo, por lo que se buscan por la fecha y el contenido. Aparte de las denuncias, el proveedor no tiene datos que borrar ni divulgar.</p>
 
     <h2>Uso por menores</h2>
-    <p>La app está dirigida a personas de 13 años o más. No es una app dirigida principalmente a niños. El proveedor no recopila información del usuario, incluida la edad.</p>
+    <p>La app está dirigida a personas de 13 años o más. No es una app dirigida principalmente a niños. Aparte de las denuncias, el proveedor no recopila información del usuario, incluida la edad.</p>
 
     <h2>Cambios en esta política</h2>
     <p>Si el proveedor modifica esta política, lo anunciará en esta página y actualizará la fecha de última actualización. Si hay cambios importantes, también lo comunicará por otros medios, como los avisos de actualización de la app.</p>

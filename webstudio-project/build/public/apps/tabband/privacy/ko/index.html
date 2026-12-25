@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TABband 개인정보 처리방침 | Sur Communication Inc.</title>
-<meta name="description" content="Android 앱 TABband의 개인정보 처리방침입니다. 곡은 이용자 PC의 ACE Music에서 만들어지며, 휴대폰은 같은 Wi-Fi에 있는 PC하고만 암호화하여 통신합니다. 제공자의 서버로 이용자의 데이터를 보내지 않습니다.">
+<meta name="description" content="Android 앱 TABband의 개인정보 처리방침입니다. 곡은 이용자 PC의 ACE Music에서 만들어지며, 휴대폰은 같은 Wi-Fi에 있는 PC와 암호화하여 통신합니다. 제공자가 받는 것은 이용자가 ‘이 곡 신고하기’로 보낸 신고뿐입니다.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://surc.online/apps/tabband/privacy/ko/">
 <link rel="alternate" hreflang="ja" href="https://surc.online/apps/tabband/privacy/">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:type" content="article">
 <meta property="og:title" content="TABband 개인정보 처리방침">
-<meta property="og:description" content="TABband는 같은 Wi-Fi에 있는 이용자의 PC하고만 통신합니다. 곡·가사·악보·녹음을 제공자의 서버로 보내지 않습니다.">
+<meta property="og:description" content="TABband가 곡을 만들기 위해 통신하는 상대는 같은 Wi-Fi에 있는 이용자의 PC뿐입니다. 곡의 소리·악보·녹음을 제공자의 서버로 보내지 않습니다.">
 <meta property="og:url" content="https://surc.online/apps/tabband/privacy/ko/">
 <meta property="og:image" content="https://surc.online/images/apps/tabband-icon.png">
 <link rel="icon" href="/images/apps/tabband-icon.png" type="image/png">
@@ -45,7 +45,7 @@
   <div class="wrap narrow">
     <span class="eyebrow">Privacy Policy</span>
     <h1 style="font-size:clamp(1.4rem,3.6vw,1.9rem);font-weight:800;line-height:1.5">TABband 개인정보 처리방침</h1>
-    <p class="updated">제정일: 2026년 12월 20일 / 최종 수정일: 2026년 12월 20일<br>이 한국어판은 번역본입니다. <a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">일본어판</a>과 내용이 다른 경우에는 일본어판이 우선합니다.</p>
+    <p class="updated">제정일: 2026년 12월 20일 / 최종 수정일: 2026년 12월 25일<br>이 한국어판은 번역본입니다. <a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">일본어판</a>과 내용이 다른 경우에는 일본어판이 우선합니다.</p>
     <nav class="lang-switch" aria-label="언어 선택" style="margin:-1.4rem 0 2rem">
       <ul>
         <li><a href="/apps/tabband/privacy/" hreflang="ja" lang="ja">日本語</a></li>
@@ -66,27 +66,36 @@
     </p>
 
     <h2>기본 방침</h2>
-    <p>TABband(이하 ‘본 앱’)는 이용자의 PC에서 동작하는 AI 작곡 소프트웨어 ‘ACE Music’을 같은 Wi-Fi의 휴대폰에서 조작하는 Android 앱입니다. 곡을 만드는 것은 이용자의 PC이며, 본 앱은 이용자가 QR로 등록한 PC의 릴레이 프로그램 ‘studio-relay’(이하 ‘릴레이’)하고만 통신합니다.</p>
-    <p>제공자는 서버나 클라우드를 사용하지 않으며, 본 앱과 릴레이가 이용자의 데이터를 제공자에게 보내는 일은 없습니다. 계정 등록도 필요하지 않습니다.</p>
+    <p>TABband(이하 ‘본 앱’)는 이용자의 PC에서 동작하는 AI 작곡 소프트웨어 ‘ACE Music’을 같은 Wi-Fi의 휴대폰에서 조작하는 Android 앱입니다. 곡을 만드는 것은 이용자의 PC이며, 곡을 만들기 위해 본 앱이 통신하는 상대는 이용자가 QR로 등록한 PC의 릴레이 프로그램 ‘studio-relay’(이하 ‘릴레이’)뿐입니다.</p>
+    <p>곡을 만드는 데 제공자의 서버나 클라우드를 사용하지 않습니다. 본 앱이 이용자가 쓴 내용을 제공자에게 보내는 것은 이용자가 ‘이 곡 신고하기’로 신고를 보냈을 때뿐입니다. 릴레이가 이용자의 데이터를 제공자에게 보내는 일은 없습니다. 계정 등록도 필요하지 않습니다.</p>
 
     <h2>제공자가 수집하는 정보</h2>
-    <p>제공자는 본 앱과 릴레이를 통해 이용자의 정보를 수집하지 않습니다. 곡 설명·가사·악보·완성된 곡·녹음·기기 정보를 제공자가 받는 일은 없습니다.</p>
+    <p>본 앱과 릴레이를 통해 제공자가 받는 것은 이용자가 ‘이 곡 신고하기’(버전 0.3.0부터)로 보낸 신고뿐입니다. 신고에 들어가는 정보는 다음과 같습니다.</p>
+    <ul>
+      <li>선택한 이유, 쓴 내용(500자까지), 곡을 만든 곳(PC), 본 앱의 버전과 화면 언어, 신고마다 무작위로 만드는 번호</li>
+      <li>‘곡 설명과 가사도 함께 보내기’(또는 ‘곡 설명도 함께 보내기’)를 선택했을 때만, 그 곡의 설명과 가사</li>
+    </ul>
+    <p>곡의 소리·악보·녹음·기기 식별자는 보내지 않습니다. 이름이나 연락처도 이용자가 직접 쓰지 않는 한 들어가지 않습니다. 신고는 내용을 확인하고 필요한 조치를 하기 위해서만 사용하며, 받은 날부터 90일 이내에 삭제합니다. 삭제한 뒤에도 데이터베이스의 복원 기능에 최장 30일 동안 남을 수 있습니다.</p>
+    <p>보낸 쪽의 IP 주소는 짧은 시간에 연속으로 보내는 것을 막기 위해 신고를 받을 때만 사용하며, 제공자는 저장하지 않습니다(통신을 중개하는 Cloudflare, Inc.는 서비스 제공과 안전을 위해 IP 주소를 처리합니다). 신고는 일본 밖에 있는 서버에 저장될 수 있습니다.</p>
+    <p>이 밖에 제공자가 본 앱과 릴레이를 통해 이용자의 정보를 수집하는 일은 없습니다.</p>
     <p>본 앱에는 이용 현황 분석·광고·비정상 종료(크래시) 보고용 구성 요소(Firebase 등)가 포함되어 있지 않습니다. 위치 정보·연락처·사진·광고 ID는 취득하지 않습니다.</p>
 
     <h2>통신 상대와 보내는 정보</h2>
-    <p>본 앱이 통신하는 상대는 이용자가 QR(또는 같은 내용의 문자열)로 등록한 PC의 릴레이뿐입니다. 릴레이는 받은 요청을 같은 PC의 ACE Music에 전달합니다. 인터넷상의 제공자 서버는 거치지 않습니다. 본 앱이 PC로 보내는 정보는 다음과 같습니다.</p>
+    <p>곡을 만들기 위해 본 앱이 통신하는 상대는 이용자가 QR(또는 같은 내용의 문자열)로 등록한 PC의 릴레이뿐입니다. 릴레이는 받은 요청을 같은 PC의 ACE Music에 전달합니다. 이 통신은 인터넷상의 제공자 서버를 거치지 않습니다. 본 앱이 PC로 보내는 정보는 다음과 같습니다.</p>
     <ul>
       <li>곡 만들기 지시: 곡 설명, 가사, 악보(ABC 형식. MIDI에서 변환한 것 포함), 길이·템포·조·목소리 등의 설정</li>
       <li>‘음원으로 악보 만들기’에서 이용자가 선택한 음원 파일과 그 파일 이름</li>
       <li>처음 PC와 연결할 때: 휴대폰의 기종명(예: Pixel 6a. PC의 릴레이에서 연결한 휴대폰을 구별하기 위해)</li>
       <li>곡 목록·미리 듣기·가져오기를 위한 요청</li>
     </ul>
+    <p>등록한 PC에 연결되지 않을 때(PC의 주소가 바뀌었을 때 등)는 같은 Wi-Fi 안에서 그 PC의 릴레이를 자동으로 찾습니다(버전 0.2.0부터). 찾은 상대가 등록한 PC의 릴레이임을 인증서로 확인했을 때만 다시 연결합니다.</p>
+    <p>‘이 곡 신고하기’에서 ‘보내기’를 눌렀을 때만, 신고를 TLS로 암호화하여 제공자가 Cloudflare, Inc.의 서비스에서 운영하는 서버로 보냅니다.</p>
     <p>이 밖에 앱 내 업데이트를 위해 Google Play와 통신할 수 있습니다(아래의 ‘제3자의 소프트웨어와 서비스’를 참조해 주세요).</p>
 
     <h2>휴대폰에 저장하는 정보</h2>
     <p>다음 정보를 본 앱 전용 저장 공간에 저장합니다. 기기 밖으로 전송하지 않습니다. 본 앱은 Android의 자동 백업과 기기 간 데이터 이전의 대상에서 제외되도록 설정되어 있습니다.</p>
     <ul>
-      <li><strong>연결한 PC의 정보</strong>: PC의 이름, 주소, 포트 번호, 인증서 지문(핀), PC가 할당한 이 휴대폰의 ID와 연결에 사용하는 기기 토큰. 기기 토큰은 Android Keystore의 키(기기에서 꺼낼 수 없는 키)로 암호화한 뒤 저장합니다.</li>
+      <li><strong>연결한 PC의 정보</strong>: PC의 이름, 주소, 포트 번호, 인증서 지문(핀), 릴레이 ID, PC가 할당한 이 휴대폰의 ID와 연결에 사용하는 기기 토큰. 기기 토큰은 Android Keystore의 키(기기에서 꺼낼 수 없는 키)로 암호화한 뒤 저장합니다.</li>
       <li><strong>설정과 작은 기록</strong>: 화면의 밝은/어두운 모드(테마) 설정, 마지막으로 연 화면, 알림 권한을 요청했는지 여부, 곡 만들기 설정의 마지막 선택, 이용약관과 ‘음원으로 악보 만들기’의 주의 사항에 동의했는지 여부, 마지막으로 만든 곡의 ID·설명의 앞부분·만들기 시작한 시각(앱을 다시 열었을 때 진행 상황을 계속 지켜보기 위해), 휴대폰으로 가져온 곡의 ID, 남은 시간 예측에 쓰는 과거 소요 시간, 업데이트를 권한 기록.</li>
       <li><strong>겹쳐 녹음</strong>: 반주로 PC에서 가져온 곡의 사본, 마이크로 녹음한 소리, 다듬은 소리, 녹음 설정. 한 번에 한 곡 분량만 두며, 다른 곡으로 바꾸면 지웁니다.</li>
       <li><strong>임시 사본</strong>: ‘음원으로 악보 만들기’에서 선택한 음원은 PC로 보내기 위해 본 앱의 임시 저장 공간에 복사합니다. 이 사본은 다음에 음원을 선택할 때나 다음에 앱을 열 때 지웁니다. ‘TABrec에서 악보 만들기’로 넘기는 녹음의 사본은 임시 저장 공간에 두며, 1시간보다 오래된 것은 다음에 넘길 때 지웁니다.</li>
@@ -106,9 +115,12 @@
       <li>페어링 QR 이미지(pair-qr.png): 페어링을 받는 동안에만 두며, 끝나면 지웁니다</li>
       <li>릴레이 ID(relay_id): 이 릴레이를 구별하기 위해 처음 실행할 때 무작위로 만드는 32자리 16진수 문자열. 개인 정보는 포함하지 않습니다</li>
       <li>쓰기 잠금 표시(devices.lock): 두 처리가 동시에 devices.json에 쓰지 않도록 하기 위한, 내용이 없는 파일</li>
+      <li>동작 기록(relay.log·relay.log.1): 함께 들어 있는 실행용 파일(start.bat 등)로 릴레이를 실행했을 때의 기록(릴레이 0.2.0부터). 내용은 아래와 같습니다. 합쳐서 약 2 MB까지이며, 오래된 것부터 지워집니다</li>
+      <li>릴레이 안내 페이지의 정보(app.json·app.lock): PC의 브라우저에 나오는 릴레이 안내 페이지의 포트 번호와 그 페이지를 열기 위한 키(릴레이 0.2.0부터. 릴레이를 중지하면 지웁니다). app.lock은 릴레이가 동시에 두 개 실행되지 않도록 하기 위한, 내용이 없는 파일</li>
     </ul>
     <p>설정 폴더의 위치는 Windows에서는 <code>%AppData%\studio-relay</code>, macOS에서는 <code>~/Library/Application Support/studio-relay</code>, Linux에서는 <code>~/.config/studio-relay</code>(<code>XDG_CONFIG_HOME</code>을 설정한 경우에는 그 아래)입니다. 실행할 때 <code>--config</code>로 다른 위치를 지정한 경우에는 그 위치가 됩니다.</p>
-    <p>릴레이는 요청마다 시각·조작의 종류와 경로·결과·걸린 시간·접속한 쪽의 주소를 릴레이 화면(콘솔)에 표시합니다. 또한 휴대폰과의 페어링이 끝났을 때는 그 휴대폰의 ID와 기종명을, 가정이나 사무실 네트워크 밖에서 오는 연결을 거부했을 때 등에는 접속한 쪽의 주소를 같은 화면에 표시합니다. 릴레이는 이것들을 파일로 저장하지 않습니다. 이러한 표시에는 기기 토큰·페어링 코드·보낸 내용이 포함되지 않습니다(페어링 코드는 페어링을 받는 동안에만 QR 코드와 문자열로 화면에 나타납니다).</p>
+    <p>릴레이는 요청마다 시각·조작의 종류와 경로·결과·걸린 시간·접속한 쪽의 주소를 기록합니다. 또한 휴대폰과의 페어링이 끝났을 때는 그 휴대폰의 ID와 기종명을, 릴레이 안내 페이지에서 휴대폰의 연결을 해제했을 때는 그 ID를, 가정이나 사무실 네트워크 밖에서 오는 연결을 거부했을 때 등에는 접속한 쪽의 주소를 기록합니다. 함께 들어 있는 실행용 파일(start.bat 등)이나 <code>studio-relay app</code>으로 실행했을 때는 위의 relay.log에 기록하고, <code>studio-relay serve</code>로 실행했을 때는 화면(콘솔)에만 표시합니다. 릴레이가 이것들을 PC 밖으로 보내는 일은 없습니다. 기록에는 기기 토큰·페어링 코드·보낸 내용이 포함되지 않습니다. 페어링 코드는 페어링을 받는 동안에만 QR 코드와 문자열로 화면에 나타납니다.</p>
+    <p>릴레이는 휴대폰이 PC를 다시 찾을 수 있도록, 같은 네트워크 안에 릴레이의 표시(인증서로 계산한 16자)·포트 번호·PC의 주소를 알립니다(릴레이 0.2.0부터). PC의 이름이나 이용자가 쓴 내용은 포함하지 않습니다. <code>studio-relay app --no-mdns</code> 또는 <code>studio-relay serve --no-mdns</code>로 실행하면 알리지 않습니다.</p>
 
     <h2>Android 권한과 용도</h2>
     <p>본 앱이 요청하는 권한과 그 용도는 다음과 같습니다. 카메라·마이크·알림은 사용하는 시점에 Android가 허용 여부를 묻습니다. 허용하지 않아도 해당 기능 외에는 사용할 수 있습니다.</p>
@@ -117,19 +129,21 @@
       <li><strong>마이크(RECORD_AUDIO)</strong>: ‘겹쳐 녹음’으로 녹음할 때만 사용합니다. 녹음한 소리는 휴대폰 안에 두며, 이용자가 ‘TABrec에서 악보 만들기’ 등으로 공유를 선택하지 않는 한 어디에도 보내지 않습니다. 녹음에는 주변 소리나 말소리가 들어갈 수 있습니다.</li>
       <li><strong>알림(POST_NOTIFICATIONS)</strong>: PC에서 곡을 만드는 동안의 진행 상황과 완성·실패를 알리기 위해 사용합니다. 처음 곡을 만들 때 묻습니다. 허용하지 않아도 곡 만들기는 진행됩니다.</li>
       <li><strong>포그라운드 서비스(FOREGROUND_SERVICE·FOREGROUND_SERVICE_DATA_SYNC)</strong>: PC에서 곡을 만드는 데는 몇 분에서 십몇 분이 걸릴 수 있습니다. 그동안 앱을 닫아도 PC에 진행 상황을 계속 확인하기 위해 사용합니다. 곡 만들기가 끝나면 멈춥니다.</li>
-      <li><strong>인터넷(INTERNET)</strong>: 같은 Wi-Fi에 있는 이용자 PC의 릴레이와 통신하기 위해 사용합니다. 암호화하지 않은 통신(평문 HTTP)은 사용하지 않도록 설정되어 있습니다.</li>
+      <li><strong>인터넷(INTERNET)</strong>: 같은 Wi-Fi에 있는 이용자 PC의 릴레이와 통신하고, ‘이 곡 신고하기’의 신고를 보내기 위해 사용합니다. 암호화하지 않은 통신(평문 HTTP)은 사용하지 않도록 설정되어 있습니다.</li>
     </ul>
     <p>이 밖에 Android 구성 요소(AndroidX)가 자동으로 추가하는, 본 앱 안에서만 사용하는 권한(<code style="overflow-wrap:anywhere">online.surc.tabband.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>)이 있습니다. 다른 앱에는 부여되지 않으며, 정보 취득에는 사용하지 않습니다.</p>
     <p>사진·동영상·음악 등의 파일을 읽는 권한, 위치 정보, 연락처 권한은 요청하지 않습니다. 음원이나 악보 파일은 이용자가 Android의 파일 선택이나 공유로 선택한 것만 읽습니다.</p>
 
     <h2>다른 앱과 주고받기</h2>
     <ul>
-      <li><strong>받기</strong>: 다른 앱(TABrec 등)에서 공유된 악보(ABC 텍스트·MIDI 파일)를 받아 곡 만들기에 사용합니다.</li>
+      <li><strong>받기</strong>: 다른 앱(TABrec·TABchorus 등)에서 공유된 악보(ABC 텍스트·MIDI 파일)와, 함께 전달된 제목·가사·곡 설명을 받아 곡 만들기에 사용합니다. 이용자가 직접 쓴 가사나 곡 설명이 있을 때는 바꿀지 먼저 묻습니다.</li>
       <li><strong>넘기기</strong>: ‘TABrec에서 악보 만들기’를 선택했을 때만, 겹쳐 녹음한 소리(WAV)를 Android의 공유 기능으로 이용자가 선택한 앱에 넘깁니다. 넘긴 뒤의 취급은 받은 앱의 약관에 따릅니다.</li>
+      <li><strong>TABchorus에 넘기기</strong>: ‘곡의 악보’ 화면에서 ‘TABchorus에서 화음 넣기’를 눌렀을 때만(버전 0.3.0부터), 그 곡의 악보(ABC 텍스트)와 제목을 기기 안의 자매 앱 TABchorus에 넘깁니다. 넘긴 뒤의 취급은 <a href="/apps/tabchorus/privacy/en/" hreflang="en">TABchorus의 개인정보 처리방침(영어)</a>에 따릅니다.</li>
       <li><strong>악보 공유·복사·저장</strong>: ‘곡의 악보’ 화면에서 ‘공유’ ‘복사’ ‘파일로 저장’을 눌렀을 때만, 그 곡의 악보(ABC 텍스트)를 Android의 공유 기능으로 이용자가 선택한 앱에 넘기거나, 클립보드에 복사하거나, 이용자가 선택한 위치에 파일로 저장합니다.</li>
       <li><strong>저장한 곡 열기</strong>: 곡을 ‘기기에 저장’으로 저장한 뒤에 나오는 ‘열기’를 눌렀을 때만, 그 파일(WAV 또는 MP3)을 기기의 다른 앱(음악 플레이어 등)에 넘겨 엽니다.</li>
-      <li><strong>클립보드</strong>: 클립보드의 문자를 읽는 것은 ‘붙여넣기’를 눌렀을 때(ABC 악보나 PC와 연결하기 위한 문자열을 붙여 넣을 때)뿐입니다. ‘PC’ 화면에서 ‘명령어 복사’를 눌렀을 때만, PC에서 실행할 명령어(<code>studio-relay serve --pair</code>)를 클립보드에 복사합니다. 브라우저에서 링크를 열 수 없을 때 나오는 ‘URL 복사’를 눌렀을 때만, 그 링크의 URL을 클립보드에 복사합니다.</li>
-      <li><strong>보이는 범위</strong>: 녹음한 소리를 받을 수 있는 앱(TABrec 등)이 기기에 있는지 확인하기 위해, WAV 공유를 받을 수 있는 앱을 조회합니다. 결과는 기기 밖으로 보내지 않습니다.</li>
+      <li><strong>클립보드</strong>: 클립보드의 문자를 읽는 것은 ‘붙여넣기’를 눌렀을 때(ABC 악보나 PC와 연결하기 위한 문자열을 붙여 넣을 때)뿐입니다. 브라우저에서 링크를 열 수 없을 때 나오는 ‘URL 복사’를 눌렀을 때만, 그 링크의 URL을 클립보드에 복사합니다.</li>
+      <li><strong>PC 준비 안내 보내기</strong>: ‘내 PC로 안내 보내기’를 눌렀을 때만, 준비 페이지의 URL을 Android의 공유 기능으로 이용자가 선택한 앱에 넘깁니다.</li>
+      <li><strong>보이는 범위</strong>: 녹음한 소리를 받을 수 있는 앱(TABrec 등)과 악보를 넘길 TABchorus가 기기에 있는지 확인하기 위해, WAV 공유를 받을 수 있는 앱과 TABchorus를 조회합니다. 결과는 기기 밖으로 보내지 않습니다.</li>
       <li><strong>외부 링크</strong>: ACE Music 사이트, 라이선스, 이 방침 등의 링크는 기기의 브라우저에서 열기만 합니다.</li>
     </ul>
 
@@ -140,27 +154,29 @@
     ‘음원으로 악보 만들기’에서 PC의 ACE Music이 음원을 악보로 옮겨 적을 때 사용하는 모델입니다. 이용자가 자신의 PC에 설치하는 것으로, 본 앱에도 릴레이에도 포함되어 있지 않습니다. 비상업적 라이선스(CC BY-NC 4.0)로 공개되어 있습니다.</p>
     <p><strong>Google Play</strong><br>
     본 앱은 Google Play에서 배포합니다. 앱 내 업데이트(새 버전 안내와 업데이트)에는 Google Play의 기능(Play Core)을 사용합니다. 업데이트 확인과 다운로드는 Google Play가 하며, 본 앱이 정보를 받는 일은 없습니다. Google Play에서의 정보 취급은 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>에 따릅니다. 또한 Google Play가 배포할 때 라이선스 확인을 위한 권한(<code style="overflow-wrap:anywhere">com.android.vending.CHECK_LICENSE</code>)을 앱에 추가할 수 있습니다. 이 확인은 Google Play가 하며, 제공자가 정보를 받는 일은 없습니다.</p>
+    <p><strong>Cloudflare</strong><br>
+    ‘이 곡 신고하기’로 보낸 신고를 받아 저장하기 위해 Cloudflare, Inc.의 서비스(Workers·D1)를 사용합니다. Cloudflare의 정보 취급에 대해서는 <a href="https://www.cloudflare.com/ko-kr/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare의 개인정보 처리방침</a>을 참조해 주세요.</p>
 
     <h2>안전을 위한 조치</h2>
     <ul>
-      <li><strong>암호화</strong>: 휴대폰과 PC의 릴레이 사이는 TLS 1.3으로 암호화하여 통신합니다.</li>
-      <li><strong>인증서 고정(피닝)</strong>: 처음에 QR로 읽은 인증서 지문(핀)과 일치하는 릴레이하고만 통신하며, 다른 상대와는 통신하지 않습니다.</li>
+      <li><strong>암호화</strong>: 휴대폰과 PC의 릴레이 사이는 TLS 1.3으로 암호화하여 통신합니다. 신고를 보낼 때도 TLS로 암호화합니다.</li>
+      <li><strong>인증서 고정(피닝)</strong>: 곡을 만들 때는 처음에 QR로 읽은 인증서 지문(핀)과 일치하는 릴레이하고만 통신하며, 다른 상대와는 통신하지 않습니다.</li>
       <li><strong>페어링</strong>: QR에 들어 있는 일회용 코드는 10분이 지나면 무효가 되며, 한 번만 사용할 수 있습니다. 이 코드와 맞바꿔 휴대폰별 기기 토큰을 받습니다. 릴레이는 토큰 자체가 아니라 그 SHA-256 값만 저장합니다.</li>
       <li><strong>전달하는 범위</strong>: 릴레이는 곡을 만들고 듣기 위한 조작만 ACE Music에 전달하며, ACE Music의 설정 변경이나 중지 같은 조작은 통과시키지 않습니다. 가정이나 사무실 안의 네트워크(사설 주소 등) 이외에서 오는 연결은 받지 않습니다.</li>
     </ul>
     <p>이러한 조치는 통신과 데이터의 안전성을 높이기 위한 것이지만, 어떤 상황에서도 완전한 안전을 약속하는 것은 아닙니다. PC와 휴대폰은 이용자 스스로도 적절히 관리해 주세요.</p>
 
-    <h2>데이터 삭제 방법</h2>
+    <h2 id="delete">데이터 삭제 방법</h2>
     <ul>
       <li><strong>휴대폰</strong>: 본 앱을 삭제하면 본 앱 전용 저장 공간의 정보(연결한 PC의 정보, 기기 토큰, 설정, 겹쳐 녹음한 소리, 임시 사본)는 기기에서 지워집니다. Music/TABband에 저장한 파일(WAV·MP3)은 남으므로, 필요에 따라 파일 관리 앱 등으로 지워 주세요.</li>
-      <li><strong>휴대폰을 PC에서 해제하기</strong>: PC에서 <code>studio-relay devices</code>를 실행하면 연결한 휴대폰 목록이 표시됩니다. <code>studio-relay revoke &lt;ID&gt;</code>를 실행하면 그 휴대폰을 해제하고, 그 휴대폰에서 오는 연결을 더 이상 받지 않습니다. <code>studio-relay reset</code>은 인증서를 다시 만들고 모든 휴대폰을 해제합니다.</li>
+      <li><strong>휴대폰을 PC에서 해제하기</strong>: PC의 릴레이 안내 페이지에 있는 ‘연결된 스마트폰’에서 ‘연결 해제’를 누르면 그 휴대폰을 해제하고, 그 휴대폰에서 오는 연결을 더 이상 받지 않습니다(릴레이 0.2.0부터). 명령어로도 할 수 있습니다. <code>studio-relay devices</code>는 연결한 휴대폰 목록을 표시하고, <code>studio-relay revoke &lt;ID&gt;</code>는 그 휴대폰을 해제합니다. <code>studio-relay reset</code>은 인증서를 다시 만들고 모든 휴대폰을 해제합니다.</li>
       <li><strong>릴레이 설정을 모두 지우기</strong>: 릴레이를 멈춘 뒤, 위의 ‘PC에 저장되는 정보’에 적은 설정 폴더(Windows에서는 <code>%AppData%\studio-relay</code>)를 지워 주세요.</li>
       <li><strong>곡과 음원</strong>: 만든 곡과 보낸 음원은 PC의 ACE Music 라이브러리에서 지워 주세요. 지우는 방법은 ACE Music의 설명을 따릅니다.</li>
     </ul>
-    <p>제공자는 이용자의 데이터를 가지고 있지 않으므로, 제공자 측에서 삭제하거나 공개할 데이터는 없습니다.</p>
+    <p>신고를 90일보다 빨리 삭제하기를 원하시면, 보낸 날짜와 시간, 내용을 적어 <a href="mailto:info@surc.online">info@surc.online</a>으로 연락해 주세요. 신고에는 이용자나 기기를 구별하는 번호가 들어 있지 않으므로, 날짜와 시간, 내용으로 찾습니다. 신고 외에 제공자 측에서 삭제하거나 공개할 데이터는 없습니다.</p>
 
     <h2>아동의 이용</h2>
-    <p>본 앱은 13세 이상을 대상으로 합니다. 아동을 주된 대상으로 하는 앱이 아닙니다. 제공자는 연령을 포함하여 이용자의 정보를 수집하지 않습니다.</p>
+    <p>본 앱은 13세 이상을 대상으로 합니다. 아동을 주된 대상으로 하는 앱이 아닙니다. 제공자는 신고 외에는 연령을 포함하여 이용자의 정보를 수집하지 않습니다.</p>
 
     <h2>개정에 대하여</h2>
     <p>본 방침을 개정하는 경우에는 이 페이지에서 알리고 최종 수정일을 변경합니다. 중요한 변경이 있는 경우에는 앱 업데이트 안내 등으로도 알려 드립니다.</p>

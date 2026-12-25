@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TABband 隐私政策 | Sur Communication Inc.</title>
-<meta name="description" content="Android 应用 TABband 的隐私政策。歌曲在用户电脑上的 ACE Music 中生成，手机只与同一 Wi-Fi 下的电脑进行加密通信。不会将用户的数据发送到提供方的服务器。">
+<meta name="description" content="Android 应用 TABband 的隐私政策。歌曲在用户电脑上的 ACE Music 中生成，手机与同一 Wi-Fi 下的电脑进行加密通信。提供方收到的，只有用户通过“举报这首歌曲”发送的举报。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://surc.online/apps/tabband/privacy/zh-hans/">
 <link rel="alternate" hreflang="ja" href="https://surc.online/apps/tabband/privacy/">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="TABband 隐私政策">
-<meta property="og:description" content="TABband 只与同一 Wi-Fi 下用户的电脑通信。不会将歌曲、歌词、乐谱或录音发送到提供方的服务器。">
+<meta property="og:description" content="为了创作歌曲，TABband 只与同一 Wi-Fi 下用户的电脑通信。不会将歌曲的音频、乐谱或录音发送到提供方的服务器。">
 <meta property="og:url" content="https://surc.online/apps/tabband/privacy/zh-hans/">
 <meta property="og:image" content="https://surc.online/images/apps/tabband-icon.png">
 <link rel="icon" href="/images/apps/tabband-icon.png" type="image/png">
@@ -45,7 +45,7 @@
   <div class="wrap narrow">
     <span class="eyebrow">Privacy Policy</span>
     <h1 style="font-size:clamp(1.4rem,3.6vw,1.9rem);font-weight:800;line-height:1.5">TABband 隐私政策</h1>
-    <p class="updated">制定日期：2026年12月20日 ／ 最后更新日期：2026年12月20日<br>本中文版为翻译版本，如与<a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">日文版</a>有出入，以日文版为准。</p>
+    <p class="updated">制定日期：2026年12月20日 ／ 最后更新日期：2026年12月25日<br>本中文版为翻译版本，如与<a href="/apps/tabband/privacy/" lang="ja" hreflang="ja">日文版</a>有出入，以日文版为准。</p>
     <nav class="lang-switch" aria-label="选择语言" style="margin:-1.4rem 0 2rem">
       <ul>
         <li><a href="/apps/tabband/privacy/" hreflang="ja" lang="ja">日本語</a></li>
@@ -66,27 +66,36 @@
     </p>
 
     <h2>基本方针</h2>
-    <p>TABband（以下简称“本应用”）是一款 Android 应用，用于在同一 Wi-Fi 下的手机上操作运行在用户电脑上的 AI 作曲软件“ACE Music”。歌曲在用户的电脑上生成，本应用只与用户通过二维码登记的电脑上的中继程序“studio-relay”（以下简称“中继”）通信。</p>
-    <p>提供方不使用服务器或云服务，本应用和中继都不会将用户的数据发送给提供方。也无需注册账号。</p>
+    <p>TABband（以下简称“本应用”）是一款 Android 应用，用于在同一 Wi-Fi 下的手机上操作运行在用户电脑上的 AI 作曲软件“ACE Music”。歌曲在用户的电脑上生成；为了创作歌曲，本应用只与用户通过二维码登记的电脑上的中继程序“studio-relay”（以下简称“中继”）通信。</p>
+    <p>创作歌曲时不使用提供方的服务器或云服务。只有当用户通过“举报这首歌曲”发送举报时，本应用才会将用户所写的内容发送给提供方。中继不会将用户的数据发送给提供方。也无需注册账号。</p>
 
     <h2>提供方收集的信息</h2>
-    <p>提供方不会通过本应用和中继收集用户的信息。提供方不会收到歌曲的描述、歌词、乐谱、生成的歌曲、录音或设备信息。</p>
+    <p>提供方通过本应用和中继收到的，只有用户通过“举报这首歌曲”（自 0.3.0 版起）发送的举报。举报包含以下信息：</p>
+    <ul>
+      <li>所选的理由、所写的内容（最多 500 个字符）、歌曲的生成位置（电脑）、本应用的版本和界面语言，以及为每次举报随机生成的编号</li>
+      <li>仅在选择了“同时发送歌曲描述和歌词”（或“同时发送歌曲描述”）时，该歌曲的描述和歌词</li>
+    </ul>
+    <p>不会发送歌曲的音频、乐谱、录音和设备标识符。除非用户自己写入，否则也不包含姓名或联系方式。举报仅用于核实内容并采取必要的措施，并在收到后 90 天内删除。删除后，仍可能在数据库的恢复机制中保留最多 30 天。</p>
+    <p>发送方的 IP 地址仅在收到举报时使用，以防止短时间内连续发送，提供方不会保存（负责转发通信的 Cloudflare, Inc. 会为提供服务和保障安全而处理 IP 地址）。举报可能会保存在日本境外的服务器上。</p>
+    <p>除此之外，提供方不会通过本应用和中继收集用户的信息。</p>
     <p>本应用未集成用于使用情况分析、广告或崩溃报告的组件（如 Firebase 等）。不获取位置信息、联系人、照片或广告 ID。</p>
 
     <h2>通信对象与发送的信息</h2>
-    <p>本应用只与用户通过二维码（或内容相同的字符串）登记的电脑上的中继通信。中继将收到的请求转交给同一台电脑上的 ACE Music。通信不经过互联网上提供方的服务器。本应用向电脑发送以下信息：</p>
+    <p>为了创作歌曲，本应用只与用户通过二维码（或内容相同的字符串）登记的电脑上的中继通信。中继将收到的请求转交给同一台电脑上的 ACE Music。这些通信不经过互联网上提供方的服务器。本应用向电脑发送以下信息：</p>
     <ul>
       <li>创作歌曲的指示：歌曲描述、歌词、乐谱（ABC 格式，包括从 MIDI 转换而来的乐谱），以及时长、速度、调、人声等设置</li>
       <li>用户在“从音频生成乐谱”中选择的音频文件及其文件名</li>
       <li>首次连接电脑时：手机的机型名称（例如 Pixel 6a。用于在电脑的中继上区分已连接的手机）</li>
       <li>用于查看歌曲列表、试听和导入的请求</li>
     </ul>
+    <p>无法连接到已登记的电脑时（例如电脑的地址发生变化时），本应用会在同一 Wi-Fi 内自动查找该电脑的中继（自 0.2.0 版起）。只有通过证书确认找到的是已登记电脑上的中继时，才会重新连接。</p>
+    <p>仅在用户于“举报这首歌曲”中点按“发送”时，才会将举报以 TLS 加密后，发送到提供方在 Cloudflare, Inc. 的服务上运行的服务器。</p>
     <p>此外，本应用可能会为应用内更新而与 Google Play 通信（请参阅后文的“第三方软件和服务”）。</p>
 
     <h2>保存在手机上的信息</h2>
     <p>以下信息保存在本应用专用的存储区域中，不会发送到设备之外。本应用已设置为不参与 Android 的自动备份以及设备之间的数据迁移。</p>
     <ul>
-      <li><strong>已连接电脑的信息</strong>：电脑的名称、地址、端口号、证书指纹（pin）、电脑为这部手机分配的 ID，以及用于连接的设备令牌。设备令牌会先用 Android Keystore 的密钥（无法从设备中取出的密钥）加密后再保存。</li>
+      <li><strong>已连接电脑的信息</strong>：电脑的名称、地址、端口号、证书指纹（pin）、中继的 ID、电脑为这部手机分配的 ID，以及用于连接的设备令牌。设备令牌会先用 Android Keystore 的密钥（无法从设备中取出的密钥）加密后再保存。</li>
       <li><strong>设置和少量记录</strong>：界面明暗（主题）设置、上次打开的界面、是否已询问过通知权限、歌曲创作设置的上次选择、是否已同意使用条款和“从音频生成乐谱”的注意事项、最近创作的歌曲的 ID、描述的开头部分和开始创作的时间（用于在重新打开应用时继续跟踪进度）、已导入手机的歌曲的 ID、用于估算剩余时间的以往所需时间，以及推荐更新的记录。</li>
       <li><strong>叠录</strong>：作为伴奏从电脑导入的歌曲副本、用麦克风录下的声音、润色后的声音，以及录音设置。同一时间只保留一首歌曲的内容，换成另一首歌曲时会删除。</li>
       <li><strong>临时副本</strong>：在“从音频生成乐谱”中选择的音频，会为发送到电脑而复制到本应用的临时存储区域。该副本会在下次选择音频时或下次打开应用时删除。通过“在 TABrec 中生成谱子”传递的录音副本放在临时存储区域中，超过 1 小时的副本会在下次传递时删除。</li>
@@ -106,9 +115,12 @@
       <li>配对二维码的图片（pair-qr.png）：只在接受配对期间存在，结束后删除</li>
       <li>中继的 ID（relay_id）：首次启动时随机生成的 32 位十六进制字符串，用于区分这个中继。不包含个人信息</li>
       <li>写入锁标记（devices.lock）：用于防止两个进程同时写入 devices.json 的空文件</li>
+      <li>运行记录（relay.log、relay.log.1）：用附带的启动文件（start.bat 等）启动中继时的记录（自中继 0.2.0 起）。内容见下文。合计约 2 MB 以内，从最旧的部分开始删除</li>
+      <li>中继页面的信息（app.json、app.lock）：在电脑浏览器中显示的中继页面的端口号，以及打开该页面所需的密钥（自中继 0.2.0 起。停止中继后删除）。app.lock 是用于防止同时启动两个中继的空文件</li>
     </ul>
     <p>设置文件夹的位置：Windows 为 <code>%AppData%\studio-relay</code>，macOS 为 <code>~/Library/Application Support/studio-relay</code>，Linux 为 <code>~/.config/studio-relay</code>（如果设置了 <code>XDG_CONFIG_HOME</code>，则在其下）。如果启动时用 <code>--config</code> 指定了其他位置，则为该位置。</p>
-    <p>对于每个请求，中继会在中继的界面（控制台）上显示时间、操作的类型和路径、结果、所用时间以及连接来源的地址。此外，与手机配对成功时，会在同一界面上显示该手机的 ID 和机型名称；拒绝来自家庭或办公室网络以外的连接等时，会显示连接来源的地址。中继不会将这些内容保存到文件中。这些显示内容不包括设备令牌、配对码和发送的内容（配对码仅在接受配对期间，以二维码和文字的形式显示在屏幕上）。</p>
+    <p>对于每个请求，中继会记录时间、操作的类型和路径、结果、所用时间以及连接来源的地址。此外，与手机配对成功时会记录该手机的 ID 和机型名称，在中继页面上断开手机的连接时会记录其 ID，拒绝来自家庭或办公室网络以外的连接等时会记录连接来源的地址。用附带的启动文件（start.bat 等）或 <code>studio-relay app</code> 启动时，写入上述的 relay.log；用 <code>studio-relay serve</code> 启动时，只显示在界面（控制台）上。中继不会将这些内容发送到电脑之外。记录中不包括设备令牌、配对码和发送的内容。配对码仅在接受配对期间，以二维码和文字的形式显示在屏幕上。</p>
+    <p>为了让手机能够重新找到电脑，中继会在同一网络内公布中继的标识（根据证书计算出的 16 个字符）、端口号和电脑的地址（自中继 0.2.0 起）。其中不包含电脑的名称或用户所写的内容。用 <code>studio-relay app --no-mdns</code> 或 <code>studio-relay serve --no-mdns</code> 启动时，不会公布。</p>
 
     <h2>Android 权限及其用途</h2>
     <p>本应用请求的权限及其用途如下。相机、麦克风和通知会在使用时由 Android 询问是否允许。即使不允许，也可以使用该功能以外的其他功能。</p>
@@ -117,19 +129,21 @@
       <li><strong>麦克风（RECORD_AUDIO）</strong>：仅在用“叠录”录音时使用。录下的声音保存在手机中，除非用户选择通过“在 TABrec 中生成谱子”等方式共享，否则不会发送到任何地方。录音中可能会录入周围的声音或说话声。</li>
       <li><strong>通知（POST_NOTIFICATIONS）</strong>：用于通知电脑创作歌曲期间的进度，以及完成或失败的结果。在第一次创作歌曲时询问。即使不允许，歌曲创作也会继续进行。</li>
       <li><strong>前台服务（FOREGROUND_SERVICE、FOREGROUND_SERVICE_DATA_SYNC）</strong>：在电脑上创作歌曲可能需要几分钟到十几分钟。在此期间，即使关闭应用，也会用它继续向电脑确认进度。歌曲创作结束后即停止。</li>
-      <li><strong>互联网（INTERNET）</strong>：用于与同一 Wi-Fi 下用户电脑上的中继通信。本应用已设置为不使用未加密的通信（明文 HTTP）。</li>
+      <li><strong>互联网（INTERNET）</strong>：用于与同一 Wi-Fi 下用户电脑上的中继通信，以及发送“举报这首歌曲”的举报。本应用已设置为不使用未加密的通信（明文 HTTP）。</li>
     </ul>
     <p>此外，还有一项由 Android 组件（AndroidX）自动添加、仅在本应用内部使用的权限（<code style="overflow-wrap:anywhere">online.surc.tabband.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>）。该权限不会授予其他应用，也不用于获取信息。</p>
     <p>本应用不请求读取照片、视频、音乐等文件的权限，也不请求位置信息和联系人的权限。音频和乐谱文件，只读取用户通过 Android 的文件选择或共享功能选择的文件。</p>
 
     <h2>与其他应用的交互</h2>
     <ul>
-      <li><strong>接收</strong>：接收其他应用（如 TABrec 等）共享的乐谱（ABC 文本、MIDI 文件），用于创作歌曲。</li>
+      <li><strong>接收</strong>：接收其他应用（如 TABrec、TABchorus 等）共享的乐谱（ABC 文本、MIDI 文件），以及一并传来的标题、歌词和歌曲描述，用于创作歌曲。如果用户自己写了歌词或歌曲描述，会先询问是否替换。</li>
       <li><strong>传递</strong>：仅在用户选择“在 TABrec 中生成谱子”时，通过 Android 的共享功能，将叠录的声音（WAV）传递给用户选择的应用。传递之后的处理遵循接收方应用的条款。</li>
+      <li><strong>传递给 TABchorus</strong>：仅在用户于“歌曲的乐谱”界面点按“在 TABchorus 中添加和声”时（自 0.3.0 版起），才将该歌曲的乐谱（ABC 文本）和标题传递给设备中的姊妹应用 TABchorus。传递之后的处理遵循 <a href="/apps/tabchorus/privacy/en/" hreflang="en">TABchorus 的隐私政策（英文）</a>。</li>
       <li><strong>乐谱的分享、复制和保存</strong>：仅在用户于“歌曲的乐谱”界面点按“分享”“复制”或“保存为文件”时，才会将该歌曲的乐谱（ABC 文本）通过 Android 的共享功能传递给用户选择的应用、复制到剪贴板，或以文件形式保存到用户选择的位置。</li>
       <li><strong>打开已保存的歌曲</strong>：仅在用户用“保存到设备”保存歌曲后，点按随后出现的“打开”时，才会将该文件（WAV 或 MP3）交给设备上的其他应用（如音乐播放器）打开。</li>
-      <li><strong>剪贴板</strong>：仅在用户点按“粘贴”时（粘贴 ABC 乐谱或用于连接电脑的字符串时）才读取剪贴板中的文字。仅在用户于“电脑”界面点按“复制命令”时，才将在电脑上执行的命令（<code>studio-relay serve --pair</code>）复制到剪贴板。如果无法在浏览器中打开链接，仅在用户点按“复制网址”时，才将该链接的网址复制到剪贴板。</li>
-      <li><strong>可见范围</strong>：为了确认设备上是否有能接收录音的应用（如 TABrec 等），本应用会查询能接收 WAV 共享的应用。结果不会发送到设备之外。</li>
+      <li><strong>剪贴板</strong>：仅在用户点按“粘贴”时（粘贴 ABC 乐谱或用于连接电脑的字符串时）才读取剪贴板中的文字。如果无法在浏览器中打开链接，仅在用户点按“复制网址”时，才将该链接的网址复制到剪贴板。</li>
+      <li><strong>发送电脑准备指南</strong>：仅在用户点按“把指南发送到我的电脑”时，才通过 Android 的共享功能，将准备页面的网址传递给用户选择的应用。</li>
+      <li><strong>可见范围</strong>：为了确认设备上是否有能接收录音的应用（如 TABrec 等）以及接收乐谱的 TABchorus，本应用会查询能接收 WAV 共享的应用和 TABchorus。结果不会发送到设备之外。</li>
       <li><strong>外部链接</strong>：ACE Music 网站、许可证、本政策等链接，只是在设备的浏览器中打开。</li>
     </ul>
 
@@ -140,27 +154,29 @@
     在“从音频生成乐谱”中，电脑上的 ACE Music 将音频转写为乐谱时使用的模型。由用户自行安装到自己的电脑上，本应用和中继都不包含该模型。它以非商业许可证（CC BY-NC 4.0）发布。</p>
     <p><strong>Google Play</strong><br>
     本应用通过 Google Play 分发。应用内更新（新版本通知和更新）使用 Google Play 的机制（Play Core）。更新的检查和下载由 Google Play 进行，本应用不会收到任何信息。Google Play 对信息的处理遵循 <a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a>。另外，Google Play 在分发时可能会为本应用添加用于许可验证的权限（<code style="overflow-wrap:anywhere">com.android.vending.CHECK_LICENSE</code>）。该验证由 Google Play 进行，提供方不会收到任何信息。</p>
+    <p><strong>Cloudflare</strong><br>
+    提供方使用 Cloudflare, Inc. 的服务（Workers、D1）来接收和保存通过“举报这首歌曲”发送的举报。关于 Cloudflare 如何处理信息，请参阅 <a href="https://www.cloudflare.com/zh-cn/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare 隐私政策</a>。</p>
 
     <h2>安全措施</h2>
     <ul>
-      <li><strong>加密</strong>：手机与电脑上的中继之间使用 TLS 1.3 加密通信。</li>
-      <li><strong>证书固定</strong>：只与证书指纹（pin）和首次从二维码读取的指纹一致的中继通信，不与其他对象通信。</li>
+      <li><strong>加密</strong>：手机与电脑上的中继之间使用 TLS 1.3 加密通信。发送举报时也使用 TLS 加密。</li>
+      <li><strong>证书固定</strong>：创作歌曲时，只与证书指纹（pin）和首次从二维码读取的指纹一致的中继通信，不与其他对象通信。</li>
       <li><strong>配对</strong>：二维码中包含的一次性配对码 10 分钟后失效，且只能使用一次。用这个配对码换取每部手机各自的设备令牌。中继不保存令牌本身，只保存其 SHA-256 值。</li>
       <li><strong>转交范围</strong>：中继只将创作和收听歌曲的操作转交给 ACE Music，不放行更改 ACE Music 设置、停止 ACE Music 等操作。不接受来自家庭或办公室内部网络（私有地址等）以外的连接。</li>
     </ul>
     <p>这些措施能提高通信和数据的安全性，但并不保证在任何情况下都绝对安全。也请用户自己妥善管理电脑和手机。</p>
 
-    <h2>如何删除数据</h2>
+    <h2 id="delete">如何删除数据</h2>
     <ul>
       <li><strong>手机</strong>：卸载本应用后，本应用专用存储区域中的信息（已连接电脑的信息、设备令牌、设置、叠录的声音、临时副本）会从设备上删除。保存在 Music/TABband 中的文件（WAV、MP3）会保留，如有需要，请用文件管理应用等删除。</li>
-      <li><strong>将手机从电脑上移除</strong>：在电脑上运行 <code>studio-relay devices</code>，会显示已连接手机的列表。运行 <code>studio-relay revoke &lt;ID&gt;</code>，会移除该手机，并不再接受来自该手机的连接。<code>studio-relay reset</code> 会重新生成证书，并移除所有手机。</li>
+      <li><strong>将手机从电脑上移除</strong>：在电脑的中继页面“已连接的手机”中点“断开连接”，即可移除该手机，并不再接受来自该手机的连接（自中继 0.2.0 起）。也可以使用命令：<code>studio-relay devices</code> 显示已连接手机的列表，<code>studio-relay revoke &lt;ID&gt;</code> 移除该手机。<code>studio-relay reset</code> 会重新生成证书，并移除所有手机。</li>
       <li><strong>删除中继的全部设置</strong>：先停止中继，然后删除上文“保存在电脑上的信息”中所述的设置文件夹（Windows 为 <code>%AppData%\studio-relay</code>）。</li>
       <li><strong>歌曲和音频</strong>：请从电脑上 ACE Music 的曲库中删除生成的歌曲和发送的音频。删除方法请参阅 ACE Music 的说明。</li>
     </ul>
-    <p>提供方不持有用户的数据，因此提供方一侧没有需要删除或披露的数据。</p>
+    <p>如果希望在 90 天之前删除举报，请写明发送的日期、时间和内容，联系 <a href="mailto:info@surc.online">info@surc.online</a>。举报中不含用于识别用户或设备的编号，因此我们会根据时间和内容查找。除举报外，提供方一侧没有需要删除或披露的数据。</p>
 
     <h2>儿童的使用</h2>
-    <p>本应用面向 13 岁及以上的用户，并非主要面向儿童的应用。提供方不收集包括年龄在内的用户信息。</p>
+    <p>本应用面向 13 岁及以上的用户，并非主要面向儿童的应用。除举报外，提供方不收集包括年龄在内的用户信息。</p>
 
     <h2>关于修订</h2>
     <p>修订本政策时，将在本页面公告，并更新最后更新日期。如有重要变更，还会通过应用的更新说明等方式通知。</p>
