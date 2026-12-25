@@ -760,6 +760,9 @@ th { background: var(--brand-tint); color: var(--brand-dark); font-weight: 700; 
     font-size: 0.93rem;
     color: var(--brand-dark);
 }
+/* 箇条書き・表のすぐ下に置くと、枠がくっついて見えるので空ける */
+.feature-list + .callout,
+.table-scroll + .callout { margin-top: 1.4rem; }
 
 .meta-list { list-style: none; font-size: 0.88rem; }
 
